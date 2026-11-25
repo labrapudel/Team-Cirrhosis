@@ -1,6 +1,6 @@
 # Тяжёлые и скачиваемые данные не храним в репозитории
 data/raw/*
-!data/raw/.gitkeep
+!data/raw/README.md
 data/processed/*.rds
 GDCdata/
 *.rds

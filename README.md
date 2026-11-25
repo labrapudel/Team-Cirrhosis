@@ -30,23 +30,23 @@ source("install_packages.R")   # 1. установить пакеты (один 
 source("config.R")             # 2. подключить пороги и пути
 ```
 
-Затем запускать скрипты из папки `scripts/` по порядку номеров.
+Откройте нужный ноутбук из [scripts/](scripts/) в Jupyter с ядром R. В этой итерации перенесены исходные ноутбуки и сохранённые результаты предыдущего анализа. Единый запуск и модуль ML находятся в плане MVP.
 
-| Скрипт | Что делает | Результат |
-|---|---|---|
-| `01_geo` | загрузка GSE25097, нормализация, limma | `results/geo/` |
-| `02_tcga` | загрузка TCGA-LIHC, DESeq2 | `results/tcga/` |
-| `03_visualization` | volcano, PCA, heatmap | `results/*/figures` |
-| `04_intersection` | пересечение DEG GEO и TCGA | `results/venn/` |
-| `05_enrichment` | GO / KEGG (clusterProfiler) | `results/enrichment/` |
-| `06_ml` | модели и валидация (планируется) | `results/ml/` |
+| Раздел | Что перенесено |
+|---|---|
+| [scripts/01_geo](scripts/01_geo) | Ноутбук GSE25097 |
+| [scripts/02_tcga](scripts/02_tcga) | Две версии ноутбука TCGA-LIHC |
+| [data/processed](data/processed) | Таблица соответствий 79 генов |
+| [results/geo](results/geo), [results/tcga](results/tcga) | DEG и графики |
+| [results/venn](results/venn), [results/enrichment](results/enrichment) | Пересечение генов и GO/KEGG для TCGA |
+| [results/string](results/string), [results/cytoscape](results/cytoscape) | Сети топ-500 и результаты cytoHubba |
 
 ## Ручные шаги (вне R)
 
 PPI-сети строятся во внешних инструментах:
 
 1. Взять список топ-500 DEG из `results/geo/` или `results/tcga/`.
-2. Загрузить в **STRING** (организм Homo sapiens, минимальный балл 0,4).
+2. Загрузить в **STRING** (организм Homo sapiens, для сохранённых выгрузок топ-500 минимальный балл около 0,7).
 3. Экспортировать сеть, импортировать в **Cytoscape**.
 4. Плагином **cytoHubba** посчитать метрики Degree, MCC, Closeness, MNC, EPC.
 5. Сохранить результаты в `results/string/` и `results/cytoscape/`.
@@ -58,8 +58,8 @@ PPI-сети строятся во внешних инструментах:
 ├── config.R                 пороги, параметры, пути
 ├── install_packages.R       установка пакетов
 ├── data/raw/                исходные данные (не хранятся в git)
-├── data/processed/          нормализованные матрицы
-├── scripts/                 скрипты анализа (01_ ... 06_)
+├── data/processed/          таблица соответствий генов
+├── scripts/                 исходные R-ноутбуки GEO и TCGA
 ├── results/                 таблицы и графики
 │   ├── geo/  tcga/  venn/  enrichment/  ml/
 │   ├── string/{geo,tcga}/
