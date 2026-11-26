@@ -6,72 +6,61 @@
 Команда «Цирроз печени», УрФУ, ИРИТ-РТФ, 2026. Куратор: Чернышева А.Е.
 Участники: Ященко Д.Н. (тимлид), Агаев Турабхан Р.О., Ляшенко М.Р.
 
-## Результаты на текущий момент
+## Результаты MVP
 
-| Показатель | GEO GSE25097 | TCGA-LIHC |
-|---|---|---|
-| Сравнение | опухоль vs цирроз | опухоль (371) vs норма (50) |
-| Метод | limma | DESeq2 |
-| Значимых DEG | 2129 (976 UP, 1153 DOWN) | 8860 (7124 UP, 1736 DOWN) |
+| Когорта | Контраст DEG | Значимые DEG |
+|---|---|---:|
+| GSE25097 | Опухоль против цирроза, limma после log₂ и квантильной нормализации | 2 504 (733 UP, 1 771 DOWN) |
+| TCGA-LIHC | Первичная опухоль против нетуморозной ткани, DESeq2 | 8 860 (7 124 UP, 1 736 DOWN) |
 
-Пересечение: 24 общих UP-гена и 55 общих DOWN-генов (79 генов). Ген TOP2A входит в общие UP-гены и в гены-хабы обеих PPI-сетей.
+Текущая панель — 767 генов (350 UP, 417 DOWN), 563 из них доступны во всех трёх внешних наборах. Исходные результаты GEO на линейной шкале и панель из 79 генов сохранены для сверки с прошлой итерацией.
 
 ## Требования
 
-- R 4.3 или новее
+- R 4.4.1 и Bioconductor 3.20 (версии окружения в `renv.lock`)
 - RStudio или Jupyter с R-ядром (IRkernel)
 - Доступ в интернет (данные скачиваются из NCBI GEO и GDC)
 - Свободное место на диске: несколько ГБ для данных TCGA
 
 ## Быстрый старт
 
+Из корня репозитория запустите в обычной сессии R:
+
 ```r
-source("install_packages.R")   # 1. установить пакеты (один раз)
-source("config.R")             # 2. подключить пороги и пути
+renv::restore(prompt = FALSE)
+renv::status()
 ```
 
-Откройте нужный ноутбук из [scripts/](scripts/) в Jupyter с ядром R. В этой итерации перенесены исходные ноутбуки и сохранённые результаты предыдущего анализа. Единый запуск и модуль ML находятся в плане MVP.
+При первом запуске `.Rprofile` загружает зафиксированную версию renv. Для Jupyter зарегистрируйте отдельное ядро из той же сессии R в корне проекта, затем выберите его в обоих ноутбуках.
 
-| Раздел | Что перенесено |
+```r
+project <- normalizePath(".", winslash = "/")
+IRkernel::installspec(
+  name = "team-cirrhosis-r",
+  displayname = "R (Team-Cirrhosis)",
+  rprofile = file.path(project, ".Rprofile")
+)
+```
+
+## Порядок работы
+
+1. Запустите [02_tcga](scripts/02_tcga/tcga_lihc.ipynb) для DESeq2 и визуализаций. Последняя ячейка вызывает командный GO/KEGG с раздельными UP/DOWN, фоном протестированных генов и GSEA.
+2. Запустите [01_geo](scripts/01_geo/geo_linc.ipynb), чтобы пересчитать GEO на log₂ и обновить панель. В качестве входа можно использовать сохранённую TCGA-таблицу.
+3. Из корня проекта запустите нужные [скрипты обогащения и сетей](scripts/05_enrichment). Для чувствительности TCGA к фильтру задайте переменную окружения `TCGA_ENRICHMENT_MODE=basemean10`. Порог STRING для пересчитанной сети GEO равен 0,7.
+4. Для E0–E3 подготовьте [матрицы задач A/B](data/processed/README.md) и запустите `Rscript scripts/06_ml/06_ml.R`. Скрипт сохраняет [таблицу метрик и ROC](results/ml/).
+
+| Каталог | Содержимое |
 |---|---|
-| [scripts/01_geo](scripts/01_geo) | Ноутбук GSE25097 |
-| [scripts/02_tcga](scripts/02_tcga) | Две версии ноутбука TCGA-LIHC |
-| [data/processed](data/processed) | Таблица соответствий 79 генов |
-| [results/geo](results/geo), [results/tcga](results/tcga) | DEG и графики |
-| [results/venn](results/venn), [results/enrichment](results/enrichment) | Пересечение генов и GO/KEGG для TCGA |
-| [results/string](results/string), [results/cytoscape](results/cytoscape) | Сети топ-500 и результаты cytoHubba |
+| [data/raw](data/raw/) | Локальные исходные данные GEO и TCGA |
+| [data/processed](data/processed/) | Текущая панель, покрытие внешних когорт и локальные матрицы |
+| [scripts](scripts/) | Ноутбуки и скрипты R |
+| [results/geo/log2](results/geo/log2/) | DEG GEO на log₂ и сравнение с прежней итерацией |
+| [results/tcga](results/tcga/) | DEG TCGA и визуализации |
+| [results/enrichment](results/enrichment/) | Командные GO/KEGG и GSEA для GEO и TCGA |
+| [results/string/geo/log2](results/string/geo/log2/) | Обновлённая PPI-сеть GEO и хабы |
+| [results/ml](results/ml/) | Baseline и LASSO E0–E3 |
 
-## Ручные шаги (вне R)
-
-PPI-сети строятся во внешних инструментах:
-
-1. Взять список топ-500 DEG из `results/geo/` или `results/tcga/`.
-2. Загрузить в **STRING** (организм Homo sapiens, для сохранённых выгрузок топ-500 минимальный балл около 0,7).
-3. Экспортировать сеть, импортировать в **Cytoscape**.
-4. Плагином **cytoHubba** посчитать метрики Degree, MCC, Closeness, MNC, EPC.
-5. Сохранить результаты в `results/string/` и `results/cytoscape/`.
-
-## Структура репозитория
-
-```
-├── README.md
-├── config.R                 пороги, параметры, пути
-├── install_packages.R       установка пакетов
-├── data/raw/                исходные данные (не хранятся в git)
-├── data/processed/          таблица соответствий генов
-├── scripts/                 исходные R-ноутбуки GEO и TCGA
-├── results/                 таблицы и графики
-│   ├── geo/  tcga/  venn/  enrichment/  ml/
-│   ├── string/{geo,tcga}/
-│   └── cytoscape/{geo,tcga}/
-└── reports/                 отчёт и презентация
-```
-
-## Правила именования файлов
-
-- только латиница, строчные буквы, подчёркивания, без пробелов;
-- шаблон: `датасет_содержание.расширение`, например `geo_deg_results.xlsx`, `tcga_volcano.png`;
-- не хранить копии вида `файл (1)`, для версий использовать git.
+Старые файлы GEO в `results/geo/`, `results/venn/`, `results/cytoscape/` и `data/processed/gene_map_79.csv` относятся к предыдущей итерации. Для текущего MVP используются результаты GEO в `results/geo/log2/` и `data/processed/panel_genes.csv`.
 
 ## Источники
 

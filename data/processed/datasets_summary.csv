@@ -1,0 +1,4 @@
+"dataset","task","platform","n","groups","panel_genes"
+"GSE63898","B: ГЦК vs цирроз","GPL13667",396,"non-tumor cirrhosis 168; primary hepatocellular carcinoma 228",765
+"GSE14520","A: опухоль vs нетуморозная","GPL3921",445,"non_tumor 220; tumor 225",563
+"GSE144269","A: опухоль vs нетуморозная","GPL24676",140,"non-tumor 70; tumor 70",767

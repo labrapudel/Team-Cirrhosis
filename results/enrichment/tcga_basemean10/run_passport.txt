@@ -1,0 +1,64 @@
+Дата запуска: 2026-11-15 18:22
+Вход: <user-home>/Downloads/Telegram Desktop/Desktop/Команда Цироз печени/TCGA/LIHC_DESeq2_all.csv
+Пороги DEG: padj < 0.05, |log2FC| > 1
+Universe (ENSEMBL): 29340; UP: 3463; DOWN: 1305
+Параметры ORA: BH; pvalue и qvalue < 0,05; размер набора 10–500; simplify(cutoff = 0,7) для GO
+KEGG: онлайн-аннотация rest.kegg.jp на дату запуска
+
+R version 4.5.1 (2025-06-13 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26200)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] LC_COLLATE=Russian_Russia.utf8  LC_CTYPE=Russian_Russia.utf8    LC_MONETARY=Russian_Russia.utf8
+[4] LC_NUMERIC=C                    LC_TIME=Russian_Russia.utf8    
+
+time zone: Europe/Moscow
+tzcode source: internal
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+ [1] ggplot2_4.0.1          enrichplot_1.30.5      org.Hs.eg.db_3.22.0    AnnotationDbi_1.72.0  
+ [5] IRanges_2.44.0         S4Vectors_0.48.1       Biobase_2.70.0         BiocGenerics_0.56.0   
+ [9] generics_0.1.4         clusterProfiler_4.18.4
+
+loaded via a namespace (and not attached):
+  [1] DBI_1.2.3               gson_0.2.2              rlang_1.1.6            
+  [4] magrittr_2.0.4          DOSE_4.4.0              compiler_4.5.1         
+  [7] RSQLite_3.53.3          png_0.1-9               systemfonts_1.3.1      
+ [10] vctrs_0.6.5             reshape2_1.4.5          stringr_1.6.0          
+ [13] pkgconfig_2.0.3         crayon_1.5.3            fastmap_1.2.0          
+ [16] XVector_0.50.0          labeling_0.4.3          ragg_1.5.0             
+ [19] purrr_1.2.0             bit_4.6.0               cachem_1.1.0           
+ [22] aplot_0.3.2             jsonlite_2.0.0          blob_1.2.4             
+ [25] tidydr_0.0.7            BiocParallel_1.44.0     tweenr_2.0.3           
+ [28] parallel_4.5.1          cluster_2.1.8.1         R6_2.6.1               
+ [31] stringi_1.8.7           RColorBrewer_1.1-3      GOSemSim_2.36.0        
+ [34] Rcpp_1.1.0              Seqinfo_1.0.0           snow_0.4-4             
+ [37] ggtangle_0.1.5          R.utils_2.13.0          Matrix_1.7-3           
+ [40] splines_4.5.1           igraph_2.3.4            tidyselect_1.2.1       
+ [43] qvalue_2.42.0           rstudioapi_0.17.1       codetools_0.2-20       
+ [46] lattice_0.22-7          tibble_3.3.0            plyr_1.8.9             
+ [49] treeio_1.34.0           withr_3.0.2             KEGGREST_1.50.0        
+ [52] S7_0.2.1                gridGraphics_0.5-1      scatterpie_0.2.6       
+ [55] polyclip_1.10-7         Biostrings_2.78.0       pillar_1.11.1          
+ [58] BiocManager_1.30.27     ggtree_4.0.5            ggfun_0.2.2            
+ [61] scales_1.4.0            tidytree_0.4.9          glue_1.8.0             
+ [64] gdtools_0.6.0           lazyeval_0.2.2          tools_4.5.1            
+ [67] ggnewscale_0.5.2        data.table_1.17.8       fgsea_1.36.2           
+ [70] ggiraph_0.9.6           fs_1.6.6                fastmatch_1.1-8        
+ [73] cowplot_1.2.0           grid_4.5.1              tidyr_1.3.1            
+ [76] ape_5.8-1               nlme_3.1-168            patchwork_1.3.2        
+ [79] ggforce_0.5.0           cli_3.6.5               rappdirs_0.3.3         
+ [82] textshaping_1.0.4       fontBitstreamVera_0.1.1 dplyr_1.1.4            
+ [85] gtable_0.3.6            R.methodsS3_1.8.2       yulab.utils_0.2.5      
+ [88] digest_0.6.39           fontquiver_0.2.1        ggrepel_0.9.8          
+ [91] ggplotify_0.1.4         htmlwidgets_1.6.4       farver_2.1.2           
+ [94] memoise_2.0.1           htmltools_0.5.8.1       R.oo_1.27.1            
+ [97] lifecycle_1.0.4         httr_1.4.7              GO.db_3.22.0           
+[100] fontLiberation_0.1.0    bit64_4.6.0-1           MASS_7.3-65            

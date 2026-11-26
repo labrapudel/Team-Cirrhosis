@@ -1,0 +1,16 @@
+Хабы (карточка «Пересчитать PPI и хабы GEO»): вся сеть 14, вместе с подсетями 29
+Хабы [вся сеть] в значимых KEGG: 6 из 14 (42.9%) против 40.2% у остальных узлов; OR 1.12, p = 1.000000
+Хабы [вся сеть] в значимых GO BP: 14 из 14 (100.0%) против 75.4% у остальных узлов; OR Inf, p = 0.044200
+Хабы [вся сеть + подсети] в значимых KEGG: 19 из 29 (65.5%) против 36.8% у остальных узлов; OR 3.24, p = 0.004340
+Хабы [вся сеть + подсети] в значимых GO BP: 29 из 29 (100.0%) против 73.7% у остальных узлов; OR Inf, p = 0.000582
+Топ-путей KEGG по числу хабов:
+  Cytokine-cytokine receptor interaction [KEGG_DOWN]: 6 хабов (IL1B/CCL2/CXCR2/IL10/CXCR1/TGFB3), padj 1.7e-12
+  AGE-RAGE signaling pathway in diabetic complications [KEGG_DOWN]: 5 хабов (IL1B/CCL2/F3/THBD/TGFB3), padj 4.0e-05
+  Cell cycle [KEGG_UP]: 4 хабов (CDC20/BUB1B/NDC80/AURKB), padj 1.8e-21
+  Viral protein interaction with cytokine and cytokine receptor [KEGG_DOWN]: 4 хабов (CCL2/CXCR2/IL10/CXCR1), padj 2.3e-14
+  Malaria [KEGG_DOWN]: 4 хабов (IL1B/CCL2/IL10/TGFB3), padj 5.2e-10
+  Chagas disease [KEGG_DOWN]: 4 хабов (IL1B/CCL2/IL10/TGFB3), padj 4.9e-04
+  Rheumatoid arthritis [KEGG_DOWN]: 3 хабов (IL1B/CCL2/TGFB3), padj 9.6e-10
+  Chemokine signaling pathway [KEGG_DOWN]: 3 хабов (CCL2/CXCR2/CXCR1), padj 2.7e-08
+  Amoebiasis [KEGG_DOWN]: 3 хабов (IL1B/IL10/TGFB3), padj 8.7e-08
+  Leishmaniasis [KEGG_DOWN]: 3 хабов (IL1B/IL10/TGFB3), padj 1.3e-06

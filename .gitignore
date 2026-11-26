@@ -10,3 +10,8 @@ GDCdata/
 .Rproj.user/
 .ipynb_checkpoints/
 renv/library/
+
+# Local cohort matrices and fitted model
+data/processed/ml/
+data/processed/external/
+results/ml/*.rds

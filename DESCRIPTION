@@ -1,0 +1,28 @@
+Package: TeamCirrhosis
+Title: Liver Cancer Gene Expression Analysis
+Version: 0.0.1
+Description: R dependencies for the GEO and TCGA analysis notebooks.
+Encoding: UTF-8
+Imports:
+    AnnotationDbi,
+    BiocManager,
+    clusterProfiler,
+    DESeq2,
+    data.table,
+    dplyr,
+    enrichplot,
+    GEOquery,
+    ggplot2,
+    ggrepel,
+    glmnet,
+    igraph,
+    IRkernel,
+    limma,
+    org.Hs.eg.db,
+    patchwork,
+    pheatmap,
+    pROC,
+    renv,
+    STRINGdb,
+    SummarizedExperiment,
+    TCGAbiolinks

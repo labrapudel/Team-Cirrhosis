@@ -1,0 +1,9 @@
+"list","analysis","n_genes","n_terms","n_simplified"
+"UP","GO_BP",3463,211,73
+"UP","GO_MF",3463,43,24
+"UP","GO_CC",3463,50,20
+"UP","KEGG",2860,16,NA
+"DOWN","GO_BP",1305,765,278
+"DOWN","GO_MF",1305,111,69
+"DOWN","GO_CC",1305,31,15
+"DOWN","KEGG",1193,46,NA

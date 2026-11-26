@@ -11,7 +11,7 @@ TCGA_ID  <- "TCGA-LIHC"
 
 # --- Параметры STRING (внешний сервис, вводятся вручную) ---
 STRING_ORGANISM  <- "Homo sapiens"
-STRING_MIN_SCORE <- 0.4
+STRING_MIN_SCORE <- 0.7
 STRING_TOP_N     <- 500
 
 # --- Пути (относительно корня репозитория) ---
@@ -24,4 +24,5 @@ for (d in c(DIR_RAW, DIR_PROCESSED, DIR_RESULTS, DIR_REPORTS)) {
   if (!dir.exists(d)) dir.create(d, recursive = TRUE)
 }
 
-set.seed(42)   # воспроизводимость случайных шагов (PCA, ML)
+PROJECT_SEED <- 42
+set.seed(PROJECT_SEED)   # воспроизводимость случайных шагов (PCA, ML)
