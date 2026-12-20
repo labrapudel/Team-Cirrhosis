@@ -15,3 +15,9 @@ renv/library/
 data/processed/ml/
 data/processed/external/
 results/ml/*.rds
+
+.venv/
+__pycache__/
+qa-run-*/
+tcga_batch.R
+results/ml/*_pred.csv

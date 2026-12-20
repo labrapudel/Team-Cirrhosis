@@ -15,34 +15,41 @@
 
 Текущая панель — 767 генов (350 UP, 417 DOWN), 563 из них доступны во всех трёх внешних наборах. Исходные результаты GEO на линейной шкале и панель из 79 генов сохранены для сверки с прошлой итерацией.
 
-## Требования
+## Проверка после клонирования
 
-- R 4.4.1 и Bioconductor 3.20 (версии окружения в `renv.lock`)
-- RStudio или Jupyter с R-ядром (IRkernel)
-- Доступ в интернет (данные скачиваются из NCBI GEO и GDC)
-- Свободное место на диске: несколько ГБ для данных TCGA
+Запустите `python check_public.py` из корня проекта с Python 3.12. Стандартной библиотеки достаточно. Скрипт проверяет опубликованные таблицы, состав панели и расчёт balanced accuracy по матрицам ошибок. Проверка не переобучает модели.
 
-## Быстрый старт
+**Версии DEG.** В исторической книге GEO на листе Significant DEG 2 129 строк, в таблице DEG TCGA 8 860. Для диаграммы Венна использован сокращённый список GEO с 401 значимым геном. Пересечение файлов из `results/venn` по символу и направлению даёт 24 UP и 55 DOWN. Прямое сопоставление полной исторической книги с `results/tcga/lihc_deseq2_degs.csv` даёт 136 UP и 286 DOWN. Исторические 79 генов относятся только к первому варианту. После нормализации GEO на log₂ получен другой набор. При обновлении аннотации обнаружено 768 совпадений, включая GPR182. Скрипт `freeze_panel.R` проверяет направление и сохраняет исходный порядок 767 генов для сопоставимости.
 
-Из корня репозитория запустите в обычной сессии R:
+**Перенос модели.** В [E7](results/ml/e7.csv) LASSO обучена на TCGA по 563 общим генам. На GSE63898, GSE14520 и GSE144269 ROC-AUC составляет 0,978–0,992. При пороге 0,5 из 458 контролей 447 ошибочно отнесены к опухолям. Balanced accuracy составляет 0,507–0,518. Стандартизация зависит от всей целевой когорты. Это исследовательский эксперимент. E1–E4 и E6 используют панель, выбранную с учётом меток TCGA и GSE25097. В E5 признаки отбираются внутри обучения. [Сравнение моделей](results/ml/rf_svm_comparison.csv) и [сопоставление генов с хабами и обогащением](results/ml/comparison.csv).
 
-```r
-renv::restore(prompt = FALSE)
-renv::status()
+## Полный запуск на Windows
+
+Нужны R 4.4.1, Bioconductor 3.20, Python 3.12 x64 и интернет для установки зависимостей. Работайте в копии проекта, расчёт перезаписывает результаты. Матрицы образцов, построчные прогнозы и объект модели в Git не входят.
+
+1. Поместите в `data/raw/` файлы `LIHC_RNAseq_SE.rds`, `GSE25097_expression_matrix.csv`, `GSE25097_phenodata.csv` и `GPL10687.soft.gz` из комплекта команды. Источники описаны в ноутбуках ниже.
+2. Поместите в `data/processed/external/` файлы `<серия>_X_log2.csv` и `<серия>_y.csv` для каждой серии E7. Для их подготовки из GEO после восстановления R последовательно запустите `Rscript scripts/07_validation/check_datasets.R` и `Rscript scripts/07_validation/prepare_external.R`. Сетевое получение данных заново не проверялось.
+3. В PowerShell из корня проекта выполните команды ниже. При первом запуске .Rprofile инициализирует renv. Если Rscript отсутствует в PATH, укажите полный путь.
+
+```powershell
+$env:LC_ALL='Russian_Russia.utf8'
+Rscript -e "renv::restore(prompt=FALSE)"
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m pip check
+.\.venv\Scripts\python.exe run.py --mode raw
 ```
 
-При первом запуске `.Rprofile` загружает зафиксированную версию renv. Для Jupyter зарегистрируйте отдельное ядро из той же сессии R в корне проекта, затем выберите его в обоих ноутбуках.
+Режим `raw` выполняет DESeq2, limma, фиксацию панели, стандартизацию, E0–E7, RF/SVM, сбор таблиц и проверку прогнозов. Используются сохранённые результаты обогащения и Cytoscape. Режим `prepared` требует [готовых матриц](data/processed/README.md), внешних данных и исходного RDS для E5. Режим `online` дополнительно обращается к сервисам обогащения и STRING и отдельно не проверен. Для проверки на другом ПК после установки зависимостей выполните `.\Run-QA.ps1 -Mode raw`. Протокол сохраняется локально в каталоге qa-run с датой. Свежая установка R на другом ПК пока не подтверждена.
 
-```r
-project <- normalizePath(".", winslash = "/")
-IRkernel::installspec(
-  name = "team-cirrhosis-r",
-  displayname = "R (Team-Cirrhosis)",
-  rprofile = file.path(project, ".Rprofile")
-)
-```
+### Дополнительные расчёты
 
-## Порядок работы
+- `Rscript scripts/06_ml/check_geo_groups.R` после raw создаёт объединённые z-матрицы на 767 и 563 признаках в `data/processed/ml/geo_pooled`. В GSE25097 есть 268 опухолей и 289 остальных образцов (243 неопухолевых, 40 цирротических, 6 здоровых). Задачи A и B используют отдельно 243 и 40 контролей. [Размеры групп](results/ml/groups.csv).
+- `Rscript intervals.R` пересчитывает E0–E3 и интервалы balanced accuracy с 2 000 бутстрэп-повторов.
+- `Rscript scripts/08_survival/top2a_kaplan_meier.R` строит [кривые TOP2A](results/survival/). Анализ 366 пациентов без поправки на сопутствующие факторы носит разведочный характер.
+- `python verify.py` проверяет локальные прогнозы, группировку пациентов по фолдам и метрики E7. Используйте Python из созданного окружения.
+
+## Отдельные этапы в ноутбуках и R
 
 1. Запустите [02_tcga](scripts/02_tcga/tcga_lihc.ipynb) для DESeq2 и визуализаций. Последняя ячейка вызывает командный GO/KEGG с раздельными UP/DOWN, фоном протестированных генов и GSEA.
 2. Запустите [01_geo](scripts/01_geo/geo_linc.ipynb), чтобы пересчитать GEO на log₂ и обновить панель. В качестве входа можно использовать сохранённую TCGA-таблицу.
@@ -58,7 +65,7 @@ IRkernel::installspec(
 | [results/tcga](results/tcga/) | DEG TCGA и визуализации |
 | [results/enrichment](results/enrichment/) | Командные GO/KEGG и GSEA для GEO и TCGA |
 | [results/string/geo/log2](results/string/geo/log2/) | Обновлённая PPI-сеть GEO и хабы |
-| [results/ml](results/ml/) | Baseline и LASSO E0–E3 |
+| [results/ml](results/ml/) | E0–E7, RF/SVM, ROC и веса генов |
 
 Старые файлы GEO в `results/geo/`, `results/venn/`, `results/cytoscape/` и `data/processed/gene_map_79.csv` относятся к предыдущей итерации. Для текущего MVP используются результаты GEO в `results/geo/log2/` и `data/processed/panel_genes.csv`.
 

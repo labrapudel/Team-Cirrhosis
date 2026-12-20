@@ -1,0 +1,5 @@
+task,tumor,control,total
+TCGA,371,50,421
+GEO_A,268,243,511
+GEO_B,268,40,308
+GEO_pooled,268,289,557

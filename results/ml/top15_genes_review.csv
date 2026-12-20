@@ -1,0 +1,16 @@
+﻿gene,beta767,beta563,cyto_count,GO_BP_n,KEGG_n,GO_BP,KEGG
+TERT,1.13119256357163,1.64170458810864,0,23,1,positive regulation of cell cycle process | regulation of cell cycle phase transition | mitotic cell cycle phase transition,Human T-cell leukemia virus 1 infection
+CD34,1.06265696814906,1.1099781961115,0,1,0,stem cell proliferation,
+CDH13,0.539132288176356,0.921096337120676,0,0,0,,
+PRND,0.277127210208665,0.857512054561489,0,0,0,,
+APLN,0.750614796924774,,0,1,0,gland development,
+DBH,-0.347140880455513,-0.725406535507631,0,31,0,leukocyte migration | leukocyte mediated immunity | epithelial cell proliferation,
+CSPG4,0.707068146363922,0.30472881745698,0,0,0,,
+SLC5A1,-0.196938238420168,-0.692530080158405,0,6,1,vascular process in circulatory system | import across plasma membrane | vascular transport,Mineral absorption
+PZP,-0.636059878289989,-0.648320655063144,0,3,0,multi-organism reproductive process | female pregnancy | multi-multicellular organism process,
+NTF3,-0.599643525113028,-0.104342372687453,0,17,3,chemotaxis | taxis | positive regulation of MAPK cascade,PI3K-Akt signaling pathway | Ras signaling pathway | MAPK signaling pathway
+GLS2,-0.452317633908371,-0.443318866911342,0,3,1,reactive oxygen species metabolic process | carboxylic acid biosynthetic process | organic acid biosynthetic process,Central carbon metabolism in cancer
+NRXN1,-0.252548408497064,-0.430669318318392,0,41,1,ERK1 and ERK2 cascade | positive regulation of ERK1 and ERK2 cascade | regulation of ERK1 and ERK2 cascade,Cell adhesion molecule (CAM) interaction
+DLEU7,-0.399673189240873,,0,0,0,,
+FAM83F,-0.385190904610665,,0,0,0,,
+ESM1,0.0,0.342982713916243,0,0,0,,

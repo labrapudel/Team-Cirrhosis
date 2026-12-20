@@ -1,0 +1,768 @@
+﻿gene,beta767,beta563,Degree,robust_whole_net,closeness_signature,degree_signature,epc_signature,mcc_signature,mnc_signature,cyto_count,GO_BP,GO_BP_n,KEGG,KEGG_n,weight
+TERT,1.13119256357163,1.64170458810864,,,False,False,False,False,False,0,positive regulation of cell cycle process | regulation of cell cycle phase transition | mitotic cell cycle phase transition,23,Human T-cell leukemia virus 1 infection,1,1.64170458810864
+CD34,1.06265696814906,1.1099781961115,,,False,False,False,False,False,0,stem cell proliferation,1,,0,1.1099781961115
+CDH13,0.539132288176356,0.921096337120676,,,False,False,False,False,False,0,,0,,0,0.921096337120676
+PRND,0.277127210208665,0.857512054561489,,,False,False,False,False,False,0,,0,,0,0.857512054561489
+APLN,0.750614796924774,,,,False,False,False,False,False,0,gland development,1,,0,0.750614796924774
+DBH,-0.347140880455513,-0.725406535507631,,,False,False,False,False,False,0,leukocyte migration | leukocyte mediated immunity | epithelial cell proliferation,31,,0,0.725406535507631
+CSPG4,0.707068146363922,0.30472881745698,,,False,False,False,False,False,0,,0,,0,0.707068146363922
+SLC5A1,-0.196938238420168,-0.692530080158405,,,False,False,False,False,False,0,vascular process in circulatory system | import across plasma membrane | vascular transport,6,Mineral absorption,1,0.692530080158405
+PZP,-0.636059878289989,-0.648320655063144,,,False,False,False,False,False,0,multi-organism reproductive process | female pregnancy | multi-multicellular organism process,3,,0,0.648320655063144
+NTF3,-0.599643525113028,-0.104342372687453,,,False,False,False,False,False,0,chemotaxis | taxis | positive regulation of MAPK cascade,17,PI3K-Akt signaling pathway | Ras signaling pathway | MAPK signaling pathway,3,0.599643525113028
+GLS2,-0.452317633908371,-0.443318866911342,,,False,False,False,False,False,0,reactive oxygen species metabolic process | carboxylic acid biosynthetic process | organic acid biosynthetic process,3,Central carbon metabolism in cancer,1,0.452317633908371
+NRXN1,-0.252548408497064,-0.430669318318392,,,False,False,False,False,False,0,ERK1 and ERK2 cascade | positive regulation of ERK1 and ERK2 cascade | regulation of ERK1 and ERK2 cascade,41,Cell adhesion molecule (CAM) interaction,1,0.430669318318392
+DLEU7,-0.399673189240873,,,,False,False,False,False,False,0,,0,,0,0.399673189240873
+FAM83F,-0.385190904610665,,,,False,False,False,False,False,0,,0,,0,0.385190904610665
+ESM1,0.0,0.342982713916243,,,False,False,False,False,False,0,,0,,0,0.342982713916243
+CLEC4M,-0.330863345631857,-0.29162330619767,,,False,False,False,False,False,0,adaptive immune response | leukocyte cell-cell adhesion | cell recognition,16,Phagocytosis | Tuberculosis | IgSF CAM signaling,7,0.330863345631857
+CNDP1,-0.325739823957797,,,,False,False,False,False,False,0,,0,,0,0.325739823957797
+LYPD2,0.324696230495213,,,,False,False,False,False,False,0,,0,,0,0.324696230495213
+TARBP1,0.291920439142547,0.225361609855538,,,False,False,False,False,False,0,,0,,0,0.291920439142547
+CETP,0.0,-0.291901630411161,,,False,False,False,False,False,0,macrophage derived foam cell differentiation | foam cell differentiation | regulation of macrophage derived foam cell differentiation,6,,0,0.291901630411161
+KCNK17,-0.278599261263915,,,,False,False,False,False,False,0,,0,,0,0.278599261263915
+ENO3,-0.0254302739858728,-0.226438806337591,,,False,False,False,False,False,0,purine ribonucleotide catabolic process,1,Cytoskeleton in muscle cells | HIF-1 signaling pathway,2,0.226438806337591
+NOX4,0.182703519458591,0.203131863605676,,,False,False,False,False,False,0,regulation of DNA metabolic process | positive regulation of DNA metabolic process,2,,0,0.203131863605676
+PTH1R,0.0,-0.169223859999777,,,False,False,False,False,False,0,ossification | osteoblast differentiation | tissue remodeling,27,,0,0.169223859999777
+DIRAS3,-0.166095843665577,0.0,,,False,False,False,False,False,0,regulation of protein phosphorylation | regulation of phosphorylation,2,,0,0.166095843665577
+SMPD3,0.0,-0.144105434885748,,,False,False,False,False,False,0,leukocyte migration | regulation of leukocyte migration | extracellular matrix organization,54,,0,0.144105434885748
+IL1B,0.0,-0.0890402406024235,13.0,False,False,False,False,False,False,0,chemotaxis | taxis | adaptive immune response,239,Cytokine-cytokine receptor interaction | Malaria | Rheumatoid arthritis,30,0.0890402406024235
+CCL23,-0.0237609826491711,-0.0630787829998587,,,False,False,False,False,False,0,chemotaxis | taxis | cell chemotaxis,18,Viral protein interaction with cytokine and cytokine receptor | Cytokine-cytokine receptor interaction | Chemokine signaling pathway,3,0.0630787829998587
+CEP152,0.0581266155185432,0.0,,,False,False,False,False,False,0,membraneless organelle assembly | centrosome cycle | microtubule organizing center organization,6,,0,0.0581266155185432
+SIGLEC16,-0.0452454573653136,,,,False,False,False,False,False,0,positive regulation of cytokine production | defense response to bacterium | positive regulation of response to biotic stimulus,7,,0,0.0452454573653136
+GPR83,-0.0404652840838618,,,,False,False,False,False,False,0,phospholipase C-activating G protein-coupled receptor signaling pathway,1,,0,0.0404652840838618
+STAB2,-0.0316679112594848,0.0,,,False,False,False,False,False,0,defense response to bacterium | defense response to Gram-positive bacterium | receptor-mediated endocytosis,5,Efferocytosis,1,0.0316679112594848
+ZIC5,0.0265184791414191,,,,False,False,False,False,False,0,,0,,0,0.0265184791414191
+SOX10,0.0,-0.0260506710876784,,,False,False,False,False,False,0,morphogenesis of a branching structure | morphogenesis of a branching epithelium | gliogenesis,48,,0,0.0260506710876784
+PTGDR,0.0,-0.0114466491935703,,,False,False,False,False,False,0,myeloid leukocyte activation | leukocyte mediated immunity | cell activation involved in immune response,22,,0,0.0114466491935703
+CDKN2A,0.0,0.0048858911761615,,,False,False,False,False,False,0,regulation of cell cycle phase transition | mitotic cell cycle phase transition | regulation of mitotic cell cycle phase transition,15,Cell cycle | MicroRNAs in cancer | p53 signaling pathway,4,0.0048858911761615
+TOP2A,0.0019309155995981,0.0,47.0,True,False,True,False,True,False,2,chromosome segregation | nuclear chromosome segregation | nuclear division,17,,0,0.0019309155995981
+PRIM1,0.0,0.0,,,False,False,False,False,False,0,DNA replication | DNA-templated DNA replication | DNA replication initiation,3,DNA replication,1,0.0
+ZIC4,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+SOAT2,0.0,0.0,,,False,False,False,False,False,0,steroid metabolic process | cholesterol metabolic process | secondary alcohol metabolic process,5,,0,0.0
+MSI1,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+GPR88,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+CENPE,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,33,Motor proteins,1,0.0
+KIF18A,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,16,Motor proteins,1,0.0
+MCM10,0.0,0.0,,,False,False,False,False,False,0,DNA replication | DNA-templated DNA replication | DNA replication initiation,3,,0,0.0
+SHOX2,0.0,0.0,,,False,False,False,False,False,0,embryonic skeletal system morphogenesis | stem cell proliferation,2,,0,0.0
+RNF43,0.0,0.0,,,False,False,False,False,False,0,stem cell proliferation,1,,0,0.0
+MYCN,0.0,0.0,,,False,False,False,False,False,0,embryonic skeletal system morphogenesis | negative regulation of reactive oxygen species metabolic process,2,,0,0.0
+TDRKH,0.0,0.0,,,False,False,False,False,False,0,nuclear division | organelle fission | meiotic cell cycle,6,,0,0.0
+HIC2,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+NEIL3,0.0,0.0,,,False,False,False,False,False,0,interstrand cross-link repair,1,,0,0.0
+MAGEA1,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+TPX2,0.0,0.0,,,False,False,False,True,True,2,chromosome segregation | nuclear chromosome segregation | nuclear division,18,,0,0.0
+ARHGAP33,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+E2F7,0.0,,,,False,False,False,False,False,0,positive regulation of cell cycle process | regulation of cell cycle phase transition | mitotic cell cycle phase transition,30,,0,0.0
+GNG4,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+E2F1,0.0,0.0,,,False,False,False,False,False,0,regulation of cell cycle phase transition | mitotic cell cycle phase transition | regulation of mitotic cell cycle phase transition,15,Cell cycle | MicroRNAs in cancer | Human T-cell leukemia virus 1 infection,3,0.0
+PGC,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+CSMD1,0.0,,,,False,False,False,False,False,0,gland development,1,,0,0.0
+CAP2,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+GTSE1,0.0,0.0,,,False,False,False,False,False,0,signal transduction in response to DNA damage,1,p53 signaling pathway,1,0.0
+SEMA6C,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+SP5,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+HELLS,0.0,0.0,,,False,False,False,False,False,0,DNA recombination | recombinational repair | double-strand break repair via homologous recombination,4,,0,0.0
+KIFC1,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,16,Motor proteins,1,0.0
+DTL,0.0,0.0,,,False,False,False,False,False,0,positive regulation of cell cycle process | regulation of cell cycle phase transition | mitotic cell cycle phase transition,32,,0,0.0
+KIF14,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,30,Motor proteins,1,0.0
+ATAD2,0.0,0.0,,,False,False,False,False,False,0,protein-DNA complex organization | protein-DNA complex assembly,2,,0,0.0
+EZH2,0.0,0.0,,,False,False,False,False,False,0,positive regulation of cell cycle process | regulation of cell cycle phase transition | mitotic cell cycle phase transition,23,MicroRNAs in cancer,1,0.0
+HJURP,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | centromere complex assembly | chromatin remodeling at centromere,6,,0,0.0
+POLE2,0.0,0.0,,,False,False,False,False,False,0,DNA replication | DNA-templated DNA replication,2,DNA replication,1,0.0
+PAGE5,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+TCF19,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+PRAME,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+CCNA2,0.0,0.0,,,False,False,False,False,False,0,mitotic cell cycle phase transition | DNA replication | cell cycle G2/M phase transition,9,Cell cycle | Progesterone-mediated oocyte maturation | Human T-cell leukemia virus 1 infection,3,0.0
+C1QTNF3,0.0,0.0,,,False,False,False,False,False,0,lipid homeostasis,1,,0,0.0
+YBX2,0.0,0.0,,,False,False,False,False,False,0,female gamete generation,1,,0,0.0
+KIF15,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,16,Motor proteins,1,0.0
+ASF1B,0.0,0.0,,,False,False,False,False,False,0,protein-DNA complex organization | protein-DNA complex assembly,2,,0,0.0
+TNFSF4,0.0,0.0,,,False,False,False,False,False,0,DNA recombination | regulation of DNA metabolic process | regulation of DNA recombination,4,,0,0.0
+MTBP,0.0,0.0,,,False,False,False,False,False,0,nuclear division | organelle fission | mitotic nuclear division,30,Cell cycle,1,0.0
+PAGE4,0.0,0.0,,,False,False,False,False,False,0,negative regulation of reactive oxygen species metabolic process,1,,0,0.0
+GPC3,0.0,0.0,,,False,False,False,False,False,0,regulation of D-glucose import | positive regulation of D-glucose transmembrane transport | regulation of D-glucose transmembrane transport,5,,0,0.0
+CCNE1,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,32,Cell cycle | Oocyte meiosis | MicroRNAs in cancer,5,0.0
+FANCI,0.0,0.0,,,False,False,False,False,False,0,interstrand cross-link repair,1,Fanconi anemia pathway,1,0.0
+NPFFR2,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+TROAP,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+CDK1,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,74,Cell cycle | Homologous recombination | Oocyte meiosis,5,0.0
+ZNF572,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+ADM2,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+CKAP2L,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+UGT2B11,0.0,,,,False,False,False,False,False,0,steroid metabolic process,1,,0,0.0
+TRIP13,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,68,Cell cycle,1,0.0
+CDCA2,0.0,,,,False,False,False,False,False,0,chromosome segregation | nuclear division | organelle fission,7,,0,0.0
+CLDN15,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+FAM111B,0.0,,,,False,False,False,False,False,0,DNA replication,1,,0,0.0
+KRT20,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+HTR1D,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+AURKB,0.0,0.0,45.0,False,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,100,Cell cycle,1,0.0
+EME1,0.0,,,,False,False,False,False,False,0,nuclear division | organelle fission | regulation of cell cycle phase transition,29,Homologous recombination | Fanconi anemia pathway,2,0.0
+SPINK1,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+DNMT3B,0.0,0.0,,,False,False,False,False,False,0,,0,MicroRNAs in cancer,1,0.0
+LIN28B,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+NCAPH,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,28,,0,0.0
+AURKA,0.0,0.0,,,False,False,False,True,False,1,chromosome segregation | nuclear chromosome segregation | nuclear division,48,Oocyte meiosis | Progesterone-mediated oocyte maturation,2,0.0
+SLC26A6,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+BCAT2,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+RAD54B,0.0,0.0,,,False,False,False,False,False,0,nuclear division | organelle fission | meiotic cell cycle,14,Homologous recombination,1,0.0
+TLX1,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+ZSWIM5,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+TBC1D16,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+MCM2,0.0,0.0,,,False,False,False,False,False,0,DNA replication | DNA-templated DNA replication | DNA recombination,17,Cell cycle | Homologous recombination | DNA replication,3,0.0
+TM4SF20,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+C5orf34,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+ZWINT,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,66,,0,0.0
+COCH,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+RFPL4B,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+SPINK5,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+CCL25,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+MAGEC2,0.0,0.0,,,False,False,False,False,False,0,regulation of ubiquitin-protein transferase activity | regulation of transferase activity,2,,0,0.0
+PPP1R16A,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+CYP7A1,0.0,0.0,,,False,False,False,False,False,0,steroid metabolic process | cholesterol metabolic process | cholesterol biosynthetic process,8,,0,0.0
+COX7B2,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+THBS4,0.0,0.0,,,False,False,False,False,False,0,regulation of cell division | positive regulation of cell division,2,,0,0.0
+NEK2,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,33,,0,0.0
+GPR158,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+ASPM,0.0,0.0,48.0,True,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,18,,0,0.0
+DUSP9,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+IGF2BP3,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+NUF2,0.0,,50.0,True,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,60,,0,0.0
+FOXN4,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+SKA1,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,87,,0,0.0
+AFP,0.0,0.0,,,False,False,False,False,False,0,steroid metabolic process | female gamete generation,2,,0,0.0
+IGF2BP1,0.0,,,,False,False,False,False,False,0,,0,MicroRNAs in cancer,1,0.0
+FBXO43,0.0,,,,False,False,False,False,False,0,nuclear division | organelle fission | mitotic nuclear division,17,Oocyte meiosis,1,0.0
+KIF20A,0.0,0.0,45.0,True,False,False,False,False,False,0,cytokinesis | regulation of cytokinesis | regulation of cell division,5,Motor proteins,1,0.0
+SLC44A5,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+CELSR3,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+FAM83D,0.0,,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | positive regulation of cell cycle process,11,,0,0.0
+UBE2C,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,39,,0,0.0
+HMMR,0.0,0.0,,,False,False,False,True,False,1,,0,,0,0.0
+HOXA13,0.0,,,,False,False,False,False,False,0,nuclear division | organelle fission | mitotic nuclear division,12,,0,0.0
+ZIC2,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+MEP1A,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+TTC36,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+SPSB4,0.0,,,,False,False,False,False,False,0,positive regulation of protein modification process | rhythmic process,2,,0,0.0
+CYP3A4,0.0,0.0,,,False,False,False,False,False,0,response to xenobiotic stimulus | cellular response to xenobiotic stimulus | hormone metabolic process,12,Chemical carcinogenesis - DNA adducts | Metabolism of xenobiotics by cytochrome P450 | Drug metabolism - cytochrome P450,3,0.0
+AADAT,0.0,,,,False,False,False,False,False,0,benzene-containing compound metabolic process,1,,0,0.0
+RAB20,0.0,0.0,,,False,False,False,False,False,0,phagocytosis | intracellular monoatomic cation homeostasis | intracellular monoatomic ion homeostasis,5,,0,0.0
+LILRA1,0.0,0.0,,,False,False,False,False,False,0,adaptive immune response | interleukin-10-mediated signaling pathway,2,Osteoclast differentiation | B cell receptor signaling pathway,2,0.0
+TLR3,0.0,0.0,,,False,False,False,False,False,0,positive regulation of cytokine production | myeloid leukocyte activation | regulation of immune effector process,115,Toll-like receptor signaling pathway | Coronavirus disease | Influenza A,3,0.0
+HPS5,0.0,0.0,,,False,False,False,False,False,0,wound healing | hemostasis | blood coagulation,5,,0,0.0
+LRRK2,0.0,,,,False,False,False,False,False,0,positive regulation of cytokine production | myeloid leukocyte activation | positive regulation of cell activation,71,,0,0.0
+TMPRSS2,0.0,0.0,,,False,False,False,False,False,0,protein processing | symbiont entry into host | symbiont entry into host cell,11,Coronavirus disease | Influenza A | Transcriptional misregulation in cancer,4,0.0
+DPF3,0.0,0.0,,,False,False,False,False,False,0,muscle organ development,1,,0,0.0
+MCC,0.0,0.0,,,False,False,False,False,False,0,epithelial cell proliferation | negative regulation of cell motility | negative regulation of locomotion,11,,0,0.0
+SATB1,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+PDCD1LG2,0.0,0.0,,,False,False,False,False,False,0,adaptive immune response | leukocyte cell-cell adhesion | regulation of cell-cell adhesion,53,Cell adhesion molecule (CAM) interaction,1,0.0
+RASGEF1B,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+AMOTL2,0.0,0.0,,,False,False,False,False,False,0,ameboidal-type cell migration | Wnt signaling pathway | epithelial cell development,6,,0,0.0
+LCAT,0.0,0.0,,,False,False,False,False,False,0,response to copper ion | response to metal ion | secondary metabolic process,5,,0,0.0
+PLK3,0.0,0.0,,,False,False,False,False,False,0,regulation of phosphatidylinositol 3-kinase/protein kinase B signal transduction | phosphatidylinositol 3-kinase/protein kinase B signal transduction | response to reactive oxygen species,4,Tuberculosis | C-type lectin receptor signaling pathway,2,0.0
+LECT2,0.0,0.0,,,False,False,False,False,False,0,chemotaxis | taxis,2,,0,0.0
+PLIN2,0.0,0.0,,,False,False,False,False,False,0,response to xenobiotic stimulus | carboxylic acid transport | organic acid transport,6,,0,0.0
+CENPF,0.0,0.0,48.0,True,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,59,,0,0.0
+DCAF4L2,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+ANLN,0.0,,,,False,False,False,True,False,1,nuclear division | organelle fission | mitotic nuclear division,11,,0,0.0
+FOXM1,0.0,0.0,,,False,False,False,True,False,1,mitotic cell cycle phase transition | regulation of mitotic cell cycle | cell cycle G2/M phase transition,10,,0,0.0
+SCARA3,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+CDC20,0.0,0.0,52.0,True,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,79,Cell cycle | Oocyte meiosis | Human T-cell leukemia virus 1 infection,3,0.0
+NCAPG,0.0,0.0,44.0,False,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,20,,0,0.0
+CLGN,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+OTX1,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+CDKN3,0.0,0.0,,,False,False,False,True,False,1,mitotic cell cycle phase transition | G1/S transition of mitotic cell cycle | cell cycle G1/S phase transition,5,,0,0.0
+MELK,0.0,0.0,44.0,False,False,False,False,False,False,0,mitotic cell cycle phase transition | cell cycle G2/M phase transition | G2/M transition of mitotic cell cycle,3,,0,0.0
+MAGEA12,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+BUB1B,0.0,0.0,50.0,True,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,51,Cell cycle | Human T-cell leukemia virus 1 infection,2,0.0
+KIF4A,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,18,Motor proteins,1,0.0
+E2F8,0.0,0.0,,,False,False,False,False,False,0,positive regulation of cell cycle process | DNA replication | positive regulation of cell cycle,18,,0,0.0
+CCNE2,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,33,Cell cycle | Oocyte meiosis | MicroRNAs in cancer,5,0.0
+SP8,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+KIF2C,0.0,0.0,45.0,True,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,15,Motor proteins,1,0.0
+BUB1,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,55,Cell cycle | Oocyte meiosis | Progesterone-mediated oocyte maturation,3,0.0
+CCNB1,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,76,Cell cycle | Oocyte meiosis | p53 signaling pathway,4,0.0
+SQLE,0.0,0.0,,,False,False,False,False,False,0,membraneless organelle assembly | steroid metabolic process | cholesterol metabolic process,8,,0,0.0
+PLK1,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,106,Cell cycle | Oocyte meiosis | Progesterone-mediated oocyte maturation,3,0.0
+POLQ,0.0,0.0,,,False,False,False,False,False,0,DNA replication | DNA-templated DNA replication | DNA recombination,13,,0,0.0
+PRC1,0.0,0.0,,,False,False,False,True,False,1,chromosome segregation | nuclear chromosome segregation | nuclear division,18,,0,0.0
+COL2A1,0.0,0.0,,,False,False,False,False,False,0,embryonic skeletal system morphogenesis,1,,0,0.0
+FAM133A,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+RHBG,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+TTK,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,69,Cell cycle,1,0.0
+ISX,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+PBK,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+CCNB2,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,25,Cell cycle | Oocyte meiosis | p53 signaling pathway,5,0.0
+SPC25,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,53,,0,0.0
+EXO1,0.0,0.0,,,False,False,False,False,False,0,DNA replication | DNA-templated DNA replication | meiotic cell cycle,8,Homologous recombination,1,0.0
+KIF18B,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,10,Motor proteins,1,0.0
+CDCA8,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,81,,0,0.0
+DHRS2,0.0,0.0,,,False,False,False,False,False,0,steroid metabolic process,1,,0,0.0
+CENPI,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,12,,0,0.0
+UBE2T,0.0,,,,False,False,False,False,False,0,,0,Fanconi anemia pathway,1,0.0
+CDC25C,0.0,0.0,,,False,False,False,False,False,0,nuclear division | organelle fission | mitotic nuclear division,28,Cell cycle | Oocyte meiosis | MicroRNAs in cancer,4,0.0
+MKI67,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear division | organelle fission,7,,0,0.0
+CDCA3,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+CENPA,0.0,0.0,,,False,False,False,False,False,0,microtubule cytoskeleton organization involved in mitosis | kinetochore organization | centromere complex assembly,20,,0,0.0
+DLGAP5,0.0,0.0,44.0,False,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,46,,0,0.0
+CDCA5,0.0,,,,False,False,False,False,False,0,double-strand break repair | sister chromatid cohesion | mitotic sister chromatid cohesion,3,Cell cycle | MicroRNAs in cancer,2,0.0
+RAB11FIP4,0.0,,,,False,False,False,False,False,0,positive regulation of cell cycle process | positive regulation of cell cycle | cytokinesis,5,,0,0.0
+PHYHIPL,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+HIGD1B,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+MAPT,0.0,0.0,,,False,False,False,False,False,0,organelle fission | regulation of chromosome organization | membraneless organelle assembly,7,,0,0.0
+NR6A1,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+GINS4,0.0,0.0,,,False,False,False,False,False,0,DNA replication | DNA-templated DNA replication | DNA recombination,7,,0,0.0
+OIP5,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | centromere complex assembly | chromatin remodeling at centromere,6,,0,0.0
+SHCBP1,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+KCNK9,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+CCDC142,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+KNTC1,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,61,,0,0.0
+CDCA7,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+ARHGEF11,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+FLAD1,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+DIO2,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+CNTNAP4,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+ESCO2,0.0,,,,False,False,False,False,False,0,chromosome segregation | DNA replication | double-strand break repair,9,Cell cycle,1,0.0
+SCGN,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+MSH2,0.0,0.0,,,False,False,False,False,False,0,regulation of cell cycle phase transition | regulation of mitotic cell cycle | cell cycle checkpoint signaling,18,,0,0.0
+TBCE,0.0,0.0,,,False,False,False,False,False,0,microtubule cytoskeleton organization involved in mitosis | spindle organization | mitotic spindle organization,5,,0,0.0
+TINAG,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+FEN1,0.0,0.0,,,False,False,False,False,False,0,positive regulation of cell cycle process | DNA replication | positive regulation of cell cycle,16,DNA replication,1,0.0
+SFN,0.0,0.0,,,False,False,False,False,False,0,regulation of cell division | regulation of transferase activity | stem cell proliferation,3,Cell cycle | p53 signaling pathway,2,0.0
+BLM,0.0,0.0,,,False,False,False,False,False,0,regulation of cell cycle phase transition | mitotic cell cycle phase transition | DNA replication,41,Homologous recombination | Fanconi anemia pathway,2,0.0
+LRRC69,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+UCK2,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+CENPH,0.0,,,,False,False,False,False,False,0,chromosome segregation | microtubule cytoskeleton organization involved in mitosis | spindle organization,10,,0,0.0
+TOMM40L,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+SLC7A10,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+OLFML2A,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+MAPK8IP2,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+CCHCR1,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+TNNC1,0.0,0.0,,,False,False,False,False,False,0,,0,Motor proteins,1,0.0
+CLTCL1,0.0,0.0,,,False,False,False,False,False,0,regulation of D-glucose import | positive regulation of D-glucose transmembrane transport | regulation of D-glucose transmembrane transport,5,,0,0.0
+LRRC37A3,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+RDM1,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+SMYD3,0.0,0.0,,,False,False,False,False,False,0,protein-DNA complex organization | protein-DNA complex assembly,2,,0,0.0
+SAC3D1,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | spindle organization | spindle assembly,7,,0,0.0
+MYO1A,0.0,0.0,,,False,False,False,False,False,0,,0,Motor proteins,1,0.0
+CARD18,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+DSCR8,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+MESP2,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+GSTA4,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+SFTA1P,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+HOXD9,0.0,0.0,,,False,False,False,False,False,0,gland development | embryonic skeletal system morphogenesis | peripheral nervous system neuron development,4,,0,0.0
+PAGE1,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+DAPK2,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+DEPDC1B,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+RECQL4,0.0,0.0,,,False,False,False,False,False,0,DNA replication | DNA recombination | recombinational repair,6,Homologous recombination,1,0.0
+LIN9,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+MCM6,0.0,0.0,,,False,False,False,False,False,0,DNA replication | DNA-templated DNA replication | DNA recombination,15,Cell cycle | Homologous recombination | DNA replication,3,0.0
+HOXC6,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+GINS2,0.0,0.0,,,False,False,False,False,False,0,DNA replication | DNA recombination | recombinational repair,6,,0,0.0
+SOX12,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+ARHGAP11A,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+SUSD4,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+E2F2,0.0,0.0,,,False,False,False,False,False,0,,0,Cell cycle | MicroRNAs in cancer | Human T-cell leukemia virus 1 infection,3,0.0
+HHIPL2,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+SIX2,0.0,0.0,,,False,False,False,False,False,0,embryonic skeletal system morphogenesis | stem cell proliferation,2,,0,0.0
+BCL9,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+SMC1B,0.0,0.0,,,False,False,False,False,False,0,meiotic cell cycle | sister chromatid cohesion,2,Cell cycle | Oocyte meiosis,2,0.0
+ZFP41,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+TMEM106C,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+HOXD3,0.0,0.0,,,False,False,False,False,False,0,gland development | embryonic skeletal system morphogenesis,2,,0,0.0
+PFDN6,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+SLC7A11,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+DLX2,0.0,0.0,,,False,False,False,False,False,0,embryonic skeletal system morphogenesis,1,,0,0.0
+ALDH3A1,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+C1orf105,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+CHD1L,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+ASPSCR1,0.0,0.0,,,False,False,False,False,False,0,regulation of D-glucose import | regulation of D-glucose transmembrane transport | D-glucose import,3,,0,0.0
+C12orf56,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+FSTL5,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+MNS1,0.0,0.0,,,False,False,False,False,False,0,meiotic cell cycle | positive regulation of organelle organization,2,,0,0.0
+MSTO1,0.0,0.0,,,False,False,False,False,False,0,positive regulation of organelle organization,1,,0,0.0
+DSCC1,0.0,0.0,,,False,False,False,False,False,0,DNA replication | regulation of DNA metabolic process | sister chromatid cohesion,7,,0,0.0
+RASGRF2,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+STOX1,0.0,,,,False,False,False,False,False,0,positive regulation of cell cycle process | regulation of cell cycle phase transition | mitotic cell cycle phase transition,23,,0,0.0
+ADCY6,0.0,0.0,,,False,False,False,False,False,0,,0,Oocyte meiosis | Progesterone-mediated oocyte maturation | Human T-cell leukemia virus 1 infection,3,0.0
+SLCO6A1,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+ZNF251,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+POLA2,0.0,0.0,,,False,False,False,False,False,0,DNA replication | DNA-templated DNA replication | DNA replication initiation,3,DNA replication,1,0.0
+GPAA1,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+PSPH,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+MTMR7,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+DQX1,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+DNMT1,0.0,0.0,,,False,False,False,False,False,0,,0,MicroRNAs in cancer,1,0.0
+CKAP2,0.0,0.0,,,False,False,False,False,False,0,cytokinesis | negative regulation of organelle organization | mitotic cytokinesis,7,,0,0.0
+PXDNL,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+MEX3A,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+MAD2L1,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,65,Cell cycle | Oocyte meiosis | Progesterone-mediated oocyte maturation,4,0.0
+CRIP3,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+ENAH,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+RAD54L,0.0,0.0,,,False,False,False,False,False,0,nuclear division | organelle fission | meiotic cell cycle,14,Homologous recombination,1,0.0
+RBM24,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+KIF24,0.0,0.0,,,False,False,False,False,False,0,negative regulation of organelle organization | microtubule polymerization or depolymerization | microtubule depolymerization,3,Motor proteins,1,0.0
+DSN1,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | metaphase chromosome alignment,5,,0,0.0
+CSPG5,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+UPK3A,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+PRR11,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+MYBL2,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,13,,0,0.0
+FOXD2,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+MAGEC1,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+DEFB132,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+DLX6,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+CDKN2C,0.0,0.0,,,False,False,False,False,False,0,regulation of cell cycle phase transition | mitotic cell cycle phase transition | regulation of mitotic cell cycle phase transition,9,Cell cycle | Human T-cell leukemia virus 1 infection,2,0.0
+CEP55,0.0,0.0,,,False,False,False,False,False,0,cytokinesis | mitotic cytokinesis | cytoskeleton-dependent cytokinesis,3,,0,0.0
+CHEK1,0.0,0.0,,,False,False,False,False,False,0,nuclear division | organelle fission | mitotic nuclear division,53,Cell cycle | Homologous recombination | p53 signaling pathway,4,0.0
+MAEL,0.0,,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,12,,0,0.0
+CCDC34,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+RAD51,0.0,0.0,,,False,False,False,False,False,0,nuclear division | organelle fission | regulation of cell cycle phase transition,40,Homologous recombination | Fanconi anemia pathway,2,0.0
+RRM2,0.0,0.0,,,False,False,False,False,False,0,positive regulation of cell cycle process | regulation of cell cycle phase transition | mitotic cell cycle phase transition,15,p53 signaling pathway,1,0.0
+KIF11,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,18,Motor proteins,1,0.0
+HOXA10,0.0,0.0,,,False,False,False,False,False,0,gland development,1,,0,0.0
+IGSF1,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+C5orf58,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+KIF23,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,24,MicroRNAs in cancer | Motor proteins,2,0.0
+XRCC2,0.0,0.0,,,False,False,False,False,False,0,meiotic cell cycle | DNA recombination | recombinational repair,7,Homologous recombination,1,0.0
+TGM3,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+MAGEB2,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+HOXD10,0.0,0.0,,,False,False,False,False,False,0,negative regulation of cell cycle | embryonic skeletal system morphogenesis | peripheral nervous system neuron development,4,MicroRNAs in cancer,1,0.0
+NDC80,0.0,0.0,46.0,True,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,89,Cell cycle,1,0.0
+CDC6,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | sister chromatid segregation,56,Cell cycle,1,0.0
+SKA3,0.0,,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,87,,0,0.0
+CHRM3,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+MCM4,0.0,0.0,,,False,False,False,False,False,0,DNA replication | DNA-templated DNA replication | DNA recombination,15,Cell cycle | Homologous recombination | DNA replication,3,0.0
+RAD51AP1,0.0,0.0,,,False,False,False,False,False,0,nuclear division | organelle fission | positive regulation of cell cycle process,28,,0,0.0
+NECAB3,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+PLA2G1B,0.0,0.0,,,False,False,False,False,False,0,regulation of D-glucose import | regulation of D-glucose transmembrane transport | D-glucose import,3,,0,0.0
+SMPX,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+GDF2,0.0,0.0,,,False,False,False,False,False,0,positive regulation of cytokine production | regulation of vasculature development | regulation of angiogenesis,56,Cytokine-cytokine receptor interaction,1,0.0
+DNAH14,0.0,,,,False,False,False,False,False,0,,0,Motor proteins,1,0.0
+TRIM71,0.0,,,,False,False,False,False,False,0,mitotic cell cycle phase transition | G1/S transition of mitotic cell cycle | cell cycle G1/S phase transition,4,MicroRNAs in cancer,1,0.0
+ACSM1,0.0,0.0,,,False,False,False,False,False,0,lipid homeostasis,1,,0,0.0
+CENPK,0.0,,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,13,,0,0.0
+ZKSCAN3,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+SIX4,0.0,,,,False,False,False,False,False,0,membraneless organelle assembly | gland development | embryonic skeletal system morphogenesis,3,,0,0.0
+FLVCR1,0.0,,,,False,False,False,False,False,0,embryonic skeletal system morphogenesis,1,,0,0.0
+PTTG1,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,11,Cell cycle | Oocyte meiosis | Human T-cell leukemia virus 1 infection,3,0.0
+PPP2R2C,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+RACGAP1,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,28,,0,0.0
+JRK,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+FANCG,0.0,0.0,,,False,False,False,False,False,0,interstrand cross-link repair,1,Fanconi anemia pathway,1,0.0
+NKAIN2,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+RTKN2,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+NUPR1,0.0,0.0,,,False,False,False,False,False,0,positive regulation of cell cycle | negative regulation of cell cycle | negative regulation of organelle organization,3,,0,0.0
+BRIP1,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,26,Homologous recombination | Fanconi anemia pathway,2,0.0
+TK1,0.0,0.0,,,False,False,False,False,False,0,DNA replication | DNA-templated DNA replication | cell cycle DNA replication,5,,0,0.0
+NCAPG2,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,19,,0,0.0
+GREB1,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+CENPL,0.0,,,,False,False,False,False,False,0,chromosome segregation,1,,0,0.0
+ZNF648,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+MDK,0.0,0.0,,,False,False,False,False,False,0,regulation of cell division | gland development | liver development,6,,0,0.0
+ERCC6L,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+KCNU1,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+PYGO2,0.0,,,,False,False,False,False,False,0,gland development,1,,0,0.0
+HRCT1,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+SMC4,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,26,,0,0.0
+CHKA,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+PLXDC1,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+GPSM2,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | positive regulation of cell cycle process | positive regulation of cell cycle,15,,0,0.0
+BARD1,0.0,0.0,,,False,False,False,False,False,0,regulation of cell cycle phase transition | mitotic cell cycle phase transition | DNA replication,31,Homologous recombination,1,0.0
+GPR137C,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+SEMA5B,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+CRNDE,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+DNA2,0.0,0.0,,,False,False,False,False,False,0,regulation of cell cycle phase transition | DNA replication | DNA-templated DNA replication,18,Homologous recombination | DNA replication,2,0.0
+LUZP2,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+ZSCAN2,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+HCN3,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+TRAIP,0.0,0.0,,,False,False,False,False,False,0,DNA replication | DNA-templated DNA replication | DNA-templated DNA replication maintenance of fidelity,4,,0,0.0
+RNASEH2A,0.0,0.0,,,False,False,False,False,False,0,DNA replication,1,DNA replication,1,0.0
+STIL,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | positive regulation of cell cycle process | regulation of cell cycle phase transition,29,,0,0.0
+CHAF1A,0.0,0.0,,,False,False,False,False,False,0,DNA replication | protein-DNA complex organization | protein-DNA complex assembly,3,,0,0.0
+KPNA7,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+ACTN2,0.0,0.0,,,False,False,False,False,False,0,membraneless organelle assembly | positive regulation of organelle organization,2,,0,0.0
+ATAD5,0.0,0.0,,,False,False,False,False,False,0,positive regulation of cell cycle process | regulation of cell cycle phase transition | mitotic cell cycle phase transition,20,,0,0.0
+ZNF789,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+PTH2R,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+CENPM,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation,1,,0,0.0
+TMEM81,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+SCGB1D2,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+PLK4,0.0,0.0,,,False,False,False,False,False,0,positive regulation of cell cycle process | positive regulation of cell cycle | membraneless organelle assembly,10,,0,0.0
+ESPL1,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,59,Cell cycle | Oocyte meiosis | Human T-cell leukemia virus 1 infection,3,0.0
+MCM8,0.0,,,,False,False,False,False,False,0,DNA replication | DNA-templated DNA replication | DNA recombination,11,,0,0.0
+PFN4,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+SPAG5,0.0,0.0,,,False,False,False,False,False,0,chromosome segregation | nuclear chromosome segregation | nuclear division,22,,0,0.0
+FGF23,0.0,0.0,,,False,False,False,False,False,0,ERK1 and ERK2 cascade | positive regulation of ERK1 and ERK2 cascade | regulation of ERK1 and ERK2 cascade,33,PI3K-Akt signaling pathway | Pathways in cancer | Rap1 signaling pathway,6,0.0
+SPRY2,0.0,0.0,,,False,False,False,False,False,0,ERK1 and ERK2 cascade | positive regulation of ERK1 and ERK2 cascade | regulation of ERK1 and ERK2 cascade,67,,0,0.0
+VMO1,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+FHL2,0.0,0.0,,,False,False,False,False,False,0,ossification | calcium-mediated signaling | osteoblast differentiation,17,Osteoclast differentiation | Cytoskeleton in muscle cells,2,0.0
+C1QTNF7,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+TMEM154,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+PELI2,0.0,0.0,,,False,False,False,False,False,0,positive regulation of MAPK cascade | positive regulation of phosphorus metabolic process | positive regulation of phosphate metabolic process,11,,0,0.0
+THBS1,0.0,0.0,,,False,False,False,False,False,0,chemotaxis | taxis | cell chemotaxis,183,Malaria | Integrin signaling | Phagocytosis,11,0.0
+TSPYL5,0.0,0.0,,,False,False,False,False,False,0,positive regulation of phosphatidylinositol 3-kinase/protein kinase B signal transduction | regulation of phosphatidylinositol 3-kinase/protein kinase B signal transduction | phosphatidylinositol 3-kinase/protein kinase B signal transduction,4,,0,0.0
+SLCO1B3,0.0,0.0,,,False,False,False,False,False,0,response to xenobiotic stimulus | cellular response to xenobiotic stimulus | carboxylic acid transport,5,,0,0.0
+PTGIR,0.0,0.0,,,False,False,False,False,False,0,response to lipopolysaccharide | response to molecule of bacterial origin | positive regulation of cytosolic calcium ion concentration,10,Platelet activation,1,0.0
+IL6,0.0,0.0,,,False,False,False,False,False,0,chemotaxis | taxis | adaptive immune response,268,Viral protein interaction with cytokine and cytokine receptor | Cytokine-cytokine receptor interaction | Malaria,34,0.0
+SAMD5,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+MS4A6A,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+GGT5,0.0,0.0,,,False,False,False,False,False,0,icosanoid biosynthetic process | icosanoid metabolic process | leukotriene biosynthetic process,5,,0,0.0
+C1orf162,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+PROK2,0.0,,,,False,False,False,False,False,0,chemotaxis | taxis | positive regulation of cytosolic calcium ion concentration,10,,0,0.0
+NFAM1,0.0,,,,False,False,False,False,False,0,positive regulation of cytokine production | regulation of lymphocyte activation | immune response-regulating cell surface receptor signaling pathway,18,,0,0.0
+SLC16A4,0.0,0.0,,,False,False,False,False,False,0,carboxylic acid transport | organic acid transport | organic anion transport,3,,0,0.0
+HAS2,0.0,0.0,,,False,False,False,False,False,0,leukocyte cell-cell adhesion | regulation of cell-cell adhesion | regulation of leukocyte cell-cell adhesion,44,,0,0.0
+CNTN3,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+MT1A,0.0,,,,False,False,False,False,False,0,intracellular monoatomic cation homeostasis | intracellular monoatomic ion homeostasis | cellular response to metal ion,17,Mineral absorption,1,0.0
+HMOX1,0.0,0.0,5.0,False,False,False,False,False,False,0,leukocyte migration | positive regulation of cytokine production | regulation of leukocyte migration,57,Pathways in cancer | HIF-1 signaling pathway | Mineral absorption,3,0.0
+C1QB,0.0,0.0,,,False,False,False,False,False,0,adaptive immune response | leukocyte mediated immunity | humoral immune response,12,Staphylococcus aureus infection | Complement and coagulation cascades | Chagas disease,6,0.0
+CXCR2,0.0,0.0,7.0,False,False,False,False,False,False,0,chemotaxis | taxis | cell chemotaxis,25,Viral protein interaction with cytokine and cytokine receptor | Cytokine-cytokine receptor interaction | Chemokine signaling pathway,3,0.0
+THBD,0.0,0.0,6.0,False,False,False,False,False,False,0,response to lipopolysaccharide | response to molecule of bacterial origin | negative regulation of cell activation,35,Complement and coagulation cascades | AGE-RAGE signaling pathway in diabetic complications,2,0.0
+GPR65,0.0,0.0,,,False,False,False,False,False,0,leukocyte cell-cell adhesion | regulation of cell-cell adhesion | positive regulation of cytokine production,53,,0,0.0
+DSE,0.0,0.0,,,False,False,False,False,False,0,proteoglycan metabolic process | chondroitin sulfate proteoglycan metabolic process | protein O-linked glycosylation via xylose,7,Glycosaminoglycan biosynthesis - chondroitin sulfate / dermatan sulfate,1,0.0
+LIFR,0.0,0.0,,,False,False,False,False,False,0,,0,Cytokine-cytokine receptor interaction | JAK-STAT signaling pathway,2,0.0
+MT1M,0.0,0.0,,,False,False,False,False,False,0,intracellular monoatomic cation homeostasis | intracellular monoatomic ion homeostasis | cellular response to metal ion,17,Mineral absorption,1,0.0
+C9,0.0,0.0,,,False,False,False,False,False,0,adaptive immune response | leukocyte mediated immunity | cell killing,15,Amoebiasis | Complement and coagulation cascades | Coronavirus disease,4,0.0
+CLC,0.0,0.0,,,False,False,False,False,False,0,adaptive immune response | regulation of immune effector process | regulation of lymphocyte activation,33,,0,0.0
+WFDC1,0.0,0.0,,,False,False,False,False,False,0,regulation of inflammatory response | wound healing | negative regulation of response to external stimulus,9,,0,0.0
+LRAT,0.0,0.0,,,False,False,False,False,False,0,response to retinoic acid | response to vitamin | response to leukemia inhibitory factor,9,,0,0.0
+RBMS3,0.0,0.0,,,False,False,False,False,False,0,response to tumor cell | Wnt signaling pathway | defense response to tumor cell,6,,0,0.0
+HAMP,0.0,0.0,,,False,False,False,False,False,0,cell killing | humoral immune response | defense response to bacterium,26,TGF-beta signaling pathway,1,0.0
+TACSTD2,0.0,0.0,,,False,False,False,False,False,0,negative regulation of cell adhesion | cell-substrate adhesion | morphogenesis of a branching structure,41,,0,0.0
+ADAMTSL2,0.0,0.0,,,False,False,False,False,False,0,extracellular matrix organization | extracellular structure organization | external encapsulating structure organization,17,,0,0.0
+SIRPB1,0.0,0.0,,,False,False,False,False,False,0,leukocyte cell-cell adhesion | regulation of cell-cell adhesion | regulation of leukocyte cell-cell adhesion,17,Osteoclast differentiation | Efferocytosis,2,0.0
+LILRB5,0.0,0.0,,,False,False,False,False,False,0,adaptive immune response,1,Osteoclast differentiation | B cell receptor signaling pathway,2,0.0
+SIGLEC7,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+SCRG1,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+IL33,0.0,0.0,,,False,False,False,False,False,0,adaptive immune response | leukocyte migration | positive regulation of cytokine production,99,Cytokine-cytokine receptor interaction | Influenza A,2,0.0
+TMEM26,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+CLRN3,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+DPT,0.0,0.0,,,False,False,False,False,False,0,extracellular matrix organization | extracellular structure organization | external encapsulating structure organization,4,,0,0.0
+PTGER2,0.0,0.0,,,False,False,False,False,False,0,response to lipopolysaccharide | response to molecule of bacterial origin | positive regulation of cytosolic calcium ion concentration,14,Pathways in cancer | Efferocytosis,2,0.0
+MXRA5,0.0,0.0,,,False,False,False,False,False,0,response to transforming growth factor beta,1,,0,0.0
+EGR2,0.0,0.0,,,False,False,False,False,False,0,gliogenesis | ossification | positive regulation of cell development,26,C-type lectin receptor signaling pathway | Human T-cell leukemia virus 1 infection,2,0.0
+DACH1,0.0,0.0,,,False,False,False,False,False,0,epithelial cell proliferation | negative regulation of cell motility | negative regulation of locomotion,7,,0,0.0
+CLSTN2,0.0,0.0,,,False,False,False,False,False,0,cell-cell adhesion via plasma-membrane adhesion molecules | regulation of cell junction assembly | regulation of nervous system development,13,,0,0.0
+NR4A3,0.0,0.0,,,False,False,False,False,False,0,leukocyte cell-cell adhesion | regulation of cell-cell adhesion | positive regulation of cytokine production,71,Transcriptional misregulation in cancer,1,0.0
+MASP1,0.0,0.0,5.0,False,False,False,False,False,False,0,regulation of immune effector process | cell killing | humoral immune response,21,Staphylococcus aureus infection | Complement and coagulation cascades | Coronavirus disease,3,0.0
+ANK3,0.0,0.0,,,False,False,False,False,False,0,regulation of cell-cell adhesion | positive regulation of cell adhesion | positive regulation of cell-cell adhesion,19,IgSF CAM signaling | Proteoglycans in cancer | Cytoskeleton in muscle cells,3,0.0
+SIGLEC9,0.0,0.0,,,False,False,False,False,False,0,,0,Neutrophil extracellular trap formation,1,0.0
+PLP1,0.0,0.0,,,False,False,False,False,False,0,gliogenesis | glial cell differentiation | glial cell development,15,,0,0.0
+TCF21,0.0,0.0,,,False,False,False,False,False,0,morphogenesis of a branching structure | morphogenesis of a branching epithelium | mesenchyme development,49,,0,0.0
+EGR3,0.0,0.0,,,False,False,False,False,False,0,chemotaxis | taxis | cell chemotaxis,48,C-type lectin receptor signaling pathway,1,0.0
+CD244,0.0,0.0,,,False,False,False,False,False,0,adaptive immune response | positive regulation of cytokine production | regulation of immune effector process,24,IgSF CAM signaling | Natural killer cell mediated cytotoxicity,2,0.0
+CRP,0.0,0.0,,,False,False,False,False,False,0,leukocyte proliferation | mononuclear cell proliferation | regulation of leukocyte proliferation,33,,0,0.0
+SIGLEC8,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+SPIC,0.0,,,,False,False,False,False,False,0,in utero embryonic development,1,,0,0.0
+KBTBD11,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+LILRA5,0.0,0.0,,,False,False,False,False,False,0,positive regulation of cytokine production | positive regulation of cell activation | positive regulation of MAPK cascade,51,Osteoclast differentiation | B cell receptor signaling pathway,2,0.0
+KCNJ15,0.0,0.0,,,False,False,False,False,False,0,regulation of monoatomic ion transport | regulation of transmembrane transport | regulation of monoatomic ion transmembrane transport,4,,0,0.0
+FGL2,0.0,0.0,,,False,False,False,False,False,0,leukocyte cell-cell adhesion | regulation of cell-cell adhesion | regulation of leukocyte cell-cell adhesion,37,,0,0.0
+TNXB,0.0,0.0,,,False,False,False,False,False,0,extracellular matrix organization | extracellular structure organization | external encapsulating structure organization,25,Integrin signaling | PI3K-Akt signaling pathway | ECM-receptor interaction,4,0.0
+RIC3,0.0,0.0,,,False,False,False,False,False,0,positive regulation of cytosolic calcium ion concentration | positive regulation of protein localization to cell surface,2,,0,0.0
+ANKRD55,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+AXL,0.0,0.0,,,False,False,False,False,False,0,regulation of immune effector process | regulation of lymphocyte activation | positive regulation of cell activation,78,Efferocytosis,1,0.0
+ID1,0.0,0.0,,,False,False,False,False,False,0,regulation of vasculature development | regulation of angiogenesis | ossification,33,Rap1 signaling pathway | TGF-beta signaling pathway | Hippo signaling pathway,3,0.0
+ALLC,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+CD163,0.0,0.0,5.0,False,False,False,True,False,False,1,acute inflammatory response | acute-phase response,2,,0,0.0
+TMEM132C,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+TEK,0.0,0.0,,,False,False,False,False,False,0,positive regulation of cell adhesion | ERK1 and ERK2 cascade | positive regulation of ERK1 and ERK2 cascade,61,Rheumatoid arthritis | PI3K-Akt signaling pathway | Rap1 signaling pathway,6,0.0
+SLAIN1,0.0,,,,False,False,False,False,False,0,positive regulation of supramolecular fiber organization | positive regulation of protein-containing complex assembly,2,,0,0.0
+SYT9,0.0,,,,False,False,False,False,False,0,regulated exocytosis | exocytosis | regulation of regulated secretory pathway,5,,0,0.0
+ADAMTS1,0.0,0.0,,,False,False,False,False,False,0,extracellular matrix organization | extracellular structure organization | external encapsulating structure organization,34,,0,0.0
+APOF,0.0,0.0,,,False,False,False,False,False,0,alcohol metabolic process,1,,0,0.0
+GSTM5,0.0,0.0,,,False,False,False,False,False,0,,0,Pathways in cancer | Chemical carcinogenesis - DNA adducts | Metabolism of xenobiotics by cytochrome P450,4,0.0
+SERPINB8,0.0,0.0,,,False,False,False,False,False,0,regulation of hydrolase activity | negative regulation of peptidase activity | regulation of peptidase activity,5,,0,0.0
+MS4A7,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+GDF6,0.0,,,,False,False,False,False,False,0,positive regulation of MAPK cascade | renal system development | kidney development,23,Cytokine-cytokine receptor interaction | TGF-beta signaling pathway | Hippo signaling pathway,3,0.0
+EFNB3,0.0,0.0,,,False,False,False,False,False,0,leukocyte cell-cell adhesion | regulation of cell-cell adhesion | regulation of leukocyte cell-cell adhesion,29,,0,0.0
+TSLP,0.0,,,,False,False,False,False,False,0,positive regulation of cytokine production | myeloid leukocyte activation | positive regulation of cell activation,36,Cytokine-cytokine receptor interaction | JAK-STAT signaling pathway,2,0.0
+FOSL1,0.0,0.0,,,False,False,False,False,False,0,chemotaxis | taxis | cellular defense response,20,Osteoclast differentiation | IL-17 signaling pathway | Human T-cell leukemia virus 1 infection,3,0.0
+FOXF1,0.0,0.0,,,False,False,False,False,False,0,myeloid leukocyte activation | regulation of immune effector process | leukocyte mediated immunity,74,,0,0.0
+GREM2,0.0,0.0,,,False,False,False,False,False,0,regulation of cellular response to growth factor stimulus | transforming growth factor beta receptor superfamily signaling pathway | cell surface receptor protein serine/threonine kinase signaling pathway,13,TGF-beta signaling pathway,1,0.0
+LRRC4,0.0,,,,False,False,False,False,False,0,cell-cell adhesion via plasma-membrane adhesion molecules | regulation of trans-synaptic signaling | modulation of chemical synaptic transmission,6,Cell adhesion molecule (CAM) interaction,1,0.0
+SAMSN1,0.0,0.0,,,False,False,False,False,False,0,adaptive immune response | regulation of lymphocyte activation | negative regulation of cell activation,16,,0,0.0
+FCN1,0.0,0.0,,,False,False,False,False,False,0,positive regulation of cytokine production | regulation of immune effector process | immune response-regulating cell surface receptor signaling pathway,36,Phagocytosis,1,0.0
+MT1P3,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+SLC4A4,0.0,0.0,,,False,False,False,False,False,0,positive regulation of phosphorus metabolic process | positive regulation of phosphate metabolic process | vascular process in circulatory system,10,,0,0.0
+BMP5,0.0,0.0,,,False,False,False,False,False,0,leukocyte migration | mononuclear cell migration | regulation of leukocyte migration,63,Cytokine-cytokine receptor interaction | TGF-beta signaling pathway | Hippo signaling pathway,3,0.0
+CDHR2,0.0,0.0,,,False,False,False,False,False,0,cell-cell adhesion via plasma-membrane adhesion molecules | detection of biotic stimulus | axonogenesis,6,,0,0.0
+SVEP1,0.0,0.0,,,False,False,False,False,False,0,positive regulation of cell activation | wound healing | cell-substrate adhesion,21,,0,0.0
+INMT,0.0,,,,False,False,False,False,False,0,response to toxic substance,1,,0,0.0
+PTGIS,0.0,0.0,,,False,False,False,False,False,0,regulation of inflammatory response | regulation of vasculature development | regulation of angiogenesis,35,,0,0.0
+OIT3,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+IL1RL1,0.0,0.0,,,False,False,False,False,False,0,adaptive immune response | positive regulation of cytokine production | myeloid leukocyte activation,31,Cytokine-cytokine receptor interaction,1,0.0
+GAS1,0.0,0.0,,,False,False,False,False,False,0,protein processing | cellular response to vascular endothelial growth factor stimulus | regulation of protein processing,7,,0,0.0
+SCN7A,0.0,0.0,,,False,False,False,False,False,0,response to osmotic stress | muscle system process | cellular response to osmotic stress,3,,0,0.0
+CXCL14,0.0,0.0,,,False,False,False,False,False,0,chemotaxis | taxis | cell chemotaxis,10,Viral protein interaction with cytokine and cytokine receptor | Cytokine-cytokine receptor interaction | Chemokine signaling pathway,3,0.0
+TFPI2,0.0,0.0,,,False,False,False,False,False,0,wound healing | hemostasis | blood coagulation,5,,0,0.0
+TIMD4,0.0,,,,False,False,False,False,False,0,"phagocytosis | phagocytosis, engulfment | plasma membrane invagination",5,Phagocytosis | Efferocytosis,2,0.0
+CILP,0.0,0.0,,,False,False,False,False,False,0,response to transforming growth factor beta | regulation of cellular response to growth factor stimulus | cellular response to transforming growth factor beta stimulus,14,,0,0.0
+HHIP,0.0,,,,False,False,False,False,False,0,morphogenesis of a branching structure | morphogenesis of a branching epithelium | regulation of cellular response to growth factor stimulus,15,Pathways in cancer,1,0.0
+SYNPO2,0.0,0.0,,,False,False,False,False,False,0,regulation of protein phosphorylation | regulation of phosphorylation | regulation of actin filament-based process,5,Cytoskeleton in muscle cells,1,0.0
+DCN,0.0,0.0,,,True,False,False,False,False,1,regulation of vasculature development | regulation of angiogenesis | positive regulation of phosphatidylinositol 3-kinase/protein kinase B signal transduction,20,Proteoglycans in cancer | Cytoskeleton in muscle cells | TGF-beta signaling pathway,3,0.0
+NCAM1,0.0,0.0,,,False,False,False,False,False,0,mesenchyme development | mesenchymal cell differentiation | axon guidance,12,"Cell adhesion molecule (CAM) interaction | IgSF CAM signaling | Virion - Ebolavirus, Lyssavirus and Morbillivirus",3,0.0
+PLAC8,0.0,0.0,,,False,False,False,False,False,0,defense response to bacterium | temperature homeostasis | positive regulation of cold-induced thermogenesis,6,,0,0.0
+LYVE1,0.0,0.0,,,False,False,False,False,False,0,leukocyte migration | regulation of leukocyte migration | positive regulation of leukocyte migration,10,,0,0.0
+NUDT10,0.0,,,,False,False,False,False,False,0,inositol phosphate metabolic process | purine ribonucleotide catabolic process | alcohol metabolic process,3,,0,0.0
+HGF,0.0,0.0,,,False,False,False,False,False,0,chemotaxis | taxis | cell chemotaxis,46,Malaria | Integrin signaling | PI3K-Akt signaling pathway,9,0.0
+PAMR1,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+CD5L,0.0,0.0,,,False,False,False,False,False,0,regulation of immune effector process | cell killing | humoral immune response,10,,0,0.0
+FREM2,0.0,,,,False,False,False,False,False,0,renal system development | kidney development | visual system development,5,Integrin signaling | ECM-receptor interaction,2,0.0
+FPR2,0.0,0.0,,,False,False,False,False,False,0,chemotaxis | taxis | cell chemotaxis,71,Staphylococcus aureus infection | Neutrophil extracellular trap formation,2,0.0
+MFAP4,0.0,0.0,,,False,False,False,False,False,0,extracellular matrix organization | extracellular structure organization | external encapsulating structure organization,6,,0,0.0
+S100A12,0.0,0.0,,,False,False,False,False,False,0,chemotaxis | taxis | cell chemotaxis,48,,0,0.0
+PLCXD3,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+CLEC1B,0.0,0.0,,,False,False,False,False,False,0,myeloid cell differentiation,1,C-type lectin receptor signaling pathway,1,0.0
+CLIC6,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+CFTR,0.0,0.0,,,False,False,False,False,False,0,regulation of body fluid levels | positive regulation of monoatomic ion transport | regulation of monoatomic ion transport,32,Phagocytosis,1,0.0
+FCN2,0.0,0.0,6.0,False,False,False,False,False,False,0,regulation of immune effector process | immune response-regulating cell surface receptor signaling pathway | cell killing,35,Phagocytosis,1,0.0
+VTCN1,0.0,0.0,,,False,False,False,False,False,0,adaptive immune response | leukocyte cell-cell adhesion | regulation of cell-cell adhesion,45,Cell adhesion molecule (CAM) interaction,1,0.0
+MARCO,0.0,0.0,,,False,False,False,False,False,0,ERK1 and ERK2 cascade | positive regulation of ERK1 and ERK2 cascade | regulation of ERK1 and ERK2 cascade,13,Phagocytosis,1,0.0
+FCN3,0.0,0.0,6.0,False,False,False,False,False,False,0,regulation of immune effector process | immune response-regulating cell surface receptor signaling pathway | cell killing,33,Phagocytosis,1,0.0
+C7,0.0,0.0,,,False,False,False,False,False,0,adaptive immune response | leukocyte mediated immunity | cell killing,15,Complement and coagulation cascades | Coronavirus disease | Regulation of actin cytoskeleton,3,0.0
+RSPO3,0.0,,,,False,False,False,False,False,0,morphogenesis of a branching structure | morphogenesis of a branching epithelium | tissue remodeling,19,,0,0.0
+CRHBP,0.0,0.0,,,False,False,False,False,False,0,cellular response to tumor necrosis factor | response to tumor necrosis factor | regulated exocytosis,25,,0,0.0
+GPM6A,0.0,0.0,,,False,False,False,False,False,0,stem cell differentiation | calcium ion transport | visual system development,11,,0,0.0
+FAM180A,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+SFRP5,0.0,0.0,,,False,False,False,False,False,0,regulation of phosphatidylinositol 3-kinase/protein kinase B signal transduction | phosphatidylinositol 3-kinase/protein kinase B signal transduction | digestive system development,10,,0,0.0
+BMPER,0.0,0.0,,,False,False,False,False,False,0,ERK1 and ERK2 cascade | positive regulation of ERK1 and ERK2 cascade | regulation of ERK1 and ERK2 cascade,34,,0,0.0
+GABRP,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+SFRP1,0.0,0.0,,,False,False,False,False,False,0,regulation of lymphocyte activation | positive regulation of cell adhesion | lymphocyte differentiation,142,,0,0.0
+HAND2,0.0,0.0,,,False,False,False,False,False,0,ERK1 and ERK2 cascade | positive regulation of ERK1 and ERK2 cascade | regulation of ERK1 and ERK2 cascade,40,,0,0.0
+SRPX,0.0,0.0,,,False,False,False,False,False,0,phagocytosis | detection of biotic stimulus | positive regulation of apoptotic process,7,,0,0.0
+COLEC10,0.0,0.0,4.0,False,False,False,False,False,False,0,chemotaxis | taxis | regulation of immune effector process,27,,0,0.0
+FPR1,0.0,0.0,,,False,False,False,False,False,0,chemotaxis | taxis | immune response-regulating cell surface receptor signaling pathway,9,Staphylococcus aureus infection | Rap1 signaling pathway | Neutrophil extracellular trap formation,3,0.0
+CFP,0.0,0.0,,,False,False,False,False,False,0,regulation of immune effector process | humoral immune response | phagocytosis,20,,0,0.0
+CDH19,0.0,0.0,,,False,False,False,False,False,0,cell-cell adhesion via plasma-membrane adhesion molecules | cell-cell junction organization | homophilic cell adhesion via plasma membrane adhesion molecules,3,,0,0.0
+FCGR3B,0.0,0.0,,,False,False,False,False,False,0,adaptive immune response | leukocyte mediated immunity | immune response-regulating cell surface receptor signaling pathway,16,Osteoclast differentiation | Staphylococcus aureus infection | Leishmaniasis,7,0.0
+PDGFRA,0.0,0.0,,,False,False,False,False,False,0,chemotaxis | taxis | cell chemotaxis,91,Integrin signaling | PI3K-Akt signaling pathway | Pathways in cancer,11,0.0
+OLFML3,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+NAT2,0.0,0.0,,,False,False,False,False,False,0,response to xenobiotic stimulus | cellular response to xenobiotic stimulus,2,Chemical carcinogenesis - DNA adducts,1,0.0
+CCDC3,0.0,,,,False,False,False,False,False,0,cellular response to tumor necrosis factor | response to tumor necrosis factor | fat cell differentiation,3,,0,0.0
+NRG1,0.0,0.0,,,False,False,False,False,False,0,chemotaxis | taxis | positive regulation of cell adhesion,73,,0,0.0
+VIPR1,0.0,0.0,,,False,False,False,False,False,0,adenylate cyclase-modulating G protein-coupled receptor signaling pathway | adenylate cyclase-activating G protein-coupled receptor signaling pathway,2,,0,0.0
+NXF3,0.0,0.0,,,False,False,False,False,False,0,,0,Influenza A,1,0.0
+CR1,0.0,0.0,,,False,False,False,False,False,0,adaptive immune response | leukocyte cell-cell adhesion | regulation of cell-cell adhesion,120,Malaria | Hematopoietic cell lineage | Leishmaniasis,8,0.0
+COLEC11,0.0,0.0,,,False,False,False,False,False,0,regulation of immune effector process | immune response-regulating cell surface receptor signaling pathway | humoral immune response,25,Phagocytosis,1,0.0
+RASD1,0.0,,,,False,False,False,False,False,0,nitric oxide mediated signal transduction,1,,0,0.0
+DNASE1L3,0.0,0.0,,,False,False,False,False,False,0,myeloid leukocyte activation | regulation of immune effector process | leukocyte mediated immunity,20,,0,0.0
+NGFR,0.0,0.0,,,False,False,False,False,False,0,epithelial cell proliferation | negative regulation of cell motility | negative regulation of locomotion,46,Cytokine-cytokine receptor interaction | PI3K-Akt signaling pathway | Rap1 signaling pathway,7,0.0
+P2RY13,0.0,0.0,,,False,False,False,False,False,0,purinergic nucleotide receptor signaling pathway | G protein-coupled purinergic nucleotide receptor signaling pathway,2,,0,0.0
+MFSD2A,0.0,,,,False,False,False,False,False,0,vascular process in circulatory system | tissue homeostasis | anatomical structure homeostasis,13,,0,0.0
+LILRA2,0.0,0.0,,,False,False,False,False,False,0,positive regulation of cytokine production | myeloid leukocyte activation | immune response-regulating cell surface receptor signaling pathway,56,Osteoclast differentiation | B cell receptor signaling pathway,2,0.0
+ZFPM2,0.0,0.0,,,False,False,False,False,False,0,mesenchyme development | muscle cell proliferation | lung development,35,,0,0.0
+C1QTNF1,0.0,0.0,,,False,False,False,False,False,0,regulation of cell-cell adhesion | positive regulation of MAPK cascade | negative regulation of cell activation,44,,0,0.0
+CRISPLD2,0.0,0.0,,,False,False,False,False,False,0,extracellular matrix organization | extracellular structure organization | external encapsulating structure organization,8,,0,0.0
+MMRN1,0.0,0.0,,,False,False,False,False,False,0,regulation of cell-cell adhesion | positive regulation of cell adhesion | positive regulation of cell-cell adhesion,33,,0,0.0
+PDZRN4,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+SELP,0.0,0.0,,,False,False,False,False,False,0,leukocyte cell-cell adhesion | leukocyte migration | regulation of cell-cell adhesion,37,Malaria | Cell adhesion molecule (CAM) interaction | Staphylococcus aureus infection,6,0.0
+PTGS2,0.0,0.0,,,False,False,False,False,False,0,positive regulation of cytokine production | regulation of inflammatory response | positive regulation of inflammatory response,66,Leishmaniasis | TNF signaling pathway | Pathways in cancer,8,0.0
+ANGPTL6,0.0,,,,False,False,False,False,False,0,wound healing | hemostasis | blood coagulation,5,,0,0.0
+NPY1R,0.0,0.0,,,False,False,False,False,False,0,adenylate cyclase-modulating G protein-coupled receptor signaling pathway | heart morphogenesis | adenylate cyclase-inhibiting G protein-coupled receptor signaling pathway,5,,0,0.0
+ST6GAL2,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+IGHM,0.0,0.0,,,False,False,False,False,False,0,adaptive immune response | immune response-regulating cell surface receptor signaling pathway | humoral immune response,13,,0,0.0
+S100A8,0.0,0.0,,,False,False,False,False,False,0,chemotaxis | taxis | cell chemotaxis,43,IL-17 signaling pathway,1,0.0
+VSIG4,0.0,0.0,,,False,False,False,False,False,0,leukocyte cell-cell adhesion | regulation of cell-cell adhesion | regulation of leukocyte cell-cell adhesion,43,Complement and coagulation cascades,1,0.0
+ITLN1,0.0,,,,False,False,False,False,False,0,positive regulation of phosphorus metabolic process | positive regulation of phosphate metabolic process | positive regulation of protein phosphorylation,11,,0,0.0
+PRKAR2B,0.0,0.0,,,False,False,False,False,False,0,adenylate cyclase-modulating G protein-coupled receptor signaling pathway | regulation of trans-synaptic signaling | modulation of chemical synaptic transmission,7,,0,0.0
+CCL2,0.0,0.0,8.0,False,True,True,True,False,True,4,chemotaxis | taxis | cell chemotaxis,106,Viral protein interaction with cytokine and cytokine receptor | Cytokine-cytokine receptor interaction | Malaria,14,0.0
+CCBE1,0.0,,,,False,False,False,False,False,0,positive regulation of cytokine production | regulation of vasculature development | regulation of angiogenesis,24,,0,0.0
+HBD,0.0,0.0,,,False,False,False,False,False,0,myeloid cell differentiation | homeostasis of number of cells | myeloid cell development,3,,0,0.0
+CXCL12,0.0,0.0,,,True,True,True,False,True,4,chemotaxis | taxis | cell chemotaxis,109,Viral protein interaction with cytokine and cytokine receptor | Cytokine-cytokine receptor interaction | Rheumatoid arthritis,8,0.0
+CNTN4,0.0,,,,False,False,False,False,False,0,cell recognition | cell-cell adhesion via plasma-membrane adhesion molecules | axon guidance,9,,0,0.0
+STEAP4,0.0,0.0,,,False,False,False,False,False,0,intracellular monoatomic cation homeostasis | intracellular monoatomic ion homeostasis | protein homotrimerization,5,,0,0.0
+LHX2,0.0,0.0,,,False,False,False,False,False,0,axon guidance | neuron projection guidance | axonogenesis,11,,0,0.0
+SYTL5,0.0,,,,False,False,False,False,False,0,exocytosis,1,,0,0.0
+TBXA2R,0.0,0.0,,,False,False,False,False,False,0,response to lipopolysaccharide | response to molecule of bacterial origin | cellular response to lipopolysaccharide,51,Platelet activation,1,0.0
+ECM1,0.0,0.0,,,False,False,False,False,False,0,leukocyte migration | mononuclear cell migration | regulation of leukocyte migration,42,,0,0.0
+PRELP,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+VWA2,0.0,,,,False,False,False,False,False,0,cell-substrate adhesion | cell-matrix adhesion,2,,0,0.0
+SLC8A1,0.0,0.0,,,False,False,False,False,False,0,positive regulation of cytosolic calcium ion concentration | ossification | calcium-mediated signaling,49,Protein digestion and absorption | Hypertrophic cardiomyopathy | Mineral absorption,3,0.0
+TRPV6,0.0,0.0,,,False,False,False,False,False,0,regulated exocytosis | exocytosis | endocrine process,16,Mineral absorption,1,0.0
+ADH4,0.0,,,,False,False,False,False,False,0,detoxification | hormone metabolic process | response to toxic substance,6,Metabolism of xenobiotics by cytochrome P450 | Drug metabolism - cytochrome P450,2,0.0
+MAFF,0.0,0.0,,,False,False,False,False,False,0,multi-organism reproductive process | multi-multicellular organism process | parturition,7,,0,0.0
+VNN1,0.0,0.0,,,False,False,False,False,False,0,leukocyte cell-cell adhesion | regulation of cell-cell adhesion | regulation of leukocyte cell-cell adhesion,30,,0,0.0
+NEGR1,0.0,,,,False,False,False,False,False,0,regulation of body fluid levels | gliogenesis | calcium-mediated signaling,18,Cell adhesion molecule (CAM) interaction,1,0.0
+CYP39A1,0.0,0.0,,,False,False,False,False,False,0,carboxylic acid biosynthetic process | organic acid biosynthetic process | alcohol metabolic process,4,,0,0.0
+NCOA7,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+GLP2R,0.0,0.0,,,False,False,False,False,False,0,adenylate cyclase-modulating G protein-coupled receptor signaling pathway,1,,0,0.0
+IL2RB,0.0,0.0,,,False,False,False,False,False,0,adaptive immune response | leukocyte mediated immunity | lymphocyte mediated immunity,14,Viral protein interaction with cytokine and cytokine receptor | Cytokine-cytokine receptor interaction | PI3K-Akt signaling pathway,10,0.0
+KCNA3,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+ESR1,0.0,0.0,,,False,False,False,False,False,0,regulation of inflammatory response | positive regulation of cytosolic calcium ion concentration | morphogenesis of a branching structure,65,Pathways in cancer | Proteoglycans in cancer,2,0.0
+ITGA9,0.0,0.0,5.0,False,False,False,False,False,False,0,chemotaxis | taxis | cell chemotaxis,21,Cell adhesion molecule (CAM) interaction | Integrin signaling | PI3K-Akt signaling pathway,8,0.0
+EPHA2,0.0,0.0,,,False,False,False,False,False,0,chemotaxis | taxis | cell chemotaxis,69,PI3K-Akt signaling pathway | Rap1 signaling pathway | Ras signaling pathway,4,0.0
+CYP26A1,0.0,0.0,,,False,False,False,False,False,0,renal system development | kidney development | response to xenobiotic stimulus,8,,0,0.0
+LRRN3,0.0,0.0,,,False,False,False,False,False,0,regulation of cell junction assembly | regulation of nervous system development | positive regulation of cell junction assembly,9,,0,0.0
+MYC,0.0,0.0,,,False,False,False,False,False,0,leukocyte proliferation | ERK1 and ERK2 cascade | lymphocyte proliferation,84,PI3K-Akt signaling pathway | Pathways in cancer | Proteoglycans in cancer,10,0.0
+CD226,0.0,0.0,,,False,False,False,False,False,0,adaptive immune response | positive regulation of cytokine production | myeloid leukocyte activation,61,Cell adhesion molecule (CAM) interaction | IgSF CAM signaling,2,0.0
+SRGN,0.0,0.0,,,False,False,False,False,False,0,negative regulation of cytokine production | ossification | biomineral tissue development,12,,0,0.0
+IDO2,0.0,,,,False,False,False,False,False,0,benzene-containing compound metabolic process,1,African trypanosomiasis,1,0.0
+FAM99A,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+FAT4,0.0,0.0,,,False,False,False,False,False,0,cell-cell adhesion via plasma-membrane adhesion molecules | axonogenesis | heterophilic cell-cell adhesion via plasma membrane cell adhesion molecules,4,,0,0.0
+SOCS2,0.0,0.0,,,False,False,False,False,False,0,regulation of body fluid levels | cell surface receptor signaling pathway via STAT | gland development,9,JAK-STAT signaling pathway,1,0.0
+UGT2B10,0.0,,,,False,False,False,False,False,0,hormone metabolic process,1,Chemical carcinogenesis - DNA adducts | Metabolism of xenobiotics by cytochrome P450 | Drug metabolism - cytochrome P450,3,0.0
+PLEK2,0.0,0.0,,,False,False,False,False,False,0,positive regulation of cell projection organization,1,,0,0.0
+HPGD,0.0,0.0,,,False,False,False,False,False,0,response to lipopolysaccharide | response to molecule of bacterial origin | renal system development,30,Transcriptional misregulation in cancer,1,0.0
+LRRC55,0.0,,,,False,False,False,False,False,0,positive regulation of monoatomic ion transport | regulation of monoatomic ion transport | regulation of metal ion transport,10,,0,0.0
+MT1G,0.0,0.0,,,False,False,False,False,False,0,myeloid leukocyte activation | myeloid leukocyte differentiation | myeloid cell differentiation,22,Mineral absorption,1,0.0
+SIGLEC1,0.0,0.0,,,False,False,False,False,False,0,positive regulation of cytokine production | cell-substrate adhesion | negative regulation of cytokine production,13,Cell adhesion molecule (CAM) interaction,1,0.0
+CD274,0.0,,,,False,False,False,False,False,0,adaptive immune response | leukocyte cell-cell adhesion | regulation of cell-cell adhesion,104,Cell adhesion molecule (CAM) interaction,1,0.0
+NTN4,0.0,,,,False,False,False,False,False,0,extracellular matrix organization | extracellular structure organization | external encapsulating structure organization,21,,0,0.0
+MEFV,0.0,0.0,,,False,False,False,False,False,0,positive regulation of cytokine production | regulation of inflammatory response | positive regulation of inflammatory response,37,NOD-like receptor signaling pathway | Yersinia infection,2,0.0
+P2RY12,0.0,,,,False,False,False,False,False,0,chemotaxis | taxis | leukocyte migration,49,Platelet activation | Efferocytosis,2,0.0
+KLF4,0.0,0.0,,,False,False,False,False,False,0,leukocyte cell-cell adhesion | regulation of cell-cell adhesion | regulation of leukocyte cell-cell adhesion,87,,0,0.0
+SLC1A1,0.0,0.0,,,False,False,False,False,False,0,reactive oxygen species metabolic process | superoxide metabolic process | vascular process in circulatory system,31,Protein digestion and absorption,1,0.0
+NAALADL2,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+UROC1,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+MYCT1,0.0,0.0,,,False,False,False,False,False,0,homeostasis of number of cells,1,,0,0.0
+SHBG,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+FNDC4,0.0,0.0,,,False,False,False,False,False,0,regulation of inflammatory response | negative regulation of response to external stimulus | response to transforming growth factor beta,5,,0,0.0
+SERPINE1,0.0,0.0,,,False,False,False,False,False,0,chemotaxis | taxis | cell chemotaxis,98,Complement and coagulation cascades | AGE-RAGE signaling pathway in diabetic complications | Chagas disease,5,0.0
+CYP2E1,0.0,0.0,,,False,False,False,False,False,0,response to xenobiotic stimulus | icosanoid metabolic process | cellular response to xenobiotic stimulus,9,Chemical carcinogenesis - DNA adducts | Metabolism of xenobiotics by cytochrome P450 | Drug metabolism - cytochrome P450,3,0.0
+KLRF1,0.0,0.0,,,False,False,False,False,False,0,alpha-beta T cell activation | NK T cell activation,2,,0,0.0
+PCDH9,0.0,0.0,,,False,False,False,False,False,0,cell-cell adhesion via plasma-membrane adhesion molecules | homophilic cell adhesion via plasma membrane adhesion molecules,2,Virion - Lassa virus and SFTS virus,1,0.0
+ABCA8,0.0,0.0,,,False,False,False,False,False,0,positive regulation of lipid transport | positive regulation of lipid localization,2,,0,0.0
+ZDBF2,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+LRRC19,0.0,0.0,,,False,False,False,False,False,0,regulation of inflammatory response | positive regulation of response to biotic stimulus | regulation of innate immune response,15,,0,0.0
+IGFALS,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+SERTAD1,0.0,,,,False,False,False,False,False,0,regulation of protein phosphorylation | regulation of phosphorylation,2,,0,0.0
+IL5RA,0.0,0.0,,,False,False,False,False,False,0,leukocyte proliferation | regulation of leukocyte proliferation | myeloid leukocyte differentiation,9,Cytokine-cytokine receptor interaction | Hematopoietic cell lineage | Pathways in cancer,4,0.0
+HMGCLL1,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+WNT2,0.0,0.0,,,False,False,False,False,False,0,morphogenesis of a branching structure | morphogenesis of a branching epithelium | mesenchyme development,66,Pathways in cancer | Proteoglycans in cancer | Hippo signaling pathway,3,0.0
+F8,0.0,0.0,,,False,False,False,False,False,0,wound healing | hemostasis | blood coagulation,9,Complement and coagulation cascades,1,0.0
+ASPA,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+C6,0.0,0.0,,,False,False,False,False,False,0,adaptive immune response | leukocyte mediated immunity | cell killing,15,Complement and coagulation cascades | Coronavirus disease | Regulation of actin cytoskeleton,3,0.0
+ST6GALNAC1,0.0,,,,False,False,False,False,False,0,homeostasis of number of cells,1,,0,0.0
+SLC19A3,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+PNRC1,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+TGFBR3,0.0,0.0,,,False,False,False,False,False,0,extracellular matrix organization | extracellular structure organization | external encapsulating structure organization,90,,0,0.0
+SLITRK6,0.0,,,,False,False,False,False,False,0,axonogenesis | regulation of cell junction assembly | regulation of nervous system development,16,Cell adhesion molecule (CAM) interaction | IgSF CAM signaling,2,0.0
+SLC17A8,0.0,,,,False,False,False,False,False,0,regulation of organic acid transport | regulation of transmembrane transport | positive regulation of transmembrane transport,21,,0,0.0
+CHST4,0.0,0.0,,,False,False,False,False,False,0,leukocyte cell-cell adhesion | leukocyte migration | regulation of cell-cell adhesion,19,,0,0.0
+DTX1,0.0,,,,False,False,False,False,False,0,leukocyte cell-cell adhesion | regulation of cell-cell adhesion | regulation of leukocyte cell-cell adhesion,25,,0,0.0
+TDO2,0.0,0.0,,,False,False,False,False,False,0,benzene-containing compound metabolic process,1,,0,0.0
+G0S2,0.0,0.0,,,False,False,False,False,False,0,positive regulation of apoptotic process | temperature homeostasis | regulation of apoptotic signaling pathway,8,,0,0.0
+CXCL2,0.0,0.0,,,False,False,False,False,False,0,chemotaxis | taxis | cell chemotaxis,11,Viral protein interaction with cytokine and cytokine receptor | Cytokine-cytokine receptor interaction | Rheumatoid arthritis,11,0.0
+NAMPT,0.0,0.0,,,False,False,False,False,False,0,ERK1 and ERK2 cascade | positive regulation of ERK1 and ERK2 cascade | regulation of ERK1 and ERK2 cascade,8,NOD-like receptor signaling pathway,1,0.0
+ATOH8,0.0,,,,False,False,False,False,False,0,epithelial cell proliferation | endothelial cell migration | regulation of epithelial cell proliferation,24,,0,0.0
+MBL2,0.0,0.0,,,False,False,False,False,False,0,adaptive immune response | regulation of immune effector process | leukocyte mediated immunity,46,Staphylococcus aureus infection | Complement and coagulation cascades | Phagocytosis,4,0.0
+CLEC9A,0.0,,,,False,False,False,False,False,0,positive regulation of cytokine production | receptor-mediated endocytosis,2,,0,0.0
+PLSCR4,0.0,0.0,,,False,False,False,False,False,0,response to lipopolysaccharide | response to molecule of bacterial origin | cellular response to lipopolysaccharide,5,,0,0.0
+CYP8B1,0.0,,,,False,False,False,False,False,0,response to alcohol | carboxylic acid biosynthetic process | organic acid biosynthetic process,4,,0,0.0
+NKX3-1,0.0,0.0,,,False,False,False,False,False,0,positive regulation of phosphatidylinositol 3-kinase/protein kinase B signal transduction | regulation of phosphatidylinositol 3-kinase/protein kinase B signal transduction | phosphatidylinositol 3-kinase/protein kinase B signal transduction,47,Pathways in cancer | Prostate cancer,2,0.0
+LILRA4,0.0,0.0,,,False,False,False,False,False,0,immune response-regulating cell surface receptor signaling pathway | tumor necrosis factor superfamily cytokine production | regulation of tumor necrosis factor superfamily cytokine production,22,Osteoclast differentiation | B cell receptor signaling pathway,2,0.0
+PVALB,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+ANTXR2,0.0,,,,False,False,False,False,False,0,extracellular matrix organization | extracellular structure organization | external encapsulating structure organization,4,NOD-like receptor signaling pathway,1,0.0
+RSAD2,0.0,0.0,,,False,False,False,False,False,0,adaptive immune response | positive regulation of cytokine production | regulation of immune effector process,59,Influenza A,1,0.0
+IL10,0.0,0.0,6.0,False,False,False,False,False,False,0,chemotaxis | taxis | adaptive immune response,195,Viral protein interaction with cytokine and cytokine receptor | Cytokine-cytokine receptor interaction | Malaria,21,0.0
+FAM110C,0.0,,,,False,False,False,False,False,0,positive regulation of phosphatidylinositol 3-kinase/protein kinase B signal transduction | regulation of phosphatidylinositol 3-kinase/protein kinase B signal transduction | phosphatidylinositol 3-kinase/protein kinase B signal transduction,3,,0,0.0
+CD14,0.0,0.0,,,False,False,False,False,False,0,positive regulation of cytokine production | immune response-regulating cell surface receptor signaling pathway | immune response-activating cell surface receptor signaling pathway,39,Hematopoietic cell lineage | Amoebiasis | Phagocytosis,11,0.0
+CHST7,0.0,0.0,,,False,False,False,False,False,0,proteoglycan metabolic process | chondroitin sulfate proteoglycan metabolic process | protein O-linked glycosylation via xylose,8,Glycosaminoglycan biosynthesis - chondroitin sulfate / dermatan sulfate,1,0.0
+CYP2C8,0.0,0.0,,,False,False,False,False,False,0,response to xenobiotic stimulus | icosanoid biosynthetic process | icosanoid metabolic process,13,Chemical carcinogenesis - DNA adducts | Lipid and atherosclerosis | Drug metabolism - cytochrome P450,3,0.0
+ADM,0.0,0.0,,,False,False,False,False,False,0,humoral immune response | regulation of vasculature development | regulation of angiogenesis,43,,0,0.0
+JDP2,0.0,,,,False,False,False,False,False,0,fat cell differentiation,1,,0,0.0
+EGR1,0.0,0.0,,,False,False,False,False,False,0,positive regulation of cytokine production | lymphocyte differentiation | T cell differentiation,53,AGE-RAGE signaling pathway in diabetic complications | Human T-cell leukemia virus 1 infection,2,0.0
+GBA3,0.0,0.0,,,False,False,False,False,False,0,regulation of hydrolase activity | positive regulation of molecular function | positive regulation of catalytic activity,4,,0,0.0
+IRF8,0.0,0.0,,,False,False,False,False,False,0,positive regulation of cytokine production | response to lipopolysaccharide | response to molecule of bacterial origin,29,Pertussis,1,0.0
+SCGB3A1,0.0,,,,False,False,False,False,False,0,muscle cell differentiation,1,,0,0.0
+BACH2,0.0,0.0,,,False,False,False,False,False,0,adaptive immune response | adaptive immune response based on somatic recombination of immune receptors built from immunoglobulin superfamily domains,2,,0,0.0
+HSD17B13,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+GYS2,0.0,0.0,,,False,False,False,False,False,0,,0,PI3K-Akt signaling pathway,1,0.0
+FXYD1,0.0,0.0,,,False,False,False,False,False,0,positive regulation of monoatomic ion transport | regulation of monoatomic ion transport | regulation of metal ion transport,14,,0,0.0
+CLEC4D,0.0,,,,False,False,False,False,False,0,adaptive immune response | myeloid leukocyte activation | immune response-regulating cell surface receptor signaling pathway,22,C-type lectin receptor signaling pathway,1,0.0
+HK3,0.0,0.0,,,False,False,False,False,False,0,purine ribonucleotide catabolic process | fructose 6-phosphate metabolic process | intracellular glucose homeostasis,3,HIF-1 signaling pathway | Central carbon metabolism in cancer,2,0.0
+MYOM2,0.0,0.0,,,False,False,False,False,False,0,visual system development | sensory system development | muscle tissue development,9,Cytoskeleton in muscle cells,1,0.0
+MAN1C1,0.0,0.0,,,False,False,False,False,False,0,glycoprotein metabolic process | glycoprotein biosynthetic process,2,,0,0.0
+RND3,0.0,0.0,,,False,False,False,False,False,0,regulation of actin filament-based process | regulation of actin cytoskeleton organization,2,,0,0.0
+NNMT,0.0,0.0,,,False,False,False,False,False,0,positive regulation of protein modification process,1,,0,0.0
+CD1D,0.0,0.0,,,False,False,False,False,False,0,adaptive immune response | leukocyte cell-cell adhesion | regulation of cell-cell adhesion,60,Hematopoietic cell lineage | Amoebiasis,2,0.0
+CD69,0.0,0.0,,,False,False,False,False,False,0,adaptive immune response | leukocyte cell-cell adhesion | leukocyte migration,74,,0,0.0
+PRIMA1,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+SEMA6D,0.0,0.0,,,False,False,False,False,False,0,chemotaxis | taxis | cell activation involved in immune response,32,,0,0.0
+PRKCB,0.0,0.0,,,False,False,False,False,False,0,adaptive immune response | immune response-regulating cell surface receptor signaling pathway | immune response-activating cell surface receptor signaling pathway,35,Chemokine signaling pathway | Amoebiasis | Leishmaniasis,19,0.0
+IL13RA2,0.0,0.0,,,False,False,False,False,False,0,adaptive immune response | myeloid leukocyte activation | regulation of immune effector process,45,Cytokine-cytokine receptor interaction | JAK-STAT signaling pathway,2,0.0
+PHLDA1,0.0,0.0,,,False,False,False,False,False,0,positive regulation of apoptotic process,1,,0,0.0
+RNF180,0.0,,,,False,False,False,False,False,0,positive regulation of protein modification process,1,,0,0.0
+CSF1R,0.0,0.0,,,True,True,True,False,True,4,chemotaxis | taxis | cell chemotaxis,86,Viral protein interaction with cytokine and cytokine receptor | Cytokine-cytokine receptor interaction | Osteoclast differentiation,10,0.0
+KLK10,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+CAMK4,0.0,0.0,,,False,False,False,False,False,0,adaptive immune response | myeloid leukocyte activation | regulation of lymphocyte activation,21,Osteoclast differentiation,1,0.0
+KCND3,0.0,0.0,,,False,False,False,False,False,0,regulation of blood circulation | muscle system process,2,,0,0.0
+TLR4,0.0,0.0,,,True,True,True,True,True,5,adaptive immune response | positive regulation of cytokine production | myeloid leukocyte activation,216,Malaria | Rheumatoid arthritis | Amoebiasis,24,0.0
+TAGAP,0.0,,,,False,False,False,False,False,0,regulation of Rho protein signal transduction | Rho protein signal transduction,2,,0,0.0
+HGFAC,0.0,0.0,,,False,False,False,False,False,0,wound healing | hemostasis | blood coagulation,7,,0,0.0
+MT1F,0.0,0.0,,,False,False,False,False,False,0,intracellular monoatomic cation homeostasis | intracellular monoatomic ion homeostasis | cellular response to metal ion,17,Mineral absorption,1,0.0
+CD300A,0.0,0.0,,,False,False,False,False,False,0,leukocyte cell-cell adhesion | leukocyte migration | regulation of cell-cell adhesion,105,,0,0.0
+TMEM45A,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+SERPINB9,0.0,0.0,,,False,False,False,False,False,0,regulation of immune effector process | leukocyte mediated immunity | cell killing,31,Amoebiasis,1,0.0
+KRTAP1-1,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+SLC4A10,0.0,0.0,,,False,False,False,False,False,0,intracellular monoatomic cation homeostasis | intracellular monoatomic ion homeostasis | regulation of trans-synaptic signaling,5,,0,0.0
+PDE7B,0.0,0.0,,,False,False,False,False,False,0,cAMP/PKA signal transduction | cyclic purine nucleotide metabolic process | cyclic nucleotide metabolic process,8,,0,0.0
+CYP1A2,0.0,0.0,,,False,False,False,False,False,0,reactive oxygen species metabolic process | lung development | respiratory system development,21,Chemical carcinogenesis - DNA adducts | Metabolism of xenobiotics by cytochrome P450 | Drug metabolism - cytochrome P450,3,0.0
+ANGPTL1,0.0,,,,False,False,False,False,False,0,wound healing | hemostasis | blood coagulation,5,,0,0.0
+CCR1,0.0,0.0,,,False,False,False,False,False,0,chemotaxis | taxis | cell chemotaxis,71,Viral protein interaction with cytokine and cytokine receptor | Cytokine-cytokine receptor interaction | Chemokine signaling pathway,3,0.0
+GATA3,0.0,0.0,,,False,False,False,False,False,0,adaptive immune response | leukocyte cell-cell adhesion | leukocyte migration,210,Inflammatory bowel disease | Th17 cell differentiation | Th1 and Th2 cell differentiation,3,0.0
+EDNRB,0.0,0.0,,,False,False,False,False,False,0,chemotaxis | taxis | cell chemotaxis,89,Pathways in cancer,1,0.0
+ADAMTS13,0.0,0.0,,,False,False,False,False,False,0,response to lipopolysaccharide | response to molecule of bacterial origin | extracellular matrix organization,25,Platelet activation,1,0.0
+LRRC4C,0.0,,,,False,False,False,False,False,0,cell-cell adhesion via plasma-membrane adhesion molecules | axonogenesis | regulation of trans-synaptic signaling,5,Cell adhesion molecule (CAM) interaction | IgSF CAM signaling,2,0.0
+LILRB1,0.0,0.0,,,False,False,False,False,False,0,adaptive immune response | leukocyte cell-cell adhesion | regulation of cell-cell adhesion,156,Osteoclast differentiation | B cell receptor signaling pathway,2,0.0
+HS3ST3A1,0.0,0.0,,,False,False,False,False,False,0,morphogenesis of a branching structure | morphogenesis of a branching epithelium | renal system development,30,,0,0.0
+IL18R1,0.0,0.0,,,False,False,False,False,False,0,adaptive immune response | positive regulation of cytokine production | regulation of immune effector process,63,Viral protein interaction with cytokine and cytokine receptor | Cytokine-cytokine receptor interaction | TNF signaling pathway,4,0.0
+C5AR1,0.0,0.0,,,False,False,False,False,False,0,chemotaxis | taxis | cell chemotaxis,71,Staphylococcus aureus infection | Complement and coagulation cascades | Coronavirus disease,4,0.0
+CLEC12A,0.0,,,,False,False,False,False,False,0,positive regulation of cytokine production | myeloid leukocyte activation | regulation of lymphocyte activation,28,,0,0.0
+ATP13A4,0.0,,,,False,False,False,False,False,0,intracellular monoatomic cation homeostasis | intracellular monoatomic ion homeostasis | calcium ion homeostasis,4,,0,0.0
+BCO2,0.0,0.0,,,False,False,False,False,False,0,reactive oxygen species metabolic process | regulation of reactive oxygen species metabolic process | hormone metabolic process,4,,0,0.0
+CD180,0.0,0.0,,,False,False,False,False,False,0,leukocyte proliferation | lymphocyte proliferation | mononuclear cell proliferation,16,,0,0.0
+PODN,0.0,,,,False,False,False,False,False,0,negative regulation of cell motility | negative regulation of locomotion | negative regulation of cell migration,3,,0,0.0
+RGS18,0.0,,,,False,False,False,False,False,0,regulation of G protein-coupled receptor signaling pathway,1,,0,0.0
+ALPL,0.0,0.0,,,False,False,False,False,False,0,response to lipopolysaccharide | response to molecule of bacterial origin | ossification,21,Phagocytosis,1,0.0
+AKR7A3,0.0,0.0,,,False,False,False,False,False,0,detoxification | secondary metabolic process | toxin metabolic process,4,Metabolism of xenobiotics by cytochrome P450,1,0.0
+MT1X,0.0,0.0,,,False,False,False,False,False,0,intracellular monoatomic cation homeostasis | intracellular monoatomic ion homeostasis | cellular response to metal ion,17,Mineral absorption,1,0.0
+KCNJ10,0.0,0.0,,,False,False,False,False,False,0,gliogenesis | glial cell differentiation | regulation of monoatomic ion transport,25,,0,0.0
+MRO,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+LY6E,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+TMEM71,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+RXFP1,0.0,,,,False,False,False,False,False,0,extracellular matrix organization | extracellular structure organization | external encapsulating structure organization,16,,0,0.0
+TCHH,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+TMEM47,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+ITGAD,0.0,,,,False,False,False,False,False,0,cell-substrate adhesion | cell-matrix adhesion | integrin-mediated signaling pathway,4,Integrin signaling | Regulation of actin cytoskeleton,2,0.0
+SCARA5,0.0,,,,False,False,False,False,False,0,intracellular monoatomic cation homeostasis | intracellular monoatomic ion homeostasis | protein homotrimerization,4,,0,0.0
+KMO,0.0,0.0,,,False,False,False,False,False,0,response to lipopolysaccharide | response to molecule of bacterial origin | cellular response to lipopolysaccharide,25,,0,0.0
+C1QC,0.0,,,,False,False,False,False,False,0,adaptive immune response | leukocyte mediated immunity | humoral immune response,26,Staphylococcus aureus infection | Complement and coagulation cascades | Chagas disease,6,0.0
+FEZ1,0.0,0.0,,,False,False,False,False,False,0,axon guidance | neuron projection guidance | axonogenesis,5,,0,0.0
+PTPRD,0.0,0.0,,,False,False,False,False,False,0,positive regulation of cell development | cell-cell adhesion via plasma-membrane adhesion molecules | heterophilic cell-cell adhesion via plasma membrane cell adhesion molecules,24,Cell adhesion molecule (CAM) interaction | IgSF CAM signaling,2,0.0
+FOLR3,0.0,0.0,,,False,False,False,False,False,0,cell recognition | cell-cell recognition | carboxylic acid transport,5,Prostate cancer,1,0.0
+SOX6,0.0,,,,False,False,False,False,False,0,gliogenesis | response to transforming growth factor beta | cartilage development,22,,0,0.0
+FRMD6,0.0,,,,False,False,False,False,False,0,epithelial cell development | regulation of actin filament-based process | epithelial cell morphogenesis,3,Hippo signaling pathway,1,0.0
+SLC9A9,0.0,,,,False,False,False,False,False,0,defense response to bacterium | intracellular monoatomic cation homeostasis | intracellular monoatomic ion homeostasis,5,,0,0.0
+FOS,0.0,0.0,,,False,False,False,False,False,0,response to lipopolysaccharide | response to molecule of bacterial origin | regulation of leukocyte differentiation,55,Rheumatoid arthritis | Osteoclast differentiation | Leishmaniasis,20,0.0
+IGF1,0.0,0.0,,,False,False,False,False,False,0,leukocyte cell-cell adhesion | regulation of cell-cell adhesion | regulation of leukocyte cell-cell adhesion,182,Integrin signaling | PI3K-Akt signaling pathway | Pathways in cancer,12,0.0
+CD4,0.0,0.0,,,False,False,False,False,False,0,adaptive immune response | leukocyte cell-cell adhesion | regulation of cell-cell adhesion,107,Cytokine-cytokine receptor interaction | Cell adhesion molecule (CAM) interaction | Hematopoietic cell lineage,10,0.0
+FHL1,0.0,0.0,,,False,False,False,False,False,0,positive regulation of monoatomic ion transport | regulation of monoatomic ion transport | regulation of metal ion transport,10,Cytoskeleton in muscle cells | JAK-STAT signaling pathway,2,0.0
+EHD3,0.0,0.0,,,False,False,False,False,False,0,regulation of blood circulation | muscle system process,2,,0,0.0
+SGMS2,0.0,,,,False,False,False,False,False,0,ossification | biomineral tissue development | bone mineralization,6,,0,0.0
+KLRD1,0.0,0.0,,,False,False,False,False,False,0,adaptive immune response | regulation of immune effector process | regulation of lymphocyte activation,50,Graft-versus-host disease | Natural killer cell mediated cytotoxicity | Antigen processing and presentation,3,0.0
+COL6A6,0.0,,,,False,False,False,False,False,0,extracellular matrix organization | extracellular structure organization | external encapsulating structure organization,3,Integrin signaling | PI3K-Akt signaling pathway | ECM-receptor interaction,6,0.0
+GSPT2,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0
+SLC7A8,0.0,0.0,,,False,False,False,False,False,0,vascular process in circulatory system | amino acid import across plasma membrane | carboxylic acid transport,10,Protein digestion and absorption,1,0.0
+SELE,0.0,0.0,,,False,False,False,False,False,0,leukocyte cell-cell adhesion | leukocyte migration | regulation of cell-cell adhesion,31,Malaria | Cell adhesion molecule (CAM) interaction | TNF signaling pathway,6,0.0
+SPATA18,0.0,,,,False,False,False,False,False,0,positive regulation of phosphorus metabolic process | positive regulation of phosphate metabolic process,2,,0,0.0
+THRSP,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+SLC22A1,0.0,0.0,,,False,False,False,False,False,0,renal system development | kidney development | nephron development,24,,0,0.0
+CXCR1,0.0,0.0,5.0,False,False,False,False,False,False,0,chemotaxis | taxis | cell chemotaxis,20,Viral protein interaction with cytokine and cytokine receptor | Cytokine-cytokine receptor interaction | Chemokine signaling pathway,3,0.0
+PHACTR3,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+EIF4E3,0.0,,,,False,False,False,False,False,0,,0,,0,0.0
+SLITRK2,0.0,,,,False,False,False,False,False,0,cell-cell adhesion via plasma-membrane adhesion molecules | axonogenesis | regulation of cell junction assembly,13,Cell adhesion molecule (CAM) interaction | IgSF CAM signaling,2,0.0
+SOCS3,0.0,0.0,,,False,False,False,False,False,0,adaptive immune response | cell activation involved in immune response | leukocyte activation involved in immune response,44,Osteoclast differentiation | TNF signaling pathway | Influenza A,4,0.0
+ZEB2,0.0,0.0,,,False,False,False,False,False,0,gliogenesis | glial cell activation | mesenchyme development,58,,0,0.0
+STX11,0.0,0.0,,,False,False,False,False,False,0,regulated exocytosis | exocytosis | signal release,3,,0,0.0
+NPY5R,0.0,0.0,,,False,False,False,False,False,0,ERK1 and ERK2 cascade | positive regulation of ERK1 and ERK2 cascade | regulation of ERK1 and ERK2 cascade,45,,0,0.0
+GNA14,0.0,0.0,,,False,False,False,False,False,0,regulation of inflammatory response | positive regulation of inflammatory response | phospholipase C-activating G protein-coupled receptor signaling pathway,4,Amoebiasis | Chagas disease,2,0.0
+FOSB,0.0,0.0,,,False,False,False,False,False,0,multi-organism reproductive process | response to xenobiotic stimulus | female pregnancy,11,Osteoclast differentiation | IL-17 signaling pathway,2,0.0
+DUSP5,0.0,0.0,,,False,False,False,False,False,0,ERK1 and ERK2 cascade | negative regulation of MAPK cascade | formation of primary germ layer,3,Efferocytosis | MAPK signaling pathway,2,0.0
+MPEG1,0.0,,,,False,False,False,False,False,0,adaptive immune response | defense response to bacterium | antigen processing and presentation,9,,0,0.0
+RASGRP4,0.0,,,,False,False,False,False,False,0,regulation of immune effector process | leukocyte mediated immunity | regulation of leukocyte mediated immunity,17,Pathways in cancer | Ras signaling pathway | MAPK signaling pathway,3,0.0
+CD300E,0.0,,,,False,False,False,False,False,0,regulation of innate immune response,1,,0,0.0
+OAS2,0.0,0.0,,,False,False,False,False,False,0,positive regulation of cytokine production | tumor necrosis factor superfamily cytokine production | regulation of tumor necrosis factor superfamily cytokine production,21,NOD-like receptor signaling pathway | Coronavirus disease | Influenza A,4,0.0
+TTC13,0.0,0.0,,,False,False,False,False,False,0,,0,,0,0.0

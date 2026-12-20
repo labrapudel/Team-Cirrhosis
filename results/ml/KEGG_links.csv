@@ -1,0 +1,785 @@
+gene,direction,id,term,FDR
+CDC25C,UP,hsa04110,Cell cycle,1.75545714937304e-21
+MTBP,UP,hsa04110,Cell cycle,1.75545714937304e-21
+CDCA5,UP,hsa04110,Cell cycle,1.75545714937304e-21
+CCNE2,UP,hsa04110,Cell cycle,1.75545714937304e-21
+TTK,UP,hsa04110,Cell cycle,1.75545714937304e-21
+CCNB2,UP,hsa04110,Cell cycle,1.75545714937304e-21
+E2F1,UP,hsa04110,Cell cycle,1.75545714937304e-21
+CDC20,UP,hsa04110,Cell cycle,1.75545714937304e-21
+AURKB,UP,hsa04110,Cell cycle,1.75545714937304e-21
+NDC80,UP,hsa04110,Cell cycle,1.75545714937304e-21
+BUB1B,UP,hsa04110,Cell cycle,1.75545714937304e-21
+MCM2,UP,hsa04110,Cell cycle,1.75545714937304e-21
+PTTG1,UP,hsa04110,Cell cycle,1.75545714937304e-21
+BUB1,UP,hsa04110,Cell cycle,1.75545714937304e-21
+CCNB1,UP,hsa04110,Cell cycle,1.75545714937304e-21
+CDKN2C,UP,hsa04110,Cell cycle,1.75545714937304e-21
+CDK1,UP,hsa04110,Cell cycle,1.75545714937304e-21
+ESPL1,UP,hsa04110,Cell cycle,1.75545714937304e-21
+TRIP13,UP,hsa04110,Cell cycle,1.75545714937304e-21
+CCNA2,UP,hsa04110,Cell cycle,1.75545714937304e-21
+PLK1,UP,hsa04110,Cell cycle,1.75545714937304e-21
+CDC6,UP,hsa04110,Cell cycle,1.75545714937304e-21
+CCNE1,UP,hsa04110,Cell cycle,1.75545714937304e-21
+MCM4,UP,hsa04110,Cell cycle,1.75545714937304e-21
+CHEK1,UP,hsa04110,Cell cycle,1.75545714937304e-21
+MAD2L1,UP,hsa04110,Cell cycle,1.75545714937304e-21
+E2F2,UP,hsa04110,Cell cycle,1.75545714937304e-21
+MCM6,UP,hsa04110,Cell cycle,1.75545714937304e-21
+ESCO2,UP,hsa04110,Cell cycle,1.75545714937304e-21
+CDKN2A,UP,hsa04110,Cell cycle,1.75545714937304e-21
+SFN,UP,hsa04110,Cell cycle,1.75545714937304e-21
+SMC1B,UP,hsa04110,Cell cycle,1.75545714937304e-21
+RAD54B,UP,hsa03440,Homologous recombination,7.77884532188767e-06
+EXO1,UP,hsa03440,Homologous recombination,7.77884532188767e-06
+EME1,UP,hsa03440,Homologous recombination,7.77884532188767e-06
+DNA2,UP,hsa03440,Homologous recombination,7.77884532188767e-06
+RECQL4,UP,hsa03440,Homologous recombination,7.77884532188767e-06
+MCM2,UP,hsa03440,Homologous recombination,7.77884532188767e-06
+CDK1,UP,hsa03440,Homologous recombination,7.77884532188767e-06
+RAD51,UP,hsa03440,Homologous recombination,7.77884532188767e-06
+BRIP1,UP,hsa03440,Homologous recombination,7.77884532188767e-06
+XRCC2,UP,hsa03440,Homologous recombination,7.77884532188767e-06
+BARD1,UP,hsa03440,Homologous recombination,7.77884532188767e-06
+RAD54L,UP,hsa03440,Homologous recombination,7.77884532188767e-06
+MCM4,UP,hsa03440,Homologous recombination,7.77884532188767e-06
+CHEK1,UP,hsa03440,Homologous recombination,7.77884532188767e-06
+BLM,UP,hsa03440,Homologous recombination,7.77884532188767e-06
+MCM6,UP,hsa03440,Homologous recombination,7.77884532188767e-06
+CDC25C,UP,hsa04114,Oocyte meiosis,0.0002294439326177
+FBXO43,UP,hsa04114,Oocyte meiosis,0.0002294439326177
+CCNE2,UP,hsa04114,Oocyte meiosis,0.0002294439326177
+AURKA,UP,hsa04114,Oocyte meiosis,0.0002294439326177
+CCNB2,UP,hsa04114,Oocyte meiosis,0.0002294439326177
+CDC20,UP,hsa04114,Oocyte meiosis,0.0002294439326177
+ADCY6,UP,hsa04114,Oocyte meiosis,0.0002294439326177
+PTTG1,UP,hsa04114,Oocyte meiosis,0.0002294439326177
+BUB1,UP,hsa04114,Oocyte meiosis,0.0002294439326177
+CCNB1,UP,hsa04114,Oocyte meiosis,0.0002294439326177
+CDK1,UP,hsa04114,Oocyte meiosis,0.0002294439326177
+ESPL1,UP,hsa04114,Oocyte meiosis,0.0002294439326177
+PLK1,UP,hsa04114,Oocyte meiosis,0.0002294439326177
+CCNE1,UP,hsa04114,Oocyte meiosis,0.0002294439326177
+MAD2L1,UP,hsa04114,Oocyte meiosis,0.0002294439326177
+SMC1B,UP,hsa04114,Oocyte meiosis,0.0002294439326177
+PRIM1,UP,hsa03030,DNA replication,0.0007426644087741
+POLE2,UP,hsa03030,DNA replication,0.0007426644087741
+POLA2,UP,hsa03030,DNA replication,0.0007426644087741
+DNA2,UP,hsa03030,DNA replication,0.0007426644087741
+MCM2,UP,hsa03030,DNA replication,0.0007426644087741
+RNASEH2A,UP,hsa03030,DNA replication,0.0007426644087741
+FEN1,UP,hsa03030,DNA replication,0.0007426644087741
+MCM4,UP,hsa03030,DNA replication,0.0007426644087741
+MCM6,UP,hsa03030,DNA replication,0.0007426644087741
+UBE2T,UP,hsa03460,Fanconi anemia pathway,0.0007426644087741
+EME1,UP,hsa03460,Fanconi anemia pathway,0.0007426644087741
+FANCI,UP,hsa03460,Fanconi anemia pathway,0.0007426644087741
+FANCG,UP,hsa03460,Fanconi anemia pathway,0.0007426644087741
+RAD51,UP,hsa03460,Fanconi anemia pathway,0.0007426644087741
+BRIP1,UP,hsa03460,Fanconi anemia pathway,0.0007426644087741
+BLM,UP,hsa03460,Fanconi anemia pathway,0.0007426644087741
+EZH2,UP,hsa05206,MicroRNAs in cancer,0.0089549192099213
+CDC25C,UP,hsa05206,MicroRNAs in cancer,0.0089549192099213
+DNMT3B,UP,hsa05206,MicroRNAs in cancer,0.0089549192099213
+CDCA5,UP,hsa05206,MicroRNAs in cancer,0.0089549192099213
+CCNE2,UP,hsa05206,MicroRNAs in cancer,0.0089549192099213
+E2F1,UP,hsa05206,MicroRNAs in cancer,0.0089549192099213
+KIF23,UP,hsa05206,MicroRNAs in cancer,0.0089549192099213
+DNMT1,UP,hsa05206,MicroRNAs in cancer,0.0089549192099213
+CCNE1,UP,hsa05206,MicroRNAs in cancer,0.0089549192099213
+IGF2BP1,UP,hsa05206,MicroRNAs in cancer,0.0089549192099213
+E2F2,UP,hsa05206,MicroRNAs in cancer,0.0089549192099213
+CDKN2A,UP,hsa05206,MicroRNAs in cancer,0.0089549192099213
+TRIM71,UP,hsa05206,MicroRNAs in cancer,0.0089549192099213
+HOXD10,UP,hsa05206,MicroRNAs in cancer,0.0089549192099213
+KIF20A,UP,hsa04814,Motor proteins,0.0236561933764042
+KIF18B,UP,hsa04814,Motor proteins,0.0236561933764042
+KIF2C,UP,hsa04814,Motor proteins,0.0236561933764042
+KIF14,UP,hsa04814,Motor proteins,0.0236561933764042
+KIFC1,UP,hsa04814,Motor proteins,0.0236561933764042
+KIF4A,UP,hsa04814,Motor proteins,0.0236561933764042
+CENPE,UP,hsa04814,Motor proteins,0.0236561933764042
+DNAH14,UP,hsa04814,Motor proteins,0.0236561933764042
+KIF18A,UP,hsa04814,Motor proteins,0.0236561933764042
+KIF11,UP,hsa04814,Motor proteins,0.0236561933764042
+KIF23,UP,hsa04814,Motor proteins,0.0236561933764042
+KIF24,UP,hsa04814,Motor proteins,0.0236561933764042
+KIF15,UP,hsa04814,Motor proteins,0.0236561933764042
+MYO1A,UP,hsa04814,Motor proteins,0.0236561933764042
+TNNC1,UP,hsa04814,Motor proteins,0.0236561933764042
+CCNE2,UP,hsa04115,p53 signaling pathway,0.0236561933764042
+CCNB2,UP,hsa04115,p53 signaling pathway,0.0236561933764042
+GTSE1,UP,hsa04115,p53 signaling pathway,0.0236561933764042
+CCNB1,UP,hsa04115,p53 signaling pathway,0.0236561933764042
+CDK1,UP,hsa04115,p53 signaling pathway,0.0236561933764042
+RRM2,UP,hsa04115,p53 signaling pathway,0.0236561933764042
+CCNE1,UP,hsa04115,p53 signaling pathway,0.0236561933764042
+CHEK1,UP,hsa04115,p53 signaling pathway,0.0236561933764042
+CDKN2A,UP,hsa04115,p53 signaling pathway,0.0236561933764042
+SFN,UP,hsa04115,p53 signaling pathway,0.0236561933764042
+CDC25C,UP,hsa04914,Progesterone-mediated oocyte maturation,0.0284423749567701
+AURKA,UP,hsa04914,Progesterone-mediated oocyte maturation,0.0284423749567701
+CCNB2,UP,hsa04914,Progesterone-mediated oocyte maturation,0.0284423749567701
+ADCY6,UP,hsa04914,Progesterone-mediated oocyte maturation,0.0284423749567701
+BUB1,UP,hsa04914,Progesterone-mediated oocyte maturation,0.0284423749567701
+CCNB1,UP,hsa04914,Progesterone-mediated oocyte maturation,0.0284423749567701
+CDK1,UP,hsa04914,Progesterone-mediated oocyte maturation,0.0284423749567701
+CCNA2,UP,hsa04914,Progesterone-mediated oocyte maturation,0.0284423749567701
+PLK1,UP,hsa04914,Progesterone-mediated oocyte maturation,0.0284423749567701
+MAD2L1,UP,hsa04914,Progesterone-mediated oocyte maturation,0.0284423749567701
+CCNE2,UP,hsa05166,Human T-cell leukemia virus 1 infection,0.0406805154693505
+CCNB2,UP,hsa05166,Human T-cell leukemia virus 1 infection,0.0406805154693505
+E2F1,UP,hsa05166,Human T-cell leukemia virus 1 infection,0.0406805154693505
+CDC20,UP,hsa05166,Human T-cell leukemia virus 1 infection,0.0406805154693505
+ADCY6,UP,hsa05166,Human T-cell leukemia virus 1 infection,0.0406805154693505
+BUB1B,UP,hsa05166,Human T-cell leukemia virus 1 infection,0.0406805154693505
+PTTG1,UP,hsa05166,Human T-cell leukemia virus 1 infection,0.0406805154693505
+CDKN2C,UP,hsa05166,Human T-cell leukemia virus 1 infection,0.0406805154693505
+ESPL1,UP,hsa05166,Human T-cell leukemia virus 1 infection,0.0406805154693505
+CCNA2,UP,hsa05166,Human T-cell leukemia virus 1 infection,0.0406805154693505
+CCNE1,UP,hsa05166,Human T-cell leukemia virus 1 infection,0.0406805154693505
+CHEK1,UP,hsa05166,Human T-cell leukemia virus 1 infection,0.0406805154693505
+MAD2L1,UP,hsa05166,Human T-cell leukemia virus 1 infection,0.0406805154693505
+E2F2,UP,hsa05166,Human T-cell leukemia virus 1 infection,0.0406805154693505
+TERT,UP,hsa05166,Human T-cell leukemia virus 1 infection,0.0406805154693505
+CDKN2A,UP,hsa05166,Human T-cell leukemia virus 1 infection,0.0406805154693505
+CCL23,DOWN,hsa04061,Viral protein interaction with cytokine and cytokine receptor,2.2982452445237702e-14
+CXCL14,DOWN,hsa04061,Viral protein interaction with cytokine and cytokine receptor,2.2982452445237702e-14
+CXCR1,DOWN,hsa04061,Viral protein interaction with cytokine and cytokine receptor,2.2982452445237702e-14
+IL10,DOWN,hsa04061,Viral protein interaction with cytokine and cytokine receptor,2.2982452445237702e-14
+CCL2,DOWN,hsa04061,Viral protein interaction with cytokine and cytokine receptor,2.2982452445237702e-14
+CXCR2,DOWN,hsa04061,Viral protein interaction with cytokine and cytokine receptor,2.2982452445237702e-14
+CCR1,DOWN,hsa04061,Viral protein interaction with cytokine and cytokine receptor,2.2982452445237702e-14
+CXCL12,DOWN,hsa04061,Viral protein interaction with cytokine and cytokine receptor,2.2982452445237702e-14
+CSF1R,DOWN,hsa04061,Viral protein interaction with cytokine and cytokine receptor,2.2982452445237702e-14
+IL18R1,DOWN,hsa04061,Viral protein interaction with cytokine and cytokine receptor,2.2982452445237702e-14
+IL6,DOWN,hsa04061,Viral protein interaction with cytokine and cytokine receptor,2.2982452445237702e-14
+IL2RB,DOWN,hsa04061,Viral protein interaction with cytokine and cytokine receptor,2.2982452445237702e-14
+CXCL2,DOWN,hsa04061,Viral protein interaction with cytokine and cytokine receptor,2.2982452445237702e-14
+IL1RL1,DOWN,hsa04060,Cytokine-cytokine receptor interaction,1.65145391732202e-12
+BMP5,DOWN,hsa04060,Cytokine-cytokine receptor interaction,1.65145391732202e-12
+CCL23,DOWN,hsa04060,Cytokine-cytokine receptor interaction,1.65145391732202e-12
+CXCL14,DOWN,hsa04060,Cytokine-cytokine receptor interaction,1.65145391732202e-12
+CXCR1,DOWN,hsa04060,Cytokine-cytokine receptor interaction,1.65145391732202e-12
+GDF2,DOWN,hsa04060,Cytokine-cytokine receptor interaction,1.65145391732202e-12
+LIFR,DOWN,hsa04060,Cytokine-cytokine receptor interaction,1.65145391732202e-12
+IL10,DOWN,hsa04060,Cytokine-cytokine receptor interaction,1.65145391732202e-12
+IL1B,DOWN,hsa04060,Cytokine-cytokine receptor interaction,1.65145391732202e-12
+NGFR,DOWN,hsa04060,Cytokine-cytokine receptor interaction,1.65145391732202e-12
+CCL2,DOWN,hsa04060,Cytokine-cytokine receptor interaction,1.65145391732202e-12
+CXCR2,DOWN,hsa04060,Cytokine-cytokine receptor interaction,1.65145391732202e-12
+IL5RA,DOWN,hsa04060,Cytokine-cytokine receptor interaction,1.65145391732202e-12
+CCR1,DOWN,hsa04060,Cytokine-cytokine receptor interaction,1.65145391732202e-12
+IL33,DOWN,hsa04060,Cytokine-cytokine receptor interaction,1.65145391732202e-12
+CXCL12,DOWN,hsa04060,Cytokine-cytokine receptor interaction,1.65145391732202e-12
+CSF1R,DOWN,hsa04060,Cytokine-cytokine receptor interaction,1.65145391732202e-12
+IL18R1,DOWN,hsa04060,Cytokine-cytokine receptor interaction,1.65145391732202e-12
+IL6,DOWN,hsa04060,Cytokine-cytokine receptor interaction,1.65145391732202e-12
+CD4,DOWN,hsa04060,Cytokine-cytokine receptor interaction,1.65145391732202e-12
+GDF6,DOWN,hsa04060,Cytokine-cytokine receptor interaction,1.65145391732202e-12
+IL2RB,DOWN,hsa04060,Cytokine-cytokine receptor interaction,1.65145391732202e-12
+TSLP,DOWN,hsa04060,Cytokine-cytokine receptor interaction,1.65145391732202e-12
+IL13RA2,DOWN,hsa04060,Cytokine-cytokine receptor interaction,1.65145391732202e-12
+CXCL2,DOWN,hsa04060,Cytokine-cytokine receptor interaction,1.65145391732202e-12
+HGF,DOWN,hsa05144,Malaria,5.23663611415403e-10
+IL10,DOWN,hsa05144,Malaria,5.23663611415403e-10
+IL1B,DOWN,hsa05144,Malaria,5.23663611415403e-10
+CR1,DOWN,hsa05144,Malaria,5.23663611415403e-10
+CCL2,DOWN,hsa05144,Malaria,5.23663611415403e-10
+SELP,DOWN,hsa05144,Malaria,5.23663611415403e-10
+TLR4,DOWN,hsa05144,Malaria,5.23663611415403e-10
+THBS1,DOWN,hsa05144,Malaria,5.23663611415403e-10
+IL6,DOWN,hsa05144,Malaria,5.23663611415403e-10
+SELE,DOWN,hsa05144,Malaria,5.23663611415403e-10
+VTCN1,DOWN,hsa04514,Cell adhesion molecule (CAM) interaction,6.10669580493085e-10
+NCAM1,DOWN,hsa04514,Cell adhesion molecule (CAM) interaction,6.10669580493085e-10
+ITGA9,DOWN,hsa04514,Cell adhesion molecule (CAM) interaction,6.10669580493085e-10
+LRRC4,DOWN,hsa04514,Cell adhesion molecule (CAM) interaction,6.10669580493085e-10
+NRXN1,DOWN,hsa04514,Cell adhesion molecule (CAM) interaction,6.10669580493085e-10
+NEGR1,DOWN,hsa04514,Cell adhesion molecule (CAM) interaction,6.10669580493085e-10
+LRRC4C,DOWN,hsa04514,Cell adhesion molecule (CAM) interaction,6.10669580493085e-10
+SLITRK6,DOWN,hsa04514,Cell adhesion molecule (CAM) interaction,6.10669580493085e-10
+CD226,DOWN,hsa04514,Cell adhesion molecule (CAM) interaction,6.10669580493085e-10
+SELP,DOWN,hsa04514,Cell adhesion molecule (CAM) interaction,6.10669580493085e-10
+CD4,DOWN,hsa04514,Cell adhesion molecule (CAM) interaction,6.10669580493085e-10
+SLITRK2,DOWN,hsa04514,Cell adhesion molecule (CAM) interaction,6.10669580493085e-10
+PDCD1LG2,DOWN,hsa04514,Cell adhesion molecule (CAM) interaction,6.10669580493085e-10
+CD274,DOWN,hsa04514,Cell adhesion molecule (CAM) interaction,6.10669580493085e-10
+SIGLEC1,DOWN,hsa04514,Cell adhesion molecule (CAM) interaction,6.10669580493085e-10
+SELE,DOWN,hsa04514,Cell adhesion molecule (CAM) interaction,6.10669580493085e-10
+PTPRD,DOWN,hsa04514,Cell adhesion molecule (CAM) interaction,6.10669580493085e-10
+IL1B,DOWN,hsa05323,Rheumatoid arthritis,9.6185071586808e-10
+CCL2,DOWN,hsa05323,Rheumatoid arthritis,9.6185071586808e-10
+TLR4,DOWN,hsa05323,Rheumatoid arthritis,9.6185071586808e-10
+CXCL12,DOWN,hsa05323,Rheumatoid arthritis,9.6185071586808e-10
+TEK,DOWN,hsa05323,Rheumatoid arthritis,9.6185071586808e-10
+IL6,DOWN,hsa05323,Rheumatoid arthritis,9.6185071586808e-10
+FOS,DOWN,hsa05323,Rheumatoid arthritis,9.6185071586808e-10
+CXCL2,DOWN,hsa05323,Rheumatoid arthritis,9.6185071586808e-10
+LILRA5,DOWN,hsa04380,Osteoclast differentiation,1.7775277245583e-09
+LILRB5,DOWN,hsa04380,Osteoclast differentiation,1.7775277245583e-09
+LILRA2,DOWN,hsa04380,Osteoclast differentiation,1.7775277245583e-09
+FOSL1,DOWN,hsa04380,Osteoclast differentiation,1.7775277245583e-09
+IL1B,DOWN,hsa04380,Osteoclast differentiation,1.7775277245583e-09
+LILRA1,DOWN,hsa04380,Osteoclast differentiation,1.7775277245583e-09
+SIRPB1,DOWN,hsa04380,Osteoclast differentiation,1.7775277245583e-09
+LILRB1,DOWN,hsa04380,Osteoclast differentiation,1.7775277245583e-09
+CSF1R,DOWN,hsa04380,Osteoclast differentiation,1.7775277245583e-09
+FCGR3B,DOWN,hsa04380,Osteoclast differentiation,1.7775277245583e-09
+SOCS3,DOWN,hsa04380,Osteoclast differentiation,1.7775277245583e-09
+FHL2,DOWN,hsa04380,Osteoclast differentiation,1.7775277245583e-09
+LILRA4,DOWN,hsa04380,Osteoclast differentiation,1.7775277245583e-09
+CAMK4,DOWN,hsa04380,Osteoclast differentiation,1.7775277245583e-09
+FOS,DOWN,hsa04380,Osteoclast differentiation,1.7775277245583e-09
+FOSB,DOWN,hsa04380,Osteoclast differentiation,1.7775277245583e-09
+HGF,DOWN,hsa04518,Integrin signaling,1.7775277245583e-09
+ITGA9,DOWN,hsa04518,Integrin signaling,1.7775277245583e-09
+TNXB,DOWN,hsa04518,Integrin signaling,1.7775277245583e-09
+COL6A6,DOWN,hsa04518,Integrin signaling,1.7775277245583e-09
+PDGFRA,DOWN,hsa04518,Integrin signaling,1.7775277245583e-09
+THBS1,DOWN,hsa04518,Integrin signaling,1.7775277245583e-09
+FREM2,DOWN,hsa04518,Integrin signaling,1.7775277245583e-09
+ITGAD,DOWN,hsa04518,Integrin signaling,1.7775277245583e-09
+IGF1,DOWN,hsa04518,Integrin signaling,1.7775277245583e-09
+IL1B,DOWN,hsa04640,Hematopoietic cell lineage,9.83207681824847e-09
+CR1,DOWN,hsa04640,Hematopoietic cell lineage,9.83207681824847e-09
+IL5RA,DOWN,hsa04640,Hematopoietic cell lineage,9.83207681824847e-09
+CSF1R,DOWN,hsa04640,Hematopoietic cell lineage,9.83207681824847e-09
+IL6,DOWN,hsa04640,Hematopoietic cell lineage,9.83207681824847e-09
+CD4,DOWN,hsa04640,Hematopoietic cell lineage,9.83207681824847e-09
+CD1D,DOWN,hsa04640,Hematopoietic cell lineage,9.83207681824847e-09
+CD14,DOWN,hsa04640,Hematopoietic cell lineage,9.83207681824847e-09
+CCL23,DOWN,hsa04062,Chemokine signaling pathway,2.73592219041369e-08
+CXCL14,DOWN,hsa04062,Chemokine signaling pathway,2.73592219041369e-08
+CXCR1,DOWN,hsa04062,Chemokine signaling pathway,2.73592219041369e-08
+CCL2,DOWN,hsa04062,Chemokine signaling pathway,2.73592219041369e-08
+CXCR2,DOWN,hsa04062,Chemokine signaling pathway,2.73592219041369e-08
+CCR1,DOWN,hsa04062,Chemokine signaling pathway,2.73592219041369e-08
+CXCL12,DOWN,hsa04062,Chemokine signaling pathway,2.73592219041369e-08
+PRKCB,DOWN,hsa04062,Chemokine signaling pathway,2.73592219041369e-08
+CXCL2,DOWN,hsa04062,Chemokine signaling pathway,2.73592219041369e-08
+IL10,DOWN,hsa05146,Amoebiasis,8.68592247280156e-08
+IL1B,DOWN,hsa05146,Amoebiasis,8.68592247280156e-08
+SERPINB9,DOWN,hsa05146,Amoebiasis,8.68592247280156e-08
+GNA14,DOWN,hsa05146,Amoebiasis,8.68592247280156e-08
+TLR4,DOWN,hsa05146,Amoebiasis,8.68592247280156e-08
+IL6,DOWN,hsa05146,Amoebiasis,8.68592247280156e-08
+PRKCB,DOWN,hsa05146,Amoebiasis,8.68592247280156e-08
+CD1D,DOWN,hsa05146,Amoebiasis,8.68592247280156e-08
+CD14,DOWN,hsa05146,Amoebiasis,8.68592247280156e-08
+C9,DOWN,hsa05146,Amoebiasis,8.68592247280156e-08
+CXCL2,DOWN,hsa05146,Amoebiasis,8.68592247280156e-08
+FPR2,DOWN,hsa05150,Staphylococcus aureus infection,1.05218350609867e-06
+FPR1,DOWN,hsa05150,Staphylococcus aureus infection,1.05218350609867e-06
+IL10,DOWN,hsa05150,Staphylococcus aureus infection,1.05218350609867e-06
+MASP1,DOWN,hsa05150,Staphylococcus aureus infection,1.05218350609867e-06
+SELP,DOWN,hsa05150,Staphylococcus aureus infection,1.05218350609867e-06
+C1QB,DOWN,hsa05150,Staphylococcus aureus infection,1.05218350609867e-06
+C5AR1,DOWN,hsa05150,Staphylococcus aureus infection,1.05218350609867e-06
+FCGR3B,DOWN,hsa05150,Staphylococcus aureus infection,1.05218350609867e-06
+C1QC,DOWN,hsa05150,Staphylococcus aureus infection,1.05218350609867e-06
+MBL2,DOWN,hsa05150,Staphylococcus aureus infection,1.05218350609867e-06
+IL10,DOWN,hsa05140,Leishmaniasis,1.25493336347627e-06
+IL1B,DOWN,hsa05140,Leishmaniasis,1.25493336347627e-06
+CR1,DOWN,hsa05140,Leishmaniasis,1.25493336347627e-06
+PTGS2,DOWN,hsa05140,Leishmaniasis,1.25493336347627e-06
+TLR4,DOWN,hsa05140,Leishmaniasis,1.25493336347627e-06
+FCGR3B,DOWN,hsa05140,Leishmaniasis,1.25493336347627e-06
+PRKCB,DOWN,hsa05140,Leishmaniasis,1.25493336347627e-06
+FOS,DOWN,hsa05140,Leishmaniasis,1.25493336347627e-06
+C7,DOWN,hsa04610,Complement and coagulation cascades,2.68578522823244e-06
+MASP1,DOWN,hsa04610,Complement and coagulation cascades,2.68578522823244e-06
+CR1,DOWN,hsa04610,Complement and coagulation cascades,2.68578522823244e-06
+VSIG4,DOWN,hsa04610,Complement and coagulation cascades,2.68578522823244e-06
+THBD,DOWN,hsa04610,Complement and coagulation cascades,2.68578522823244e-06
+C1QB,DOWN,hsa04610,Complement and coagulation cascades,2.68578522823244e-06
+C5AR1,DOWN,hsa04610,Complement and coagulation cascades,2.68578522823244e-06
+C1QC,DOWN,hsa04610,Complement and coagulation cascades,2.68578522823244e-06
+F8,DOWN,hsa04610,Complement and coagulation cascades,2.68578522823244e-06
+SERPINE1,DOWN,hsa04610,Complement and coagulation cascades,2.68578522823244e-06
+C9,DOWN,hsa04610,Complement and coagulation cascades,2.68578522823244e-06
+MBL2,DOWN,hsa04610,Complement and coagulation cascades,2.68578522823244e-06
+C6,DOWN,hsa04610,Complement and coagulation cascades,2.68578522823244e-06
+IL1B,DOWN,hsa05332,Graft-versus-host disease,5.4335680182661e-06
+IL6,DOWN,hsa05332,Graft-versus-host disease,5.4335680182661e-06
+KLRD1,DOWN,hsa05332,Graft-versus-host disease,5.4335680182661e-06
+CFTR,DOWN,hsa04145,Phagocytosis,7.06696691572645e-06
+CLEC4M,DOWN,hsa04145,Phagocytosis,7.06696691572645e-06
+MARCO,DOWN,hsa04145,Phagocytosis,7.06696691572645e-06
+FCN3,DOWN,hsa04145,Phagocytosis,7.06696691572645e-06
+FCN2,DOWN,hsa04145,Phagocytosis,7.06696691572645e-06
+TIMD4,DOWN,hsa04145,Phagocytosis,7.06696691572645e-06
+CR1,DOWN,hsa04145,Phagocytosis,7.06696691572645e-06
+COLEC11,DOWN,hsa04145,Phagocytosis,7.06696691572645e-06
+FCN1,DOWN,hsa04145,Phagocytosis,7.06696691572645e-06
+TLR4,DOWN,hsa04145,Phagocytosis,7.06696691572645e-06
+THBS1,DOWN,hsa04145,Phagocytosis,7.06696691572645e-06
+FCGR3B,DOWN,hsa04145,Phagocytosis,7.06696691572645e-06
+CD14,DOWN,hsa04145,Phagocytosis,7.06696691572645e-06
+ALPL,DOWN,hsa04145,Phagocytosis,7.06696691572645e-06
+MBL2,DOWN,hsa04145,Phagocytosis,7.06696691572645e-06
+IL10,DOWN,hsa04672,Intestinal immune network for IgA production,7.06696691572645e-06
+CXCL12,DOWN,hsa04672,Intestinal immune network for IgA production,7.06696691572645e-06
+IL6,DOWN,hsa04672,Intestinal immune network for IgA production,7.06696691572645e-06
+IL1B,DOWN,hsa04668,TNF signaling pathway,8.99189989808933e-06
+CCL2,DOWN,hsa04668,TNF signaling pathway,8.99189989808933e-06
+PTGS2,DOWN,hsa04668,TNF signaling pathway,8.99189989808933e-06
+IL18R1,DOWN,hsa04668,TNF signaling pathway,8.99189989808933e-06
+IL6,DOWN,hsa04668,TNF signaling pathway,8.99189989808933e-06
+SOCS3,DOWN,hsa04668,TNF signaling pathway,8.99189989808933e-06
+FOS,DOWN,hsa04668,TNF signaling pathway,8.99189989808933e-06
+SELE,DOWN,hsa04668,TNF signaling pathway,8.99189989808933e-06
+CXCL2,DOWN,hsa04668,TNF signaling pathway,8.99189989808933e-06
+CLEC4M,DOWN,hsa05152,Tuberculosis,1.30616984146429e-05
+IL10,DOWN,hsa05152,Tuberculosis,1.30616984146429e-05
+IL1B,DOWN,hsa05152,Tuberculosis,1.30616984146429e-05
+CR1,DOWN,hsa05152,Tuberculosis,1.30616984146429e-05
+PLK3,DOWN,hsa05152,Tuberculosis,1.30616984146429e-05
+TLR4,DOWN,hsa05152,Tuberculosis,1.30616984146429e-05
+FCGR3B,DOWN,hsa05152,Tuberculosis,1.30616984146429e-05
+IL6,DOWN,hsa05152,Tuberculosis,1.30616984146429e-05
+CD14,DOWN,hsa05152,Tuberculosis,1.30616984146429e-05
+FGF23,DOWN,hsa04151,PI3K-Akt signaling pathway,1.3261262005349e-05
+HGF,DOWN,hsa04151,PI3K-Akt signaling pathway,1.3261262005349e-05
+ITGA9,DOWN,hsa04151,PI3K-Akt signaling pathway,1.3261262005349e-05
+NGFR,DOWN,hsa04151,PI3K-Akt signaling pathway,1.3261262005349e-05
+TNXB,DOWN,hsa04151,PI3K-Akt signaling pathway,1.3261262005349e-05
+COL6A6,DOWN,hsa04151,PI3K-Akt signaling pathway,1.3261262005349e-05
+TLR4,DOWN,hsa04151,PI3K-Akt signaling pathway,1.3261262005349e-05
+PDGFRA,DOWN,hsa04151,PI3K-Akt signaling pathway,1.3261262005349e-05
+THBS1,DOWN,hsa04151,PI3K-Akt signaling pathway,1.3261262005349e-05
+TEK,DOWN,hsa04151,PI3K-Akt signaling pathway,1.3261262005349e-05
+CSF1R,DOWN,hsa04151,PI3K-Akt signaling pathway,1.3261262005349e-05
+IL6,DOWN,hsa04151,PI3K-Akt signaling pathway,1.3261262005349e-05
+NTF3,DOWN,hsa04151,PI3K-Akt signaling pathway,1.3261262005349e-05
+EPHA2,DOWN,hsa04151,PI3K-Akt signaling pathway,1.3261262005349e-05
+IL2RB,DOWN,hsa04151,PI3K-Akt signaling pathway,1.3261262005349e-05
+MYC,DOWN,hsa04151,PI3K-Akt signaling pathway,1.3261262005349e-05
+IGF1,DOWN,hsa04151,PI3K-Akt signaling pathway,1.3261262005349e-05
+GYS2,DOWN,hsa04151,PI3K-Akt signaling pathway,1.3261262005349e-05
+IL10,DOWN,hsa05321,Inflammatory bowel disease,1.77536033765222e-05
+IL1B,DOWN,hsa05321,Inflammatory bowel disease,1.77536033765222e-05
+TLR4,DOWN,hsa05321,Inflammatory bowel disease,1.77536033765222e-05
+GATA3,DOWN,hsa05321,Inflammatory bowel disease,1.77536033765222e-05
+IL18R1,DOWN,hsa05321,Inflammatory bowel disease,1.77536033765222e-05
+IL6,DOWN,hsa05321,Inflammatory bowel disease,1.77536033765222e-05
+IL1B,DOWN,hsa04933,AGE-RAGE signaling pathway in diabetic complications,3.99393059819258e-05
+CCL2,DOWN,hsa04933,AGE-RAGE signaling pathway in diabetic complications,3.99393059819258e-05
+THBD,DOWN,hsa04933,AGE-RAGE signaling pathway in diabetic complications,3.99393059819258e-05
+IL6,DOWN,hsa04933,AGE-RAGE signaling pathway in diabetic complications,3.99393059819258e-05
+PRKCB,DOWN,hsa04933,AGE-RAGE signaling pathway in diabetic complications,3.99393059819258e-05
+EGR1,DOWN,hsa04933,AGE-RAGE signaling pathway in diabetic complications,3.99393059819258e-05
+SELE,DOWN,hsa04933,AGE-RAGE signaling pathway in diabetic complications,3.99393059819258e-05
+SERPINE1,DOWN,hsa04933,AGE-RAGE signaling pathway in diabetic complications,3.99393059819258e-05
+CLEC4M,DOWN,hsa04517,IgSF CAM signaling,0.0001069248613523
+ANK3,DOWN,hsa04517,IgSF CAM signaling,0.0001069248613523
+NCAM1,DOWN,hsa04517,IgSF CAM signaling,0.0001069248613523
+LRRC4C,DOWN,hsa04517,IgSF CAM signaling,0.0001069248613523
+SLITRK6,DOWN,hsa04517,IgSF CAM signaling,0.0001069248613523
+CD226,DOWN,hsa04517,IgSF CAM signaling,0.0001069248613523
+CD244,DOWN,hsa04517,IgSF CAM signaling,0.0001069248613523
+PRKCB,DOWN,hsa04517,IgSF CAM signaling,0.0001069248613523
+SLITRK2,DOWN,hsa04517,IgSF CAM signaling,0.0001069248613523
+PTPRD,DOWN,hsa04517,IgSF CAM signaling,0.0001069248613523
+ITGA9,DOWN,hsa04512,ECM-receptor interaction,0.0001488527663956
+TNXB,DOWN,hsa04512,ECM-receptor interaction,0.0001488527663956
+COL6A6,DOWN,hsa04512,ECM-receptor interaction,0.0001488527663956
+THBS1,DOWN,hsa04512,ECM-receptor interaction,0.0001488527663956
+FREM2,DOWN,hsa04512,ECM-receptor interaction,0.0001488527663956
+IL10,DOWN,hsa05330,Allograft rejection,0.0001488527663956
+IL1B,DOWN,hsa04940,Type I diabetes mellitus,0.0001488527663956
+FGF23,DOWN,hsa05200,Pathways in cancer,0.0001488527663956
+HHIP,DOWN,hsa05200,Pathways in cancer,0.0001488527663956
+HGF,DOWN,hsa05200,Pathways in cancer,0.0001488527663956
+GSTM5,DOWN,hsa05200,Pathways in cancer,0.0001488527663956
+PTGER2,DOWN,hsa05200,Pathways in cancer,0.0001488527663956
+HMOX1,DOWN,hsa05200,Pathways in cancer,0.0001488527663956
+EDNRB,DOWN,hsa05200,Pathways in cancer,0.0001488527663956
+PTGS2,DOWN,hsa05200,Pathways in cancer,0.0001488527663956
+IL5RA,DOWN,hsa05200,Pathways in cancer,0.0001488527663956
+CXCL12,DOWN,hsa05200,Pathways in cancer,0.0001488527663956
+PDGFRA,DOWN,hsa05200,Pathways in cancer,0.0001488527663956
+CSF1R,DOWN,hsa05200,Pathways in cancer,0.0001488527663956
+IL6,DOWN,hsa05200,Pathways in cancer,0.0001488527663956
+RASGRP4,DOWN,hsa05200,Pathways in cancer,0.0001488527663956
+PRKCB,DOWN,hsa05200,Pathways in cancer,0.0001488527663956
+IL2RB,DOWN,hsa05200,Pathways in cancer,0.0001488527663956
+FOS,DOWN,hsa05200,Pathways in cancer,0.0001488527663956
+NKX3-1,DOWN,hsa05200,Pathways in cancer,0.0001488527663956
+WNT2,DOWN,hsa05200,Pathways in cancer,0.0001488527663956
+MYC,DOWN,hsa05200,Pathways in cancer,0.0001488527663956
+IGF1,DOWN,hsa05200,Pathways in cancer,0.0001488527663956
+ESR1,DOWN,hsa05200,Pathways in cancer,0.0001488527663956
+HGF,DOWN,hsa05205,Proteoglycans in cancer,0.0001669836126939
+ANK3,DOWN,hsa05205,Proteoglycans in cancer,0.0001669836126939
+TLR4,DOWN,hsa05205,Proteoglycans in cancer,0.0001669836126939
+THBS1,DOWN,hsa05205,Proteoglycans in cancer,0.0001669836126939
+DCN,DOWN,hsa05205,Proteoglycans in cancer,0.0001669836126939
+PRKCB,DOWN,hsa05205,Proteoglycans in cancer,0.0001669836126939
+WNT2,DOWN,hsa05205,Proteoglycans in cancer,0.0001669836126939
+MYC,DOWN,hsa05205,Proteoglycans in cancer,0.0001669836126939
+IGF1,DOWN,hsa05205,Proteoglycans in cancer,0.0001669836126939
+ESR1,DOWN,hsa05205,Proteoglycans in cancer,0.0001669836126939
+HGF,DOWN,hsa04510,Focal adhesion,0.0002428095881221
+ITGA9,DOWN,hsa04510,Focal adhesion,0.0002428095881221
+TNXB,DOWN,hsa04510,Focal adhesion,0.0002428095881221
+COL6A6,DOWN,hsa04510,Focal adhesion,0.0002428095881221
+PDGFRA,DOWN,hsa04510,Focal adhesion,0.0002428095881221
+THBS1,DOWN,hsa04510,Focal adhesion,0.0002428095881221
+PRKCB,DOWN,hsa04510,Focal adhesion,0.0002428095881221
+IGF1,DOWN,hsa04510,Focal adhesion,0.0002428095881221
+IL10,DOWN,hsa05145,Toxoplasmosis,0.000488460088545
+TLR4,DOWN,hsa05145,Toxoplasmosis,0.000488460088545
+LILRA5,DOWN,hsa04662,B cell receptor signaling pathway,0.0004948719397055
+LILRB5,DOWN,hsa04662,B cell receptor signaling pathway,0.0004948719397055
+LILRA2,DOWN,hsa04662,B cell receptor signaling pathway,0.0004948719397055
+LILRA1,DOWN,hsa04662,B cell receptor signaling pathway,0.0004948719397055
+LILRB1,DOWN,hsa04662,B cell receptor signaling pathway,0.0004948719397055
+PRKCB,DOWN,hsa04662,B cell receptor signaling pathway,0.0004948719397055
+LILRA4,DOWN,hsa04662,B cell receptor signaling pathway,0.0004948719397055
+FOS,DOWN,hsa04662,B cell receptor signaling pathway,0.0004948719397055
+IL10,DOWN,hsa05142,Chagas disease,0.0004948719397055
+IL1B,DOWN,hsa05142,Chagas disease,0.0004948719397055
+CCL2,DOWN,hsa05142,Chagas disease,0.0004948719397055
+GNA14,DOWN,hsa05142,Chagas disease,0.0004948719397055
+TLR4,DOWN,hsa05142,Chagas disease,0.0004948719397055
+C1QB,DOWN,hsa05142,Chagas disease,0.0004948719397055
+IL6,DOWN,hsa05142,Chagas disease,0.0004948719397055
+C1QC,DOWN,hsa05142,Chagas disease,0.0004948719397055
+FOS,DOWN,hsa05142,Chagas disease,0.0004948719397055
+SERPINE1,DOWN,hsa05142,Chagas disease,0.0004948719397055
+IL1B,DOWN,hsa04064,NF-kappa B signaling pathway,0.0005799470200151
+PTGS2,DOWN,hsa04064,NF-kappa B signaling pathway,0.0005799470200151
+TLR4,DOWN,hsa04064,NF-kappa B signaling pathway,0.0005799470200151
+CXCL12,DOWN,hsa04064,NF-kappa B signaling pathway,0.0005799470200151
+PRKCB,DOWN,hsa04064,NF-kappa B signaling pathway,0.0005799470200151
+CD14,DOWN,hsa04064,NF-kappa B signaling pathway,0.0005799470200151
+CXCL2,DOWN,hsa04064,NF-kappa B signaling pathway,0.0005799470200151
+IL1B,DOWN,hsa05134,Legionellosis,0.0005799470200151
+CR1,DOWN,hsa05134,Legionellosis,0.0005799470200151
+TLR4,DOWN,hsa05134,Legionellosis,0.0005799470200151
+IL6,DOWN,hsa05134,Legionellosis,0.0005799470200151
+CD14,DOWN,hsa05134,Legionellosis,0.0005799470200151
+CXCL2,DOWN,hsa05134,Legionellosis,0.0005799470200151
+ANK3,DOWN,hsa04820,Cytoskeleton in muscle cells,0.000603268695142
+ITGA9,DOWN,hsa04820,Cytoskeleton in muscle cells,0.000603268695142
+COL6A6,DOWN,hsa04820,Cytoskeleton in muscle cells,0.000603268695142
+SYNPO2,DOWN,hsa04820,Cytoskeleton in muscle cells,0.000603268695142
+THBS1,DOWN,hsa04820,Cytoskeleton in muscle cells,0.000603268695142
+DCN,DOWN,hsa04820,Cytoskeleton in muscle cells,0.000603268695142
+FHL2,DOWN,hsa04820,Cytoskeleton in muscle cells,0.000603268695142
+FHL1,DOWN,hsa04820,Cytoskeleton in muscle cells,0.000603268695142
+MYOM2,DOWN,hsa04820,Cytoskeleton in muscle cells,0.000603268695142
+ENO3,DOWN,hsa04820,Cytoskeleton in muscle cells,0.000603268695142
+MEFV,DOWN,hsa04621,NOD-like receptor signaling pathway,0.0006548673940576
+IL1B,DOWN,hsa04621,NOD-like receptor signaling pathway,0.0006548673940576
+CCL2,DOWN,hsa04621,NOD-like receptor signaling pathway,0.0006548673940576
+TLR4,DOWN,hsa04621,NOD-like receptor signaling pathway,0.0006548673940576
+IL6,DOWN,hsa04621,NOD-like receptor signaling pathway,0.0006548673940576
+ANTXR2,DOWN,hsa04621,NOD-like receptor signaling pathway,0.0006548673940576
+OAS2,DOWN,hsa04621,NOD-like receptor signaling pathway,0.0006548673940576
+NAMPT,DOWN,hsa04621,NOD-like receptor signaling pathway,0.0006548673940576
+CXCL2,DOWN,hsa04621,NOD-like receptor signaling pathway,0.0006548673940576
+P2RY12,DOWN,hsa04611,Platelet activation,0.0006657550046196
+TBXA2R,DOWN,hsa04611,Platelet activation,0.0006657550046196
+ADAMTS13,DOWN,hsa04611,Platelet activation,0.0006657550046196
+PTGIR,DOWN,hsa04611,Platelet activation,0.0006657550046196
+CD244,DOWN,hsa04650,Natural killer cell mediated cytotoxicity,0.00071914551792
+FCGR3B,DOWN,hsa04650,Natural killer cell mediated cytotoxicity,0.00071914551792
+PRKCB,DOWN,hsa04650,Natural killer cell mediated cytotoxicity,0.00071914551792
+KLRD1,DOWN,hsa04650,Natural killer cell mediated cytotoxicity,0.00071914551792
+IL10,DOWN,hsa05310,Asthma,0.0009065218886646
+IL10,DOWN,hsa05133,Pertussis,0.0012779674978272
+IL1B,DOWN,hsa05133,Pertussis,0.0012779674978272
+TLR4,DOWN,hsa05133,Pertussis,0.0012779674978272
+C1QB,DOWN,hsa05133,Pertussis,0.0012779674978272
+IL6,DOWN,hsa05133,Pertussis,0.0012779674978272
+C1QC,DOWN,hsa05133,Pertussis,0.0012779674978272
+CD14,DOWN,hsa05133,Pertussis,0.0012779674978272
+FOS,DOWN,hsa05133,Pertussis,0.0012779674978272
+IRF8,DOWN,hsa05133,Pertussis,0.0012779674978272
+IL1B,DOWN,hsa04620,Toll-like receptor signaling pathway,0.0012779674978272
+TLR4,DOWN,hsa04620,Toll-like receptor signaling pathway,0.0012779674978272
+IL6,DOWN,hsa04620,Toll-like receptor signaling pathway,0.0012779674978272
+CD14,DOWN,hsa04620,Toll-like receptor signaling pathway,0.0012779674978272
+FOS,DOWN,hsa04620,Toll-like receptor signaling pathway,0.0012779674978272
+TLR3,DOWN,hsa04620,Toll-like receptor signaling pathway,0.0012779674978272
+MEFV,DOWN,hsa05135,Yersinia infection,0.0013599586917509
+IL10,DOWN,hsa05135,Yersinia infection,0.0013599586917509
+IL1B,DOWN,hsa05135,Yersinia infection,0.0013599586917509
+CCL2,DOWN,hsa05135,Yersinia infection,0.0013599586917509
+TLR4,DOWN,hsa05135,Yersinia infection,0.0013599586917509
+IL6,DOWN,hsa05135,Yersinia infection,0.0013599586917509
+CD4,DOWN,hsa05135,Yersinia infection,0.0013599586917509
+FOS,DOWN,hsa05135,Yersinia infection,0.0013599586917509
+FGF23,DOWN,hsa04015,Rap1 signaling pathway,0.0015903547672925
+HGF,DOWN,hsa04015,Rap1 signaling pathway,0.0015903547672925
+FPR1,DOWN,hsa04015,Rap1 signaling pathway,0.0015903547672925
+NGFR,DOWN,hsa04015,Rap1 signaling pathway,0.0015903547672925
+PDGFRA,DOWN,hsa04015,Rap1 signaling pathway,0.0015903547672925
+THBS1,DOWN,hsa04015,Rap1 signaling pathway,0.0015903547672925
+TEK,DOWN,hsa04015,Rap1 signaling pathway,0.0015903547672925
+CSF1R,DOWN,hsa04015,Rap1 signaling pathway,0.0015903547672925
+ID1,DOWN,hsa04015,Rap1 signaling pathway,0.0015903547672925
+PRKCB,DOWN,hsa04015,Rap1 signaling pathway,0.0015903547672925
+EPHA2,DOWN,hsa04015,Rap1 signaling pathway,0.0015903547672925
+IGF1,DOWN,hsa04015,Rap1 signaling pathway,0.0015903547672925
+IL10,DOWN,hsa05143,African trypanosomiasis,0.0021750650438982
+IL1B,DOWN,hsa05143,African trypanosomiasis,0.0021750650438982
+IL6,DOWN,hsa05143,African trypanosomiasis,0.0021750650438982
+PRKCB,DOWN,hsa05143,African trypanosomiasis,0.0021750650438982
+SELE,DOWN,hsa05143,African trypanosomiasis,0.0021750650438982
+IDO2,DOWN,hsa05143,African trypanosomiasis,0.0021750650438982
+C7,DOWN,hsa05171,Coronavirus disease,0.002199744244574
+MASP1,DOWN,hsa05171,Coronavirus disease,0.002199744244574
+IL1B,DOWN,hsa05171,Coronavirus disease,0.002199744244574
+CCL2,DOWN,hsa05171,Coronavirus disease,0.002199744244574
+SELP,DOWN,hsa05171,Coronavirus disease,0.002199744244574
+TLR4,DOWN,hsa05171,Coronavirus disease,0.002199744244574
+C1QB,DOWN,hsa05171,Coronavirus disease,0.002199744244574
+C5AR1,DOWN,hsa05171,Coronavirus disease,0.002199744244574
+IL6,DOWN,hsa05171,Coronavirus disease,0.002199744244574
+PRKCB,DOWN,hsa05171,Coronavirus disease,0.002199744244574
+C1QC,DOWN,hsa05171,Coronavirus disease,0.002199744244574
+OAS2,DOWN,hsa05171,Coronavirus disease,0.002199744244574
+FOS,DOWN,hsa05171,Coronavirus disease,0.002199744244574
+C9,DOWN,hsa05171,Coronavirus disease,0.002199744244574
+TLR3,DOWN,hsa05171,Coronavirus disease,0.002199744244574
+TMPRSS2,DOWN,hsa05171,Coronavirus disease,0.002199744244574
+MBL2,DOWN,hsa05171,Coronavirus disease,0.002199744244574
+C6,DOWN,hsa05171,Coronavirus disease,0.002199744244574
+HMOX1,DOWN,hsa04066,HIF-1 signaling pathway,0.0025822251559465
+TLR4,DOWN,hsa04066,HIF-1 signaling pathway,0.0025822251559465
+HK3,DOWN,hsa04066,HIF-1 signaling pathway,0.0025822251559465
+TEK,DOWN,hsa04066,HIF-1 signaling pathway,0.0025822251559465
+IL6,DOWN,hsa04066,HIF-1 signaling pathway,0.0025822251559465
+PRKCB,DOWN,hsa04066,HIF-1 signaling pathway,0.0025822251559465
+SERPINE1,DOWN,hsa04066,HIF-1 signaling pathway,0.0025822251559465
+IGF1,DOWN,hsa04066,HIF-1 signaling pathway,0.0025822251559465
+ENO3,DOWN,hsa04066,HIF-1 signaling pathway,0.0025822251559465
+NXF3,DOWN,hsa05164,Influenza A,0.0027441676302534
+IL1B,DOWN,hsa05164,Influenza A,0.0027441676302534
+CCL2,DOWN,hsa05164,Influenza A,0.0027441676302534
+IL33,DOWN,hsa05164,Influenza A,0.0027441676302534
+TLR4,DOWN,hsa05164,Influenza A,0.0027441676302534
+IL6,DOWN,hsa05164,Influenza A,0.0027441676302534
+SOCS3,DOWN,hsa05164,Influenza A,0.0027441676302534
+PRKCB,DOWN,hsa05164,Influenza A,0.0027441676302534
+OAS2,DOWN,hsa05164,Influenza A,0.0027441676302534
+RSAD2,DOWN,hsa05164,Influenza A,0.0027441676302534
+TLR3,DOWN,hsa05164,Influenza A,0.0027441676302534
+TMPRSS2,DOWN,hsa05164,Influenza A,0.0027441676302534
+CD4,DOWN,hsa05340,Primary immunodeficiency,0.0036418362336995
+BMP5,DOWN,hsa04350,TGF-beta signaling pathway,0.0038726168272983
+THBS1,DOWN,hsa04350,TGF-beta signaling pathway,0.0038726168272983
+DCN,DOWN,hsa04350,TGF-beta signaling pathway,0.0038726168272983
+ID1,DOWN,hsa04350,TGF-beta signaling pathway,0.0038726168272983
+GDF6,DOWN,hsa04350,TGF-beta signaling pathway,0.0038726168272983
+HAMP,DOWN,hsa04350,TGF-beta signaling pathway,0.0038726168272983
+MYC,DOWN,hsa04350,TGF-beta signaling pathway,0.0038726168272983
+GREM2,DOWN,hsa04350,TGF-beta signaling pathway,0.0038726168272983
+NGFR,DOWN,hsa05202,Transcriptional misregulation in cancer,0.0043103512697771
+CSF1R,DOWN,hsa05202,Transcriptional misregulation in cancer,0.0043103512697771
+NR4A3,DOWN,hsa05202,Transcriptional misregulation in cancer,0.0043103512697771
+IL6,DOWN,hsa05202,Transcriptional misregulation in cancer,0.0043103512697771
+IL2RB,DOWN,hsa05202,Transcriptional misregulation in cancer,0.0043103512697771
+CD14,DOWN,hsa05202,Transcriptional misregulation in cancer,0.0043103512697771
+TMPRSS2,DOWN,hsa05202,Transcriptional misregulation in cancer,0.0043103512697771
+MYC,DOWN,hsa05202,Transcriptional misregulation in cancer,0.0043103512697771
+IGF1,DOWN,hsa05202,Transcriptional misregulation in cancer,0.0043103512697771
+HPGD,DOWN,hsa05202,Transcriptional misregulation in cancer,0.0043103512697771
+GSTM5,DOWN,hsa05204,Chemical carcinogenesis - DNA adducts,0.0047700616981448
+PTGS2,DOWN,hsa05204,Chemical carcinogenesis - DNA adducts,0.0047700616981448
+NAT2,DOWN,hsa05204,Chemical carcinogenesis - DNA adducts,0.0047700616981448
+CYP1A2,DOWN,hsa05204,Chemical carcinogenesis - DNA adducts,0.0047700616981448
+CYP2E1,DOWN,hsa05204,Chemical carcinogenesis - DNA adducts,0.0047700616981448
+UGT2B10,DOWN,hsa05204,Chemical carcinogenesis - DNA adducts,0.0047700616981448
+CYP2C8,DOWN,hsa05204,Chemical carcinogenesis - DNA adducts,0.0047700616981448
+CYP3A4,DOWN,hsa05204,Chemical carcinogenesis - DNA adducts,0.0047700616981448
+IL1B,DOWN,hsa04659,Th17 cell differentiation,0.0048098191234517
+GATA3,DOWN,hsa04659,Th17 cell differentiation,0.0048098191234517
+IL6,DOWN,hsa04659,Th17 cell differentiation,0.0048098191234517
+CD4,DOWN,hsa04659,Th17 cell differentiation,0.0048098191234517
+IL2RB,DOWN,hsa04659,Th17 cell differentiation,0.0048098191234517
+FOS,DOWN,hsa04659,Th17 cell differentiation,0.0048098191234517
+IL10,DOWN,hsa05320,Autoimmune thyroid disease,0.0059245916712024
+FOSL1,DOWN,hsa04657,IL-17 signaling pathway,0.0065573109317103
+IL1B,DOWN,hsa04657,IL-17 signaling pathway,0.0065573109317103
+CCL2,DOWN,hsa04657,IL-17 signaling pathway,0.0065573109317103
+PTGS2,DOWN,hsa04657,IL-17 signaling pathway,0.0065573109317103
+S100A8,DOWN,hsa04657,IL-17 signaling pathway,0.0065573109317103
+IL6,DOWN,hsa04657,IL-17 signaling pathway,0.0065573109317103
+FOS,DOWN,hsa04657,IL-17 signaling pathway,0.0065573109317103
+FOSB,DOWN,hsa04657,IL-17 signaling pathway,0.0065573109317103
+CXCL2,DOWN,hsa04657,IL-17 signaling pathway,0.0065573109317103
+GATA3,DOWN,hsa04658,Th1 and Th2 cell differentiation,0.0065573109317103
+CD4,DOWN,hsa04658,Th1 and Th2 cell differentiation,0.0065573109317103
+IL2RB,DOWN,hsa04658,Th1 and Th2 cell differentiation,0.0065573109317103
+FOS,DOWN,hsa04658,Th1 and Th2 cell differentiation,0.0065573109317103
+IL1B,DOWN,hsa05130,Pathogenic Escherichia coli infection,0.0088125415709452
+TLR4,DOWN,hsa05130,Pathogenic Escherichia coli infection,0.0088125415709452
+IL6,DOWN,hsa05130,Pathogenic Escherichia coli infection,0.0088125415709452
+FOS,DOWN,hsa05130,Pathogenic Escherichia coli infection,0.0088125415709452
+CLEC4M,DOWN,hsa04625,C-type lectin receptor signaling pathway,0.0103228146721605
+CLEC1B,DOWN,hsa04625,C-type lectin receptor signaling pathway,0.0103228146721605
+CLEC4D,DOWN,hsa04625,C-type lectin receptor signaling pathway,0.0103228146721605
+IL10,DOWN,hsa04625,C-type lectin receptor signaling pathway,0.0103228146721605
+IL1B,DOWN,hsa04625,C-type lectin receptor signaling pathway,0.0103228146721605
+PTGS2,DOWN,hsa04625,C-type lectin receptor signaling pathway,0.0103228146721605
+PLK3,DOWN,hsa04625,C-type lectin receptor signaling pathway,0.0103228146721605
+IL6,DOWN,hsa04625,C-type lectin receptor signaling pathway,0.0103228146721605
+EGR3,DOWN,hsa04625,C-type lectin receptor signaling pathway,0.0103228146721605
+EGR2,DOWN,hsa04625,C-type lectin receptor signaling pathway,0.0103228146721605
+LIFR,DOWN,hsa04630,JAK-STAT signaling pathway,0.0106601583937769
+IL10,DOWN,hsa04630,JAK-STAT signaling pathway,0.0106601583937769
+IL5RA,DOWN,hsa04630,JAK-STAT signaling pathway,0.0106601583937769
+PDGFRA,DOWN,hsa04630,JAK-STAT signaling pathway,0.0106601583937769
+IL6,DOWN,hsa04630,JAK-STAT signaling pathway,0.0106601583937769
+SOCS3,DOWN,hsa04630,JAK-STAT signaling pathway,0.0106601583937769
+FHL1,DOWN,hsa04630,JAK-STAT signaling pathway,0.0106601583937769
+IL2RB,DOWN,hsa04630,JAK-STAT signaling pathway,0.0106601583937769
+TSLP,DOWN,hsa04630,JAK-STAT signaling pathway,0.0106601583937769
+SOCS2,DOWN,hsa04630,JAK-STAT signaling pathway,0.0106601583937769
+IL13RA2,DOWN,hsa04630,JAK-STAT signaling pathway,0.0106601583937769
+MYC,DOWN,hsa04630,JAK-STAT signaling pathway,0.0106601583937769
+DSE,DOWN,hsa00532,Glycosaminoglycan biosynthesis - chondroitin sulfate / dermatan sulfate,0.0118181189681517
+CHST7,DOWN,hsa00532,Glycosaminoglycan biosynthesis - chondroitin sulfate / dermatan sulfate,0.0118181189681517
+STAB2,DOWN,hsa04148,Efferocytosis,0.0119228112587265
+P2RY12,DOWN,hsa04148,Efferocytosis,0.0119228112587265
+TIMD4,DOWN,hsa04148,Efferocytosis,0.0119228112587265
+IL10,DOWN,hsa04148,Efferocytosis,0.0119228112587265
+PTGER2,DOWN,hsa04148,Efferocytosis,0.0119228112587265
+AXL,DOWN,hsa04148,Efferocytosis,0.0119228112587265
+PTGS2,DOWN,hsa04148,Efferocytosis,0.0119228112587265
+SIRPB1,DOWN,hsa04148,Efferocytosis,0.0119228112587265
+C1QB,DOWN,hsa04148,Efferocytosis,0.0119228112587265
+THBS1,DOWN,hsa04148,Efferocytosis,0.0119228112587265
+DUSP5,DOWN,hsa04148,Efferocytosis,0.0119228112587265
+C1QC,DOWN,hsa04148,Efferocytosis,0.0119228112587265
+IL1B,DOWN,hsa05417,Lipid and atherosclerosis,0.012126955287472
+CCL2,DOWN,hsa05417,Lipid and atherosclerosis,0.012126955287472
+SELP,DOWN,hsa05417,Lipid and atherosclerosis,0.012126955287472
+TLR4,DOWN,hsa05417,Lipid and atherosclerosis,0.012126955287472
+IL6,DOWN,hsa05417,Lipid and atherosclerosis,0.012126955287472
+CD14,DOWN,hsa05417,Lipid and atherosclerosis,0.012126955287472
+FOS,DOWN,hsa05417,Lipid and atherosclerosis,0.012126955287472
+SELE,DOWN,hsa05417,Lipid and atherosclerosis,0.012126955287472
+CXCL2,DOWN,hsa05417,Lipid and atherosclerosis,0.012126955287472
+CYP2C8,DOWN,hsa05417,Lipid and atherosclerosis,0.012126955287472
+IL10,DOWN,hsa04660,T cell receptor signaling pathway,0.0121878912573915
+CD4,DOWN,hsa04660,T cell receptor signaling pathway,0.0121878912573915
+FOS,DOWN,hsa04660,T cell receptor signaling pathway,0.0121878912573915
+CLEC4M,DOWN,hsa05162,Measles,0.0168292824971441
+IL1B,DOWN,hsa05162,Measles,0.0168292824971441
+TLR4,DOWN,hsa05162,Measles,0.0168292824971441
+IL6,DOWN,hsa05162,Measles,0.0168292824971441
+OAS2,DOWN,hsa05162,Measles,0.0168292824971441
+IL2RB,DOWN,hsa05162,Measles,0.0168292824971441
+FOS,DOWN,hsa05162,Measles,0.0168292824971441
+FGF23,DOWN,hsa04014,Ras signaling pathway,0.0172954222104847
+HGF,DOWN,hsa04014,Ras signaling pathway,0.0172954222104847
+NGFR,DOWN,hsa04014,Ras signaling pathway,0.0172954222104847
+PDGFRA,DOWN,hsa04014,Ras signaling pathway,0.0172954222104847
+TEK,DOWN,hsa04014,Ras signaling pathway,0.0172954222104847
+CSF1R,DOWN,hsa04014,Ras signaling pathway,0.0172954222104847
+NTF3,DOWN,hsa04014,Ras signaling pathway,0.0172954222104847
+RASGRP4,DOWN,hsa04014,Ras signaling pathway,0.0172954222104847
+PRKCB,DOWN,hsa04014,Ras signaling pathway,0.0172954222104847
+EPHA2,DOWN,hsa04014,Ras signaling pathway,0.0172954222104847
+IGF1,DOWN,hsa04014,Ras signaling pathway,0.0172954222104847
+GSTM5,DOWN,hsa00980,Metabolism of xenobiotics by cytochrome P450,0.0183443284505843
+AKR7A3,DOWN,hsa00980,Metabolism of xenobiotics by cytochrome P450,0.0183443284505843
+CYP1A2,DOWN,hsa00980,Metabolism of xenobiotics by cytochrome P450,0.0183443284505843
+CYP2E1,DOWN,hsa00980,Metabolism of xenobiotics by cytochrome P450,0.0183443284505843
+UGT2B10,DOWN,hsa00980,Metabolism of xenobiotics by cytochrome P450,0.0183443284505843
+ADH4,DOWN,hsa00980,Metabolism of xenobiotics by cytochrome P450,0.0183443284505843
+CYP3A4,DOWN,hsa00980,Metabolism of xenobiotics by cytochrome P450,0.0183443284505843
+CLEC4M,DOWN,hsa03273,Virion - Lassa virus and SFTS virus,0.0194885300891022
+PCDH9,DOWN,hsa03273,Virion - Lassa virus and SFTS virus,0.0194885300891022
+FOSL1,DOWN,hsa05166,Human T-cell leukemia virus 1 infection,0.0247554463493583
+IL6,DOWN,hsa05166,Human T-cell leukemia virus 1 infection,0.0247554463493583
+CD4,DOWN,hsa05166,Human T-cell leukemia virus 1 infection,0.0247554463493583
+EGR2,DOWN,hsa05166,Human T-cell leukemia virus 1 infection,0.0247554463493583
+EGR1,DOWN,hsa05166,Human T-cell leukemia virus 1 infection,0.0247554463493583
+IL2RB,DOWN,hsa05166,Human T-cell leukemia virus 1 infection,0.0247554463493583
+FOS,DOWN,hsa05166,Human T-cell leukemia virus 1 infection,0.0247554463493583
+MYC,DOWN,hsa05166,Human T-cell leukemia virus 1 infection,0.0247554463493583
+BMP5,DOWN,hsa04390,Hippo signaling pathway,0.0262397673775027
+ID1,DOWN,hsa04390,Hippo signaling pathway,0.0262397673775027
+FRMD6,DOWN,hsa04390,Hippo signaling pathway,0.0262397673775027
+GDF6,DOWN,hsa04390,Hippo signaling pathway,0.0262397673775027
+WNT2,DOWN,hsa04390,Hippo signaling pathway,0.0262397673775027
+SERPINE1,DOWN,hsa04390,Hippo signaling pathway,0.0262397673775027
+MYC,DOWN,hsa04390,Hippo signaling pathway,0.0262397673775027
+CLEC4M,DOWN,hsa03265,"Virion - Ebolavirus, Lyssavirus and Morbillivirus",0.0301116505235125
+NCAM1,DOWN,hsa03265,"Virion - Ebolavirus, Lyssavirus and Morbillivirus",0.0301116505235125
+NGFR,DOWN,hsa03265,"Virion - Ebolavirus, Lyssavirus and Morbillivirus",0.0301116505235125
+COL6A6,DOWN,hsa04974,Protein digestion and absorption,0.032166903120566
+SLC8A1,DOWN,hsa04974,Protein digestion and absorption,0.032166903120566
+SLC7A8,DOWN,hsa04974,Protein digestion and absorption,0.032166903120566
+SLC1A1,DOWN,hsa04974,Protein digestion and absorption,0.032166903120566
+CD4,DOWN,hsa04612,Antigen processing and presentation,0.0365198269614535
+KLRD1,DOWN,hsa04612,Antigen processing and presentation,0.0365198269614535
+FPR2,DOWN,hsa04613,Neutrophil extracellular trap formation,0.0389817858314667
+FPR1,DOWN,hsa04613,Neutrophil extracellular trap formation,0.0389817858314667
+CR1,DOWN,hsa04613,Neutrophil extracellular trap formation,0.0389817858314667
+SIGLEC9,DOWN,hsa04613,Neutrophil extracellular trap formation,0.0389817858314667
+SELP,DOWN,hsa04613,Neutrophil extracellular trap formation,0.0389817858314667
+TLR4,DOWN,hsa04613,Neutrophil extracellular trap formation,0.0389817858314667
+C5AR1,DOWN,hsa04613,Neutrophil extracellular trap formation,0.0389817858314667
+FCGR3B,DOWN,hsa04613,Neutrophil extracellular trap formation,0.0389817858314667
+PRKCB,DOWN,hsa04613,Neutrophil extracellular trap formation,0.0389817858314667
+ITGA9,DOWN,hsa05410,Hypertrophic cardiomyopathy,0.0389817858314667
+SLC8A1,DOWN,hsa05410,Hypertrophic cardiomyopathy,0.0389817858314667
+IL6,DOWN,hsa05410,Hypertrophic cardiomyopathy,0.0389817858314667
+IGF1,DOWN,hsa05410,Hypertrophic cardiomyopathy,0.0389817858314667
+FGF23,DOWN,hsa04010,MAPK signaling pathway,0.0389817858314667
+HGF,DOWN,hsa04010,MAPK signaling pathway,0.0389817858314667
+IL1B,DOWN,hsa04010,MAPK signaling pathway,0.0389817858314667
+NGFR,DOWN,hsa04010,MAPK signaling pathway,0.0389817858314667
+PDGFRA,DOWN,hsa04010,MAPK signaling pathway,0.0389817858314667
+TEK,DOWN,hsa04010,MAPK signaling pathway,0.0389817858314667
+CSF1R,DOWN,hsa04010,MAPK signaling pathway,0.0389817858314667
+NTF3,DOWN,hsa04010,MAPK signaling pathway,0.0389817858314667
+RASGRP4,DOWN,hsa04010,MAPK signaling pathway,0.0389817858314667
+DUSP5,DOWN,hsa04010,MAPK signaling pathway,0.0389817858314667
+PRKCB,DOWN,hsa04010,MAPK signaling pathway,0.0389817858314667
+EPHA2,DOWN,hsa04010,MAPK signaling pathway,0.0389817858314667
+CD14,DOWN,hsa04010,MAPK signaling pathway,0.0389817858314667
+FOS,DOWN,hsa04010,MAPK signaling pathway,0.0389817858314667
+MYC,DOWN,hsa04010,MAPK signaling pathway,0.0389817858314667
+IGF1,DOWN,hsa04010,MAPK signaling pathway,0.0389817858314667
+PDGFRA,DOWN,hsa05230,Central carbon metabolism in cancer,0.0410268557262153
+HK3,DOWN,hsa05230,Central carbon metabolism in cancer,0.0410268557262153
+MYC,DOWN,hsa05230,Central carbon metabolism in cancer,0.0410268557262153
+GLS2,DOWN,hsa05230,Central carbon metabolism in cancer,0.0410268557262153
+PDGFRA,DOWN,hsa05215,Prostate cancer,0.042437443876794
+FOLR3,DOWN,hsa05215,Prostate cancer,0.042437443876794
+NKX3-1,DOWN,hsa05215,Prostate cancer,0.042437443876794
+TMPRSS2,DOWN,hsa05215,Prostate cancer,0.042437443876794
+IGF1,DOWN,hsa05215,Prostate cancer,0.042437443876794
+SLC5A1,DOWN,hsa04978,Mineral absorption,0.0442947987131675
+TRPV6,DOWN,hsa04978,Mineral absorption,0.0442947987131675
+HMOX1,DOWN,hsa04978,Mineral absorption,0.0442947987131675
+SLC8A1,DOWN,hsa04978,Mineral absorption,0.0442947987131675
+MT1M,DOWN,hsa04978,Mineral absorption,0.0442947987131675
+MT1A,DOWN,hsa04978,Mineral absorption,0.0442947987131675
+MT1X,DOWN,hsa04978,Mineral absorption,0.0442947987131675
+MT1F,DOWN,hsa04978,Mineral absorption,0.0442947987131675
+MT1G,DOWN,hsa04978,Mineral absorption,0.0442947987131675
+FGF23,DOWN,hsa04810,Regulation of actin cytoskeleton,0.0442947987131675
+ITGA9,DOWN,hsa04810,Regulation of actin cytoskeleton,0.0442947987131675
+C7,DOWN,hsa04810,Regulation of actin cytoskeleton,0.0442947987131675
+CXCL12,DOWN,hsa04810,Regulation of actin cytoskeleton,0.0442947987131675
+PDGFRA,DOWN,hsa04810,Regulation of actin cytoskeleton,0.0442947987131675
+ITGAD,DOWN,hsa04810,Regulation of actin cytoskeleton,0.0442947987131675
+C9,DOWN,hsa04810,Regulation of actin cytoskeleton,0.0442947987131675
+C6,DOWN,hsa04810,Regulation of actin cytoskeleton,0.0442947987131675
+GSTM5,DOWN,hsa00982,Drug metabolism - cytochrome P450,0.0471484715561711
+CYP1A2,DOWN,hsa00982,Drug metabolism - cytochrome P450,0.0471484715561711
+CYP2E1,DOWN,hsa00982,Drug metabolism - cytochrome P450,0.0471484715561711
+UGT2B10,DOWN,hsa00982,Drug metabolism - cytochrome P450,0.0471484715561711
+CYP2C8,DOWN,hsa00982,Drug metabolism - cytochrome P450,0.0471484715561711
+ADH4,DOWN,hsa00982,Drug metabolism - cytochrome P450,0.0471484715561711
+CYP3A4,DOWN,hsa00982,Drug metabolism - cytochrome P450,0.0471484715561711
